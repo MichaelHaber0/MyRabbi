@@ -44,6 +44,10 @@ class VerificationStatus(StrEnum):
     UNVERIFIED = "UNVERIFIED"  # imported; provider-asserted license, nothing independent
     HASH_VERIFIED = "HASH_VERIFIED"  # bytes re-fetched and matched the pinned hash
     LICENSE_REVIEWED = "LICENSE_REVIEWED"  # a human reviewed the edition-level rights
+    # Evidence of conflicting edition-level rights (e.g. the upstream source's own terms are
+    # NC/SA while the aggregator labels the text public domain). Held editions are never
+    # quotable and never returned by retrieval until a lawyer records LICENSE_REVIEWED.
+    RIGHTS_HOLD = "RIGHTS_HOLD"
     SUPERSEDED = "SUPERSEDED"
 
 

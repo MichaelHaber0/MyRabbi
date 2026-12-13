@@ -103,6 +103,7 @@ class LibraryStore:
             return None
         text, body, _ = row[0]
         ed = EditionRecord.model_validate_json(body)
+        held = ed.verification_status is VerificationStatus.RIGHTS_HOLD
         return SourceSegment(
             ref=ref,
             work=ed.work_id,
@@ -111,7 +112,8 @@ class LibraryStore:
                 provider=ed.provider,
                 version_title=ed.version_title,
                 version_source=ed.publisher_or_source or ed.source_url,
-                license=ed.license_raw,
+                # a held edition presents an unrecognised licence => layer 2 refuses to quote it
+                license="RIGHTS-HOLD: conflicting rights evidence" if held else ed.license_raw,
                 language=ed.language,
             ),
             provenance=Provenance(

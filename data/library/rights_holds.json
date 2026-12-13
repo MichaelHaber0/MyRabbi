@@ -1,0 +1,13 @@
+{
+  "_note": "Rights-conflict rules. An edition matching a rule is put on RIGHTS_HOLD (never quotable, never retrieved) until a lawyer records LICENSE_REVIEWED. Evidence: docs/research/ALT_SOURCES_RESEARCH.md (retrieved 2026-12-13). These are precautionary holds, not findings that any edition is unlicensed. NOT legal advice.",
+  "rules": [
+    {"id": "torat-emet", "match": "torat\\s*-?emet", "fields": ["version_title", "publisher_or_source", "source_url"],
+     "evidence": "ALT_SOURCES_RESEARCH B4: Torat Emet's own terms say CC BY-NC-SA 2.5, rights stay with each book's owner; Sefaria labels some such versions Public Domain."},
+    {"id": "wikisource", "match": "wikisource", "fields": ["version_title", "publisher_or_source", "source_url"],
+     "evidence": "ALT_SOURCES_RESEARCH B1: Hebrew Wikisource text is CC BY-SA 4.0 + GFDL (share-alike); Sefaria labels some Wikisource-derived versions Public Domain."},
+    {"id": "gerlitz-oraita", "match": "gerlitz|oraita", "fields": ["version_title", "publisher_or_source", "source_url"],
+     "evidence": "ALT_SOURCES_RESEARCH B0: Gerlitz edition published by Oraita is a modern typeset edition labelled Public Domain by Sefaria; edition-level rights unverified."},
+    {"id": "mechon-mamre", "match": "mechon[\\s-]*mamre", "fields": ["version_title", "publisher_or_source", "source_url"],
+     "evidence": "ALT_SOURCES_RESEARCH B6: Mechon Mamre states private-study copyright on its modern critical texts."}
+  ]
+}

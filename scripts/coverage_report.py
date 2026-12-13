@@ -120,12 +120,17 @@ def main() -> None:
     agg["segments_by_classification"] = dict(seg_by_class)
     agg["segments_by_language"] = dict(seg_by_lang)
 
+    usable = [r for r in rows if r["verification_status"] != "RIGHTS_HOLD"]
+    held_n = len(rows) - len(usable)
+    agg["rights_hold_editions"] = held_n
+    agg["usable_editions"] = len(usable)
+    agg["usable_segments"] = sum(r["segments"] for r in usable)
     check: list[dict[str, Any]] = []
     for label, mode, pat in CHECKLIST:
         rx = re.compile(pat)
         hit = [
             r
-            for r in rows
+            for r in usable
             if (mode == "title" and rx.search(r["work"]))
             or (mode == "cat" and r["categories"] and rx.search(r["categories"][0]))
             or (
@@ -183,6 +188,7 @@ def main() -> None:
         "provider-asserted; every edition is `UNVERIFIED` until a source/rabbinic check records otherwise. "
         "Per-edition detail: `data/library/coverage_editions.jsonl`.",
         "",
+        f"- Rights-hold editions (ingested but NOT quotable/retrievable; see `data/library/rights_holds.json`): **{held_n:,}**; usable: **{len(usable):,}** editions, **{agg['usable_segments']:,}** segments",
         f"- Editions: **{agg['editions']:,}** over **{agg['works']:,}** works; segments: **{agg['segments']:,}**",
         f"- Segments by language: {agg['segments_by_language']}",
         f"- Editions by licence class (provider-asserted): {agg['by_license']}",

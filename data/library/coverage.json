@@ -23,26 +23,27 @@
     "public-domain": 5805
   },
   "by_verification": {
-    "UNVERIFIED": 8178
+    "RIGHTS_HOLD": 405,
+    "UNVERIFIED": 7773
   },
   "checklist": [
     {
       "by_language": {
         "en": {
-          "editions": 54,
-          "segments": 54377
+          "editions": 44,
+          "segments": 42685
         },
         "he": {
-          "editions": 25,
-          "segments": 29215
+          "editions": 20,
+          "segments": 23369
         }
       },
-      "editions": 79,
+      "editions": 64,
       "item": "Written Torah (Chumash, base text)",
       "licenses": {
         "cc-by": 14,
         "cc0": 10,
-        "public-domain": 55
+        "public-domain": 40
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 5
@@ -50,20 +51,20 @@
     {
       "by_language": {
         "en": {
-          "editions": 150,
-          "segments": 57164
+          "editions": 108,
+          "segments": 38574
         },
         "he": {
           "editions": 84,
           "segments": 37103
         }
       },
-      "editions": 234,
+      "editions": 192,
       "item": "Prophets (base text)",
       "licenses": {
         "cc-by": 17,
         "cc0": 21,
-        "public-domain": 196
+        "public-domain": 154
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 21
@@ -71,20 +72,20 @@
     {
       "by_language": {
         "en": {
-          "editions": 102,
-          "segments": 52252
+          "editions": 76,
+          "segments": 36124
         },
         "he": {
-          "editions": 59,
-          "segments": 33321
+          "editions": 54,
+          "segments": 32576
         }
       },
-      "editions": 161,
+      "editions": 130,
       "item": "Writings (base text)",
       "licenses": {
         "cc-by": 25,
         "cc0": 11,
-        "public-domain": 125
+        "public-domain": 94
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 13
@@ -96,16 +97,16 @@
           "segments": 18521
         },
         "he": {
-          "editions": 126,
-          "segments": 8249
+          "editions": 125,
+          "segments": 8242
         }
       },
-      "editions": 429,
+      "editions": 428,
       "item": "Mishnah (base text)",
       "licenses": {
         "cc-by": 95,
         "cc0": 62,
-        "public-domain": 272
+        "public-domain": 271
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 63
@@ -117,19 +118,18 @@
           "segments": 2559
         },
         "he": {
-          "editions": 95,
-          "segments": 7629
+          "editions": 34,
+          "segments": 3567
         }
       },
-      "editions": 165,
+      "editions": 104,
       "item": "Tosefta (base text)",
       "licenses": {
         "cc-by": 37,
-        "cc0": 67,
-        "public-domain": 61
+        "cc0": 67
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 94
+      "works": 87
     },
     {
       "by_language": {
@@ -138,16 +138,16 @@
           "segments": 101012
         },
         "he": {
-          "editions": 51,
-          "segments": 12685
+          "editions": 50,
+          "segments": 12623
         }
       },
-      "editions": 186,
+      "editions": 185,
       "item": "Babylonian Talmud (base text)",
       "licenses": {
         "cc-by": 30,
         "cc0": 60,
-        "public-domain": 96
+        "public-domain": 95
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 92
@@ -180,19 +180,19 @@
           "segments": 24745
         },
         "he": {
-          "editions": 99,
-          "segments": 153240
+          "editions": 94,
+          "segments": 142321
         }
       },
-      "editions": 183,
+      "editions": 178,
       "item": "Midrash",
       "licenses": {
         "cc-by": 36,
         "cc0": 43,
-        "public-domain": 104
+        "public-domain": 99
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 115
+      "works": 114
     },
     {
       "by_language": {
@@ -201,19 +201,19 @@
           "segments": 43828
         },
         "he": {
-          "editions": 122,
-          "segments": 177053
+          "editions": 116,
+          "segments": 168052
         }
       },
-      "editions": 255,
+      "editions": 249,
       "item": "Rashi (any work)",
       "licenses": {
         "cc-by": 70,
         "cc0": 97,
-        "public-domain": 88
+        "public-domain": 82
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 77
+      "works": 75
     },
     {
       "by_language": {
@@ -222,19 +222,19 @@
           "segments": 966
         },
         "he": {
-          "editions": 36,
-          "segments": 24645
+          "editions": 30,
+          "segments": 22800
         }
       },
-      "editions": 68,
+      "editions": 62,
       "item": "Tosafot (any work)",
       "licenses": {
         "cc-by": 3,
         "cc0": 29,
-        "public-domain": 36
+        "public-domain": 30
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 36
+      "works": 33
     },
     {
       "by_language": {
@@ -262,18 +262,14 @@
         "en": {
           "editions": 127,
           "segments": 8260
-        },
-        "he": {
-          "editions": 5,
-          "segments": 561
         }
       },
-      "editions": 132,
+      "editions": 127,
       "item": "Mishneh Torah (Rambam)",
       "licenses": {
         "cc-by": 12,
         "cc0": 73,
-        "public-domain": 47
+        "public-domain": 42
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 74
@@ -306,16 +302,16 @@
           "segments": 7796
         },
         "he": {
-          "editions": 6,
-          "segments": 18521
+          "editions": 4,
+          "segments": 13552
         }
       },
-      "editions": 18,
+      "editions": 16,
       "item": "Shulchan Arukh",
       "licenses": {
         "cc-by": 5,
         "cc0": 6,
-        "public-domain": 7
+        "public-domain": 5
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 6
@@ -417,19 +413,19 @@
           "segments": 91642
         },
         "he": {
-          "editions": 30,
-          "segments": 90639
+          "editions": 27,
+          "segments": 89953
         }
       },
-      "editions": 93,
+      "editions": 90,
       "item": "Siddur / Liturgy",
       "licenses": {
         "cc-by": 31,
         "cc0": 32,
-        "public-domain": 30
+        "public-domain": 27
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 51
+      "works": 50
     },
     {
       "by_language": {
@@ -438,43 +434,44 @@
           "segments": 18134
         },
         "he": {
-          "editions": 40,
-          "segments": 80228
+          "editions": 34,
+          "segments": 70110
         }
       },
-      "editions": 91,
+      "editions": 85,
       "item": "Zohar / Kabbalah",
       "licenses": {
         "cc-by": 8,
         "cc0": 40,
-        "public-domain": 43
+        "public-domain": 37
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 60
+      "works": 59
     },
     {
       "by_language": {
         "en": {
-          "editions": 119,
-          "segments": 24278
+          "editions": 118,
+          "segments": 24210
         },
         "he": {
-          "editions": 91,
-          "segments": 100000
+          "editions": 82,
+          "segments": 93311
         }
       },
-      "editions": 210,
+      "editions": 200,
       "item": "Mussar / Jewish Thought",
       "licenses": {
         "cc-by": 38,
         "cc0": 82,
-        "public-domain": 90
+        "public-domain": 80
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
-      "works": 119
+      "works": 116
     }
   ],
   "editions": 8178,
+  "rights_hold_editions": 405,
   "segments": 3128212,
   "segments_by_classification": {
     "commentary": 502945,
@@ -647,5 +644,7 @@
       "work": "Ben Yehoyada on Horayot"
     }
   ],
+  "usable_editions": 7773,
+  "usable_segments": 2956433,
   "works": 5711
 }

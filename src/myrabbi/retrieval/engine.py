@@ -122,6 +122,7 @@ class Retriever:
             "ON e.edition_id=s.edition_id AND json_extract(e.body,'$.content_version')="
             "s.edition_version WHERE s.ref=? AND e.record_version=("
             "SELECT MAX(record_version) FROM editions WHERE edition_id=e.edition_id) "
+            "AND json_extract(e.body,'$.verification_status')<>'RIGHTS_HOLD' "
             "ORDER BY e.version_title",
             (canonical_ref,),
         ).fetchall()
@@ -151,7 +152,8 @@ class Retriever:
             "JOIN editions e ON e.edition_id=s.edition_id AND "
             "json_extract(e.body,'$.content_version')=s.edition_version "
             "WHERE fts MATCH ? AND e.record_version=("
-            "SELECT MAX(record_version) FROM editions WHERE edition_id=e.edition_id)"
+            "SELECT MAX(record_version) FROM editions WHERE edition_id=e.edition_id) "
+            "AND json_extract(e.body,'$.verification_status')<>'RIGHTS_HOLD'"
         )
         args: list[object] = [match]
         if language:
@@ -180,6 +182,7 @@ class Retriever:
             "s.edition_version WHERE s.edition_id=? AND s.edition_version=? "
             "AND s.ordinal BETWEEN ? AND ? AND e.record_version=("
             "SELECT MAX(record_version) FROM editions WHERE edition_id=e.edition_id) "
+            "AND json_extract(e.body,'$.verification_status')<>'RIGHTS_HOLD' "
             "ORDER BY s.ordinal",
             (hit.edition_id, row[0], row[1] - before, row[1] + after),
         ).fetchall()

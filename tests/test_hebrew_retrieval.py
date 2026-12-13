@@ -275,3 +275,28 @@ def test_index_build_is_idempotent(ret: Retriever) -> None:
 
 def test_empty_or_symbol_only_query_returns_nothing(ret: Retriever) -> None:
     assert ret.search("   ") == [] and ret.search("???") == []
+
+
+# ---- rights hold --------------------------------------------------------------------------------------
+
+
+def test_rights_held_edition_is_invisible_to_retrieval_and_not_quotable(ret: Retriever) -> None:
+    from myrabbi.library.models import VerificationStatus
+    from myrabbi.sources.license import LicenseClass
+
+    store_ = ret._store
+    ed = next(e for e in store_.editions() if e.version_title == "Heb Other Ed")
+    assert any(h.version_title == "Heb Other Ed" for h in ret.lookup_ref("Berakhot 2a:1"))
+    store_.mark_status(ed.edition_id, VerificationStatus.RIGHTS_HOLD)
+    assert all(h.version_title != "Heb Other Ed" for h in ret.lookup_ref("Berakhot 2a:1"))
+    assert all(h.version_title != "Heb Other Ed" for h in ret.search("אין לעשות הדבר אלא ביום חול"))
+    seg = store_.get("Berakhot 2a:1", "Heb Other Ed")
+    assert seg is not None
+    from myrabbi.sources.license import classify_license
+
+    cls = classify_license(seg.edition.license)
+    assert cls is LicenseClass.UNKNOWN and not store_.policy.may_quote(cls)
+    # history is retained: the hold is a new record version, not an overwrite
+    latest = store_.latest_edition(ed.edition_id)
+    assert latest is not None and latest.verification_status is VerificationStatus.RIGHTS_HOLD
+    assert latest.record_version == ed.record_version + 1
