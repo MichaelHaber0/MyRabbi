@@ -21,7 +21,8 @@ from myrabbi.constitution import load_constitution, screen_user_text
 from myrabbi.errors import FailClosedError
 from myrabbi.privacy import UserContext, UserIdHasher
 from myrabbi.transport import InboundDeduper, InboundMessage, WhatsAppTransport
-from myrabbi.validation import DraftAnswer, NoticeKind
+from myrabbi.transport.ratelimit import RateDecision, RateLimiter
+from myrabbi.validation import DraftAnswer, NoticeKind, OutboundMessage
 from myrabbi.verification import (
     NO_PROFILE,
     LayeredVerifier,
@@ -38,6 +39,7 @@ class Outcome(StrEnum):
     SOURCES_ONLY = "sources-only"  # verified quotations, explicitly NOT an answer
     ABSTAINED = "abstained"
     REFUSED = "refused"
+    RATE_LIMITED = "rate-limited"
     DUPLICATE = "duplicate"
     ERROR = "error"
 
@@ -97,7 +99,9 @@ class MessageProcessor:
         responder: Responder | None = None,
         classifier: Classifier | None = None,
         profiles: ProfileProvider | None = None,
+        limiter: RateLimiter | None = None,
     ) -> None:
+        self._limiter = limiter
         self._hasher = hasher
         self._deduper = deduper
         self._verifier = verifier
@@ -109,11 +113,18 @@ class MessageProcessor:
         self._classifier: Classifier = classifier or FailClosedClassifier()
         self._profiles: ProfileProvider = profiles or NoProfiles()
 
-    def _notice(self, recipient: str, kind: NoticeKind) -> None:
-        self._transport.send(recipient, self._authorizer.notice(kind))
+    def _send(self, message_id: str, recipient: str, message: OutboundMessage) -> None:
+        """Record SENDING before the transport call so a crash here is never re-sent."""
+        self._deduper.mark_sending(message_id)
+        self._transport.send(recipient, message)
+        self._deduper.complete(message_id)
+
+    def _notice(self, message_id: str, recipient: str, kind: NoticeKind) -> None:
+        self._send(message_id, recipient, self._authorizer.notice(kind))
 
     def handle(self, inbound: InboundMessage) -> Outcome:
         sender = inbound.sender_id
+        mid = inbound.provider_message_id
         try:
             load_constitution()  # C12: re-verify the pinned constitution before acting
             ctx = self._hasher.context_for(sender)
@@ -123,6 +134,18 @@ class MessageProcessor:
                     AuditEvent(kind="inbound", user_hash=ctx.user_id, outcome="duplicate")
                 )
                 return Outcome.DUPLICATE
+
+            if self._limiter is not None:
+                verdict = self._limiter.check(ctx.user_id)
+                if verdict is not RateDecision.ALLOW:
+                    self._audit.append(
+                        AuditEvent(kind="inbound", user_hash=ctx.user_id, outcome="rate-limited")
+                    )
+                    if verdict is RateDecision.LIMITED_NOTIFY:
+                        self._notice(mid, sender, NoticeKind.RATE_LIMITED)
+                    else:
+                        self._deduper.complete(mid)
+                    return Outcome.RATE_LIMITED
 
             screen = screen_user_text(inbound.text)
             if screen.blocked:
@@ -135,7 +158,7 @@ class MessageProcessor:
                         detail={"flags": ",".join(screen.flags)},
                     )
                 )
-                self._notice(sender, NoticeKind.REFUSED)
+                self._notice(mid, sender, NoticeKind.REFUSED)
                 return Outcome.REFUSED
 
             qclass, refs = self._classifier.classify(inbound.text)
@@ -164,20 +187,20 @@ class MessageProcessor:
                     },
                 )
             )
-            self._transport.send(sender, decision.message)
+            self._send(mid, sender, decision.message)
             if decision.level is ReleaseLevel.DEFINITIVE:
                 return Outcome.ANSWERED
             if decision.level is ReleaseLevel.NON_DEFINITIVE_SOURCES:
                 return Outcome.SOURCES_ONLY
             return Outcome.ABSTAINED
         except FailClosedError as exc:
-            self._fail_closed(sender, type(exc).__name__)
+            self._fail_closed(mid, sender, type(exc).__name__)
             return Outcome.ERROR
         except Exception as exc:
-            self._fail_closed(sender, type(exc).__name__)
+            self._fail_closed(mid, sender, type(exc).__name__)
             return Outcome.ERROR
 
-    def _fail_closed(self, recipient: str, reason: str) -> None:
+    def _fail_closed(self, mid: str, recipient: str, reason: str) -> None:
         """Best effort: audit the failure and send a fixed notice. Never raise, never leak."""
         with contextlib.suppress(FailClosedError):
             self._audit.append(
@@ -185,4 +208,4 @@ class MessageProcessor:
             )
         # Last-resort silence is the safe behaviour if even the fixed notice cannot be sent.
         with contextlib.suppress(Exception):
-            self._notice(recipient, NoticeKind.ERROR)
+            self._notice(mid, recipient, NoticeKind.ERROR)

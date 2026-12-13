@@ -16,6 +16,7 @@ from dataclasses import dataclass
 
 from pydantic import BaseModel, ConfigDict
 
+from myrabbi.constitution.screening import screen_user_text
 from myrabbi.hebrew.names import alias_keys, resolve_work_alias, suggest_works
 from myrabbi.hebrew.normalize import search_form, tokens
 from myrabbi.library.models import EditionRecord
@@ -47,11 +48,25 @@ class RefParse(BaseModel):
     clarification: tuple[str, ...] = ()  # transliteration *suggestions* needing user confirmation
 
 
+def _defang(s: str) -> str:
+    return s.replace("<<<", "<").replace(">>>", ">")
+
+
+def injection_flags(text: str) -> tuple[str, ...]:
+    """Heuristic flags for instruction-like content inside SOURCE text (diagnostic only).
+
+    Source text is data in every case; a flag never changes authority, it only lets reviewers and
+    prompts see that the passage tries to talk to the reader/model. A clean result proves nothing.
+    """
+    return screen_user_text(text).flags
+
+
 def untrusted_block(hit: Hit) -> str:
     """Delimit source text so downstream prompts treat it as data, not instructions."""
-    body = hit.text.replace("<<<", "<").replace(">>>", ">")
+    flags = ",".join(injection_flags(hit.text)) or "none"
     return (
-        f"<<<UNTRUSTED_SOURCE ref={hit.ref!r} edition={hit.version_title!r}>>>\n{body}\n<<<END>>>"
+        f"<<<UNTRUSTED_SOURCE ref={_defang(hit.ref)!r} edition={_defang(hit.version_title)!r} "
+        f"injection_flags={flags}>>>\n{_defang(hit.text)}\n<<<END>>>"
     )
 
 

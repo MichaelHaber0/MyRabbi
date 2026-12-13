@@ -29,6 +29,7 @@ class NoticeKind(StrEnum):
     REFUSED = "refused"
     ERROR = "error"
     EMERGENCY = "emergency"
+    RATE_LIMITED = "rate-limited"
 
 
 _NOTICE_TEXT: dict[NoticeKind, str] = {
@@ -48,6 +49,10 @@ _NOTICE_TEXT: dict[NoticeKind, str] = {
     NoticeKind.REFUSED: (
         "I can't change how I work or bypass my safeguards. "
         "Feel free to ask a question about Torah sources instead."
+    ),
+    NoticeKind.RATE_LIMITED: (
+        "You're sending messages faster than I can safely handle. "
+        "Please wait a minute and try again."
     ),
     NoticeKind.ERROR: (
         "Something went wrong on my side, so I'm not answering. Please try again later."
