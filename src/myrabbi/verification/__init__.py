@@ -6,12 +6,6 @@ from myrabbi.verification.annotations import (
     InMemoryAnnotations,
     SegmentAnnotation,
 )
-from myrabbi.verification.approved import (
-    ApprovedAnswer,
-    ApprovedAnswerError,
-    ApprovedAnswerLibrary,
-    PinnedEvidence,
-)
 from myrabbi.verification.authorizer import (
     AUTHORIZER_ID,
     OutboundAuthorizer,
@@ -54,16 +48,12 @@ __all__ = [
     "NA_RULES",
     "NO_PROFILE",
     "AnnotationProvider",
-    "ApprovedAnswer",
-    "ApprovedAnswerError",
-    "ApprovedAnswerLibrary",
     "EvidenceRole",
     "InMemoryAnnotations",
     "Layer",
     "LayerVerdict",
     "LayeredVerifier",
     "OutboundAuthorizer",
-    "PinnedEvidence",
     "ProfileSnapshot",
     "ReleaseDecision",
     "ReleaseLevel",

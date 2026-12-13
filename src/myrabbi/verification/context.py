@@ -4,21 +4,9 @@ from __future__ import annotations
 
 from pydantic import BaseModel, ConfigDict, Field
 
+from myrabbi.authority.scope import NO_PROFILE, ProfileSnapshot
 from myrabbi.classification.classes import QuestionClass
 from myrabbi.validation.answer import DraftAnswer
-
-
-class ProfileSnapshot(BaseModel):
-    """What verification may know about the asker: only what they voluntarily declared."""
-
-    model_config = ConfigDict(frozen=True)
-
-    version: str = Field(min_length=1)
-    digest: str = Field(min_length=1)
-    tradition: str | None = None  # None = not declared. Never inferred.
-
-
-NO_PROFILE = ProfileSnapshot(version="none", digest="none", tradition=None)
 
 
 class VersionPins(BaseModel):
@@ -40,3 +28,6 @@ class VerificationRequest(BaseModel):
     pins: VersionPins
     draft: DraftAnswer
     approved_answer_id: str | None = None  # set only by the trusted approved-library lookup
+
+
+__all__ = ["NO_PROFILE", "ProfileSnapshot", "VerificationRequest", "VersionPins"]

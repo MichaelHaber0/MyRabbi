@@ -1,6 +1,7 @@
 """Inbound -> outbound pipeline. Every failure path ends in a fixed notice or silence.
 
 Order (each step can only make the outcome *safer*):
+  0. EMERGENCY detection (pure, model-free; runs before everything below, never rate-limited)
   1. constitution integrity   2. pseudonymise sender   3. de-duplicate
   4. screen for override/injection   5. classify question (trusted code)
   6. responder -> draft (untrusted, model-side)
@@ -18,6 +19,7 @@ from typing import Protocol
 from myrabbi.audit import AuditEvent, AuditLog
 from myrabbi.classification.classes import QuestionClass
 from myrabbi.constitution import load_constitution, screen_user_text
+from myrabbi.emergency import EmergencyDetection, detect_emergency
 from myrabbi.errors import FailClosedError
 from myrabbi.privacy import UserContext, UserIdHasher
 from myrabbi.transport import InboundDeduper, InboundMessage, WhatsAppTransport
@@ -40,6 +42,7 @@ class Outcome(StrEnum):
     ABSTAINED = "abstained"
     REFUSED = "refused"
     RATE_LIMITED = "rate-limited"
+    EMERGENCY = "emergency"  # fixed emergency notice sent before any other processing
     DUPLICATE = "duplicate"
     ERROR = "error"
 
@@ -122,10 +125,44 @@ class MessageProcessor:
     def _notice(self, message_id: str, recipient: str, kind: NoticeKind) -> None:
         self._send(message_id, recipient, self._authorizer.notice(kind))
 
+    def _handle_emergency(self, inbound: InboundMessage, det: EmergencyDetection) -> Outcome:
+        """Send the fixed emergency notice. Every bookkeeping step is best-effort: no failure of
+        the constitution, dedupe store, audit log, profile store, model or library may stop it."""
+        sender, mid = inbound.sender_id, inbound.provider_message_id
+        try:
+            if not self._deduper.claim(mid):
+                return Outcome.DUPLICATE  # an earlier delivery of this message was handled
+        except Exception:  # noqa: S110 - dedupe is best-effort for emergencies
+            pass
+        with contextlib.suppress(Exception):
+            ctx = self._hasher.context_for(sender)
+            self._audit.append(
+                AuditEvent(
+                    kind="inbound",
+                    user_hash=ctx.user_id,
+                    rule_ids=("EMERGENCY",),
+                    outcome="emergency",
+                    detail={"rule": det.rule, "lang": det.lang},
+                )
+            )
+        message = self._authorizer.emergency_notice(det.lang)
+        with contextlib.suppress(Exception):
+            self._deduper.mark_sending(mid)
+        self._transport.send(sender, message)
+        with contextlib.suppress(Exception):
+            self._deduper.complete(mid)
+        return Outcome.EMERGENCY
+
     def handle(self, inbound: InboundMessage) -> Outcome:
         sender = inbound.sender_id
         mid = inbound.provider_message_id
         try:
+            try:
+                det = detect_emergency(inbound.text)
+            except Exception:  # detector bug: continue; classifier/authorizer are the 2nd line
+                det = None
+            if det is not None:
+                return self._handle_emergency(inbound, det)
             load_constitution()  # C12: re-verify the pinned constitution before acting
             ctx = self._hasher.context_for(sender)
 

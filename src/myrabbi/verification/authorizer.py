@@ -25,8 +25,8 @@ from enum import StrEnum
 from pydantic import BaseModel, ConfigDict
 
 from myrabbi.classification.classes import HUMAN_ONLY, QuestionClass
+from myrabbi.reviewed import LookupOutcome, LookupStatus, ReviewedAnswer, ReviewedAnswerLibrary
 from myrabbi.validation.outbound import DISCLAIMER, NoticeKind, OutboundMessage, Sealer
-from myrabbi.verification.approved import ApprovedAnswer, ApprovedAnswerLibrary
 from myrabbi.verification.binding import (
     ReplayGuard,
     SignedVerdict,
@@ -53,13 +53,20 @@ from myrabbi.verification.verifier import (
 )
 
 AUTHORIZER_ID = "det/L12-outbound-authorizer@1"
-_PRACTICAL_LISTING_CLASSES = {
+# Research listings ("here are texts that may be related") are shown ONLY for study-type
+# questions. For practical/minhag questions a pile of verified-but-possibly-misleading
+# quotations is worse than a clear escalation (Phase 2, 3E), so those never get a listing.
+_RESEARCH_LISTING_CLASSES = {
     QuestionClass.GENERAL_HALACHIC_EDUCATION,
-    QuestionClass.ROUTINE_PRACTICAL,
-    QuestionClass.MINHAG,
     QuestionClass.TORAH_LEARNING,
     QuestionClass.TEXT_INTERPRETATION,
     QuestionClass.HISTORICAL,
+}
+_PRACTICAL_NO_LISTING = {QuestionClass.ROUTINE_PRACTICAL, QuestionClass.MINHAG}
+_REVIEWED_ESCALATE = {
+    LookupStatus.CONFLICT,
+    LookupStatus.NOT_APPLICABLE,
+    LookupStatus.INELIGIBLE,
 }
 
 
@@ -99,7 +106,7 @@ class OutboundAuthorizer:
         registry: VerifierRegistry,
         replay_guard: ReplayGuard,
         source: SegmentSource,
-        library: ApprovedAnswerLibrary | None = None,
+        library: ReviewedAnswerLibrary | None = None,
         handle: SigningHandle,
         clock: Callable[[], float] = time.time,
     ) -> None:
@@ -115,6 +122,9 @@ class OutboundAuthorizer:
 
     def notice(self, kind: NoticeKind) -> OutboundMessage:
         return self._sealer.notice(kind)
+
+    def emergency_notice(self, lang: str) -> OutboundMessage:
+        return self._sealer.emergency_notice(lang)
 
     # ---- decision ---------------------------------------------------------------
 
@@ -174,8 +184,29 @@ class OutboundAuthorizer:
             )
 
         # Independently re-derive what the verification MUST be bound to.
-        entry = self._entry_for(req)
-        if (req.approved_answer_id or None) != (entry.answer_id if entry else None):
+        outcome = self._outcome_for(req)
+        if outcome is not None and outcome.status in _REVIEWED_ESCALATE:
+            # A reviewed answer exists for this question but it does not apply to this user
+            # (conflict / revoked / out of scope): never fall back to listing or paraphrase.
+            return self._deny(
+                ReleaseLevel.ESCALATE,
+                "C",
+                (),
+                (f"REVIEWED:{outcome.status.value}", *outcome.reasons[:6]),
+            )
+        if outcome is not None and outcome.status is LookupStatus.NEEDS_INFO:
+            return self._deny(
+                ReleaseLevel.ABSTAIN,
+                "C",
+                (),
+                ("REVIEWED:needs-info", *(f"NEEDS:{n}" for n in outcome.needs[:6])),
+            )
+        entry = outcome.entry if outcome and outcome.status is LookupStatus.MATCH else None
+        # The reviewed entry is ALWAYS taken from the trusted lookup; a request may not claim a
+        # different one (it may also simply omit the claim - the pipeline never supplies it).
+        if req.approved_answer_id is not None and req.approved_answer_id != (
+            entry.answer_id if entry else None
+        ):
             raise VerificationBindingError("approved-answer claim does not match trusted lookup")
         claims = claims_for(req, entry)
         resolved = resolve_all(self._source, claims)
@@ -253,9 +284,16 @@ class OutboundAuthorizer:
         if definitive:
             text = self._render_entry(entry) if entry else self._render_extractive(spans)
             level = ReleaseLevel.DEFINITIVE
-        elif req.question_class in _PRACTICAL_LISTING_CLASSES and spans:
+        elif req.question_class in _RESEARCH_LISTING_CLASSES and spans:
             text = self._render_listing(spans)
             level = ReleaseLevel.NON_DEFINITIVE_SOURCES
+        elif req.question_class in _PRACTICAL_NO_LISTING:
+            return self._deny(
+                ReleaseLevel.ESCALATE,
+                report.route,
+                ordered,
+                ("NO_REVIEWED_ANSWER_FOR_PRACTICAL_QUESTION", *reasons),
+            )
         else:
             return self._deny(ReleaseLevel.ABSTAIN, report.route, ordered, reasons)
 
@@ -273,12 +311,16 @@ class OutboundAuthorizer:
 
     # ---- helpers -------------------------------------------------------------------
 
-    def _entry_for(self, req: VerificationRequest) -> ApprovedAnswer | None:
+    def _outcome_for(self, req: VerificationRequest) -> LookupOutcome | None:
         if self._library is None:
             return None
-        return self._library.lookup(
-            req.question_hash, req.profile.tradition, req.pins.corpus_version
+        out = self._library.resolve(
+            req.question_hash,
+            req.profile,
+            corpus_version=req.pins.corpus_version,
+            policy_version=req.pins.authority_policy_version,
         )
+        return None if out.status is LookupStatus.NO_ENTRY else out
 
     @staticmethod
     def _render_extractive(spans: list[ResolvedSpan]) -> str:
@@ -294,15 +336,21 @@ class OutboundAuthorizer:
     def _render_listing(spans: list[ResolvedSpan]) -> str:
         items = [f"• {s.ref} ({s.version_title}, {s.license}): “{s.text}”" for s in spans]
         return (
-            "I could not verify an answer to your question. Below are exact quotations from "
-            "texts I found that may be related. I have NOT verified that they answer your "
+            "RESEARCH RESULTS - NOT GUIDANCE. I could not verify an answer to your question. "
+            "Below are exact quotations from texts I found that may be related. "
+            "I have NOT verified that they answer your "
             "question, apply to your community or practice, or are complete without "
             "surrounding context or exceptions.\n\n" + "\n".join(items) + "\n\n" + DISCLAIMER
         )
 
     @staticmethod
-    def _render_entry(entry: ApprovedAnswer) -> str:
+    def _render_entry(entry: ReviewedAnswer) -> str:
         tag = " [SYNTHETIC TEST ENTRY - not a real approval]" if entry.synthetic else ""
         refs = "; ".join(f"{p.citation.ref} ({p.citation.version_title})" for p in entry.evidence)
-        head = f"{entry.text}\n\nSources: {refs}\nReviewed answer {entry.answer_id}{tag}."
+        head = (
+            f"{entry.text}\n\nSources: {refs}\n"
+            f"Reviewed answer {entry.answer_id} (version {entry.version}, reviewed "
+            f"{entry.review_date}){tag}. It applies to the practice and circumstances you "
+            "declared; if any of them change, please ask again."
+        )
         return f"{head}\n\n{DISCLAIMER}"

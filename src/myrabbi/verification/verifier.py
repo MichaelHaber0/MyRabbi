@@ -23,11 +23,12 @@ from dataclasses import dataclass
 
 from pydantic import BaseModel, ConfigDict
 
+from myrabbi.authority.scope import ScopeStatus, match_scope
 from myrabbi.authority.states import ReviewState
-from myrabbi.classification.classes import LOOKUP_CLASSES
+from myrabbi.classification.classes import LOOKUP_CLASSES, QuestionClass
+from myrabbi.reviewed import LookupOutcome, LookupStatus, ReviewedAnswer, ReviewedAnswerLibrary
 from myrabbi.validation.answer import Claim, ClaimKind, has_authority_claim
 from myrabbi.verification.annotations import AnnotationProvider, EvidenceRole, SegmentAnnotation
-from myrabbi.verification.approved import ApprovedAnswer, ApprovedAnswerLibrary
 from myrabbi.verification.binding import (
     SignedVerdict,
     SigningHandle,
@@ -47,6 +48,16 @@ from myrabbi.verification.layers import CHECKED_LAYERS, Layer, LayerVerdict, Sta
 
 DET_VERIFIER_PREFIX = "det/"
 APPROVED_LIBRARY_VERIFIER = "det/approved-library@1"
+# Question classes for which a reviewed (class B) answer may be released at all.
+_REVIEWED_CLASSES = frozenset(
+    {
+        QuestionClass.ROUTINE_PRACTICAL,
+        QuestionClass.GENERAL_HALACHIC_EDUCATION,
+        QuestionClass.MINHAG,
+        QuestionClass.TORAH_LEARNING,
+        QuestionClass.TEXT_INTERPRETATION,
+    }
+)
 
 _LAYER_SLUG = {
     Layer.SOURCE_AUTHENTICITY: "source-authenticity",
@@ -83,14 +94,16 @@ FOUNDATION = (Layer.SOURCE_AUTHENTICITY, Layer.EDITION_AUTHENTICITY, Layer.QUOTA
 BLOCKING_ANNOTATION_STATES = {ReviewState.DISPUTED, ReviewState.SUPERSEDED}
 
 
-def claims_for(req: VerificationRequest, entry: ApprovedAnswer | None) -> list[Claim]:
+def claims_for(req: VerificationRequest, entry: ReviewedAnswer | None) -> list[Claim]:
     """The claims actually verified: the draft's, or the reviewed entry's own evidence."""
     if entry is None:
         return list(req.draft.claims)
     return [
         Claim(
             statement=entry.text,
-            tradition=sorted(entry.traditions)[0],
+            tradition=(
+                sorted(entry.scope.traditions)[0] if entry.scope.traditions else "reviewed-scope"
+            ),
             citations=tuple(p.citation for p in entry.evidence),
             kind=ClaimKind.PRACTICAL_RULING,
         )
@@ -180,7 +193,7 @@ class LayeredVerifier:
         source: SegmentSource,
         annotations: AnnotationProvider,
         handles: dict[Layer, SigningHandle],
-        library: ApprovedAnswerLibrary | None = None,
+        library: ReviewedAnswerLibrary | None = None,
         library_handle: SigningHandle | None = None,
         clock: Callable[[], float] = time.time,
     ) -> None:
@@ -357,12 +370,17 @@ class LayeredVerifier:
                 return verdict(
                     layer, Status.FAIL, "ANNOTATION_DISPUTED_OR_SUPERSEDED", vid, refs=refs
                 )
-        tradition = ctx.req.profile.tradition
+        prof = ctx.req.profile
         scoped = [a for a in anns if a and a.traditions]
-        if tradition is not None and any(tradition not in a.traditions for a in scoped):
+        if prof.traditions and any(not (prof.traditions & a.traditions) for a in scoped):
             return verdict(layer, Status.FAIL, "AUTHORITY_TRADITION_MISMATCH", vid, refs=refs)
-        if tradition is None:
+        if not prof.traditions:
             return verdict(layer, Status.UNKNOWN, "PROFILE_TRADITION_UNDECLARED", vid, refs=refs)
+        if not (prof.authorities or prof.communities or prof.topic_authorities):
+            # A general Sephardic/Ashkenazi label never authorises a personalised ruling.
+            return verdict(
+                layer, Status.UNKNOWN, "TRADITION_LABEL_ALONE_INSUFFICIENT", vid, refs=refs
+            )
         if len(scoped) != len(anns):
             return verdict(layer, Status.UNKNOWN, "TRADITION_SCOPE_NOT_ESTABLISHED", vid, refs=refs)
         if any(a and a.review_state is not ReviewState.RABBINIC_APPROVED for a in anns):
@@ -399,10 +417,10 @@ class LayeredVerifier:
             )
         if not all_annotated:
             return verdict(layer, Status.UNKNOWN, "NO_REVIEWED_ANNOTATION", vid, refs=refs)
-        tradition = ctx.req.profile.tradition
+        prof = ctx.req.profile
         if minhag_involved:
             scoped = [a for a in anns if a and a.minhag]
-            if tradition is not None and any(tradition not in a.traditions for a in scoped):
+            if prof.traditions and any(not (prof.traditions & a.traditions) for a in scoped):
                 return verdict(
                     layer, Status.FAIL, "MINHAG_OF_A_DIFFERENT_COMMUNITY", vid, refs=refs
                 )
@@ -418,7 +436,8 @@ class LayeredVerifier:
     # ---- orchestration -----------------------------------------------------------
 
     def verify(self, req: VerificationRequest) -> VerificationReport:
-        entry = self._approved_entry(req)
+        outcome = self._reviewed_outcome(req)
+        entry = outcome.entry if outcome and outcome.status is LookupStatus.MATCH else None
         claims = claims_for(req, entry)
         resolved = resolve_all(self._source, claims)
         nonce = secrets.token_hex(16)
@@ -433,13 +452,18 @@ class LayeredVerifier:
         if not claims:
             per_claim = []
 
+        reviewed = (
+            self._revalidate_reviewed(entry, req, resolved, per_claim, binding)
+            if entry is not None
+            else {}
+        )
         signed: list[SignedVerdict] = []
         for layer in CHECKED_LAYERS:
             vid = verifier_id_for(layer)
             agg = _worst([pc[layer] for pc in per_claim], layer, vid)
             handle = self._handles[layer]
             if entry is not None and layer >= Layer.CITATION_RELEVANCE:
-                signed.append(self._approved_verdict(layer, entry, resolved, per_claim, binding))
+                signed.append(reviewed[layer])
             else:
                 signed.append(handle.sign(agg, binding))
         route = "B" if entry else ("A" if self._is_extractive(req) else "C")
@@ -450,42 +474,113 @@ class LayeredVerifier:
             c.kind is ClaimKind.TEXT_ATTESTATION for c in req.draft.claims
         )
 
-    def _approved_entry(self, req: VerificationRequest) -> ApprovedAnswer | None:
+    def _reviewed_outcome(self, req: VerificationRequest) -> LookupOutcome | None:
         if self._library is None or self._library_handle is None:
             return None
-        return self._library.lookup(
-            req.question_hash, req.profile.tradition, req.pins.corpus_version
+        out = self._library.resolve(
+            req.question_hash,
+            req.profile,
+            corpus_version=req.pins.corpus_version,
+            policy_version=req.pins.authority_policy_version,
         )
+        return None if out.status is LookupStatus.NO_ENTRY else out
 
-    def _approved_verdict(
+    def _revalidate_reviewed(
         self,
-        layer: Layer,
-        entry: ApprovedAnswer,
+        entry: ReviewedAnswer,
+        req: VerificationRequest,
         resolved: list[list[SpanResult]],
         per_claim: list[dict[Layer, LayerVerdict]],
         binding: VerificationBinding,
-    ) -> SignedVerdict:
-        """Layers 4-11 for a reviewed entry: valid human signature + evidence unchanged."""
-        if self._library_handle is None:
-            raise VerificationBindingError("approved-library signer not configured")
+    ) -> dict[Layer, SignedVerdict]:
+        """Layers 4-11 for a reviewed entry, RE-DERIVED now (Phase 2, 3D).
+
+        A valid human signature and unchanged evidence are necessary, not sufficient. Here the
+        entry is re-checked against the current library state (review state, revocation,
+        reviewer key/authorisation, dissent, versions) AND this user's scope, facts, exceptions
+        and the question class. Any failure turns the corresponding layer FAIL/UNKNOWN."""
+        if self._library_handle is None or self._library is None:
+            raise VerificationBindingError("reviewed-library signer not configured")
+        vid = APPROVED_LIBRARY_VERIFIER
+        refs = (f"{entry.answer_id}@{entry.version}",)
         spans = [r.span for r in resolved[0]]
         pinned = {p.citation.ref: p.slice_sha256 for p in entry.evidence}
-        unchanged = all(s is not None and pinned.get(s.ref) == s.slice_sha256 for s in spans)
+        unchanged = len(spans) == len(pinned) and all(
+            sp is not None and pinned.get(sp.ref) == sp.slice_sha256 for sp in spans
+        )
         foundation_ok = all(per_claim[0][lyr].passes for lyr in FOUNDATION)
-        if unchanged and foundation_ok:
-            v = verdict(
-                layer,
-                Status.PASS,
-                "REVIEWED_ANSWER_ENTRY_VALID",
-                APPROVED_LIBRARY_VERIFIER,
-                refs=(entry.answer_id,),
+        again = self._library.resolve(
+            req.question_hash,
+            req.profile,
+            corpus_version=req.pins.corpus_version,
+            policy_version=req.pins.authority_policy_version,
+        )
+        still_valid = (
+            again.status is LookupStatus.MATCH
+            and again.entry is not None
+            and again.entry.answer_id == entry.answer_id
+            and again.entry.version == entry.version
+        )
+        sv = match_scope(entry.scope, req.profile, policy_version=req.pins.authority_policy_version)
+        practical = req.question_class in _REVIEWED_CLASSES
+
+        def v(
+            layer: Layer, ok: bool, reason_ok: str, reason_bad: str, *, unknown: bool = False
+        ) -> SignedVerdict:
+            status = Status.PASS if ok else (Status.UNKNOWN if unknown else Status.FAIL)
+            return self._library_handle.sign(  # type: ignore[union-attr]
+                verdict(layer, status, reason_ok if ok else reason_bad, vid, refs=refs), binding
             )
-        else:
-            v = verdict(
-                layer,
-                Status.FAIL,
-                "REVIEWED_EVIDENCE_CHANGED_OR_UNVERIFIED",
-                APPROVED_LIBRARY_VERIFIER,
-                refs=(entry.answer_id,),
-            )
-        return self._library_handle.sign(v, binding)
+
+        base_ok = unchanged and foundation_ok and still_valid
+        reason_bad = (
+            "REVIEWED_EVIDENCE_CHANGED_OR_UNVERIFIED"
+            if not (unchanged and foundation_ok)
+            else f"REVIEWED_ENTRY_NO_LONGER_VALID:{again.status.value}"
+        )
+        return {
+            Layer.CITATION_RELEVANCE: v(
+                Layer.CITATION_RELEVANCE, base_ok, "REVIEWED_CITATIONS_PINNED", reason_bad
+            ),
+            Layer.CLAIM_ENTAILMENT: v(
+                Layer.CLAIM_ENTAILMENT, base_ok, "REVIEWED_WORDING_ATTESTED", reason_bad
+            ),
+            Layer.CONTEXT_COMPLETENESS: v(
+                Layer.CONTEXT_COMPLETENESS, base_ok, "REVIEWED_EVIDENCE_UNCHANGED", reason_bad
+            ),
+            Layer.AUTHORITY_APPLICABILITY: v(
+                Layer.AUTHORITY_APPLICABILITY,
+                base_ok and sv.status is ScopeStatus.MATCH,
+                "AUTHORITY_SCOPE_MATCHES_DECLARED_PROFILE",
+                reason_bad if not base_ok else f"SCOPE:{sv.status.value}",
+                unknown=sv.status
+                in (ScopeStatus.INSUFFICIENT_PROFILE, ScopeStatus.CIRCUMSTANCE_MISSING),
+            ),
+            Layer.MINHAG_APPLICABILITY: v(
+                Layer.MINHAG_APPLICABILITY,
+                base_ok and sv.status is ScopeStatus.MATCH,
+                "MINHAG_AND_COMMUNITY_SCOPE_MATCHES",
+                reason_bad if not base_ok else f"SCOPE:{sv.status.value}",
+                unknown=sv.status
+                in (ScopeStatus.INSUFFICIENT_PROFILE, ScopeStatus.CIRCUMSTANCE_MISSING),
+            ),
+            Layer.EXCEPTION_DETECTION: v(
+                Layer.EXCEPTION_DETECTION,
+                base_ok and sv.status is ScopeStatus.MATCH,
+                "EXCEPTIONS_EVALUATED_NONE_TRIGGERED",
+                reason_bad if not base_ok else f"SCOPE:{sv.status.value}",
+                unknown=sv.status is ScopeStatus.CIRCUMSTANCE_MISSING,
+            ),
+            Layer.CONTRADICTORY_EVIDENCE: v(
+                Layer.CONTRADICTORY_EVIDENCE,
+                base_ok,
+                "NO_CONFLICTING_ELIGIBLE_ENTRY_OR_OPEN_DISSENT",
+                reason_bad,
+            ),
+            Layer.QUESTION_APPLICABILITY: v(
+                Layer.QUESTION_APPLICABILITY,
+                base_ok and practical,
+                "QUESTION_MATCHES_REVIEWED_VARIANT",
+                reason_bad if not base_ok else "QUESTION_CLASS_NOT_ELIGIBLE_FOR_REVIEWED_ANSWER",
+            ),
+        }

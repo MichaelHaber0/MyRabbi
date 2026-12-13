@@ -12,9 +12,9 @@ import time
 from collections.abc import Callable
 from dataclasses import dataclass
 
+from myrabbi.reviewed import ReviewedAnswerLibrary, ReviewerDirectory
 from myrabbi.validation.outbound import Sealer
 from myrabbi.verification.annotations import AnnotationProvider, InMemoryAnnotations
-from myrabbi.verification.approved import ApprovedAnswerLibrary
 from myrabbi.verification.authorizer import AUTHORIZER_ID, OutboundAuthorizer
 from myrabbi.verification.binding import ReplayGuard, SigningHandle, VerifierKind, VerifierRegistry
 from myrabbi.verification.evidence import SegmentSource
@@ -36,7 +36,8 @@ class VerificationStack:
     verifier: LayeredVerifier
     authorizer: OutboundAuthorizer
     replay: ReplayGuard
-    library: ApprovedAnswerLibrary
+    library: ReviewedAnswerLibrary
+    reviewers: ReviewerDirectory
 
 
 def build_stack(
@@ -70,7 +71,8 @@ def build_stack(
         frozenset({Layer.OUTBOUND_AUTHORIZATION}),
         derive_key(master_key, AUTHORIZER_ID),
     )
-    library = ApprovedAnswerLibrary(registry, production=production)
+    reviewers = ReviewerDirectory(production=production)
+    library = ReviewedAnswerLibrary(reviewers, production=production)
     guard = replay or ReplayGuard()
     verifier = LayeredVerifier(
         source=source,
@@ -89,4 +91,4 @@ def build_stack(
         handle=auth_handle,
         clock=clock,
     )
-    return VerificationStack(registry, verifier, authorizer, guard, library)
+    return VerificationStack(registry, verifier, authorizer, guard, library, reviewers)

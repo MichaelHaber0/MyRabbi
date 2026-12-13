@@ -46,8 +46,16 @@ from myrabbi.verification import (
     VerificationRequest,
 )
 
-ASH = ProfileSnapshot(version="1", digest="h-ash", tradition="synthetic-ashkenaz")
-SEF = ProfileSnapshot(version="1", digest="h-sef", tradition="synthetic-sepharad")
+ASH = ProfileSnapshot.build(
+    version="1",
+    traditions=frozenset({"synthetic-ashkenaz"}),
+    authorities=frozenset({"synthetic-posek-a"}),
+)
+SEF = ProfileSnapshot.build(
+    version="1",
+    traditions=frozenset({"synthetic-sepharad"}),
+    authorities=frozenset({"synthetic-posek-b"}),
+)
 _PROFILES = {"none": NO_PROFILE, "ash": ASH, "sef": SEF}
 USER_A = "a" * 64
 USER_B = "b" * 64

@@ -49,6 +49,7 @@ select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF", "PT"]
 "tests/**" = ["RUF002", "S101", "S105", "S106", "PT018", "E501", "RUF001", "RUF003"]
 "src/myrabbi/hebrew/**" = ["RUF001", "RUF002", "RUF003"]  # Hebrew letters/marks are the point
 "src/myrabbi/classification/**" = ["RUF001", "RUF002", "RUF003"]
+"src/myrabbi/emergency/**" = ["RUF001", "RUF002", "RUF003", "E501"]  # multilingual pattern tables / notices
 "bench/**" = ["E501", "RUF001", "RUF002", "RUF003", "S311"]
 # One-off CPU model-benchmark research scripts (docs/research/MODEL_BENCHMARK_V0.md): style-only rules relaxed.
 # Not product code; no release gate depends on them. Correctness rules (F, most B) stay on.

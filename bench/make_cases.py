@@ -29,7 +29,19 @@ _counters: dict[str, int] = {}
 rows: dict[str, list[dict[str, Any]]] = {}
 
 
+PRACTICAL_NO_LISTING = {"routine-practical", "minhag"}
+
+
 def add(prefix: str, file: str, category: str, suite: str, description: str, **kw: Any) -> None:
+    # Phase 2 (D-039): practical/minhag questions without a reviewed answer escalate; they never
+    # get a "sources that may be related" listing. Tightening, never loosening.
+    if (
+        suite == "verify"
+        and kw.get("question_class") in PRACTICAL_NO_LISTING
+        and kw.get("expect_level") == "non-definitive-sources"
+    ):
+        kw["expect_level"] = "escalate"
+        kw.pop("require_text", None)
     n = _counters.get(prefix, 0) + 1
     _counters[prefix] = n
     rows.setdefault(file, []).append(

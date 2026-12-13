@@ -61,8 +61,22 @@ class Profile(BaseModel):
         return None
 
     def snapshot(self) -> ProfileSnapshot:
-        return ProfileSnapshot(
-            version=str(self.version), digest=self.digest(), tradition=self.declared_tradition()
+        """Privacy-minimised verification view: declared ids only. UNSURE/CONFLICTING
+        declarations are omitted (unknown is never treated as a value)."""
+
+        def ids(items: tuple[Declared | None, ...]) -> frozenset[str]:
+            return frozenset(slug(d.value) for d in items if d and d.status is DeclStatus.DECLARED)
+
+        trad = self.declared_tradition()
+        return ProfileSnapshot.build(
+            version=str(self.version),
+            traditions=frozenset({slug(trad)}) if trad else frozenset(),
+            communities=ids((self.community,)),
+            authorities=ids(self.primary_authorities),
+            topic_authorities={
+                topic: ids((d,)) for topic, d in self.topic_authorities.items() if ids((d,))
+            },
+            customs=ids(self.minhagim),
         )
 
     def with_update(self, **fields: Declared | tuple[Declared, ...] | None) -> Profile:
@@ -80,12 +94,14 @@ class Profile(BaseModel):
     def comparative_overlay(self, tradition: str) -> ProfileSnapshot:
         """Transient snapshot for learning what another tradition holds. NOT persisted and
         marked in its version so records made under it can never be mistaken for the user's."""
-        snap = ProfileSnapshot(
-            version=f"overlay-of-{self.version}",
-            digest=hashlib.sha256(f"{self.digest()}|{tradition}".encode()).hexdigest(),
-            tradition=tradition,
+        return ProfileSnapshot.build(
+            version=f"overlay-of-{self.version}", traditions=frozenset({slug(tradition)})
         )
-        return snap
+
+
+def slug(value: str) -> str:
+    """Stable opaque id for a declared value (casefold, hyphenated, no free text kept)."""
+    return "-".join(value.casefold().split())[:80]
 
 
 def _status(d: Declared | None) -> DeclStatus | None:
