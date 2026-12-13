@@ -2,5 +2,5 @@
 
 STATUS: PROPOSED - NOT IMPLEMENTED in Phase 0. A model here only *drafts*; it is never
 trusted to verify (C08) and its output cannot reach a user except through
-validation.AnswerValidator.
+verification.OutboundAuthorizer.
 """

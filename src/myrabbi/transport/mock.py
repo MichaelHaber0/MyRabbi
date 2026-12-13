@@ -5,7 +5,7 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 from myrabbi.transport.base import WhatsAppTransport
-from myrabbi.validation.outbound import Sealer
+from myrabbi.validation.outbound import SealVerifier
 
 
 @dataclass(frozen=True, slots=True)
@@ -15,7 +15,7 @@ class DeliveredMessage:
 
 
 class MockWhatsAppTransport(WhatsAppTransport):
-    def __init__(self, sealer: Sealer) -> None:
+    def __init__(self, sealer: SealVerifier) -> None:
         super().__init__(sealer)
         self.outbox: list[DeliveredMessage] = []
 

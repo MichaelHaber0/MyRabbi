@@ -19,7 +19,9 @@ from myrabbi.privacy import UserIdHasher
 from myrabbi.sources import Edition, LicensePolicy, Provenance, SourceSegment, SourceStore
 from myrabbi.sources.models import sha256_text
 from myrabbi.transport import InboundDeduper, MockWhatsAppTransport
-from myrabbi.validation import AnswerValidator, Sealer
+from myrabbi.validation import Sealer
+from myrabbi.verification import InMemoryAnnotations, VersionPins
+from myrabbi.verification.wiring import VerificationStack, build_stack
 
 PEPPER = SecretStr("p" * 40)
 SENDER_A = "+15550000001"
@@ -98,9 +100,32 @@ def sealer() -> Sealer:
     return Sealer()
 
 
+PINS = VersionPins(
+    corpus_version="corpus-test-1",
+    constitution_version="constitution-test-1",
+    authority_policy_version="authority-policy-test-1",
+)
+MASTER_KEY = b"m" * 32
+
+
 @pytest.fixture
-def validator(verifier: CitationVerifier, sealer: Sealer) -> AnswerValidator:
-    return AnswerValidator(verifier, sealer)
+def annotation_store() -> InMemoryAnnotations:
+    return InMemoryAnnotations()
+
+
+@pytest.fixture
+def stack(
+    store: SourceStore, sealer: Sealer, annotation_store: InMemoryAnnotations
+) -> Iterator[VerificationStack]:
+    s = build_stack(
+        master_key=MASTER_KEY,
+        source=store,
+        sealer=sealer,
+        annotations=annotation_store,
+        production=False,
+    )
+    yield s
+    s.replay.close()
 
 
 @pytest.fixture
@@ -115,7 +140,7 @@ def hasher() -> UserIdHasher:
 
 @pytest.fixture
 def transport(sealer: Sealer) -> MockWhatsAppTransport:
-    return MockWhatsAppTransport(sealer)
+    return MockWhatsAppTransport(sealer.verifier())
 
 
 @pytest.fixture

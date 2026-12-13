@@ -1,21 +1,20 @@
-"""Outbound validation. Nothing reaches a transport without passing through here."""
+"""Draft models, fixed notices and sealing primitives.
 
-from myrabbi.validation.answer import (
-    AnswerValidator,
-    Claim,
-    DraftAnswer,
-    ModelVerification,
-    ValidationOutcome,
-)
-from myrabbi.validation.outbound import NoticeKind, OutboundMessage, Sealer
+Approval of outbound content lives in ``myrabbi.verification`` (layered verification and
+the ``OutboundAuthorizer``); this package only defines what may be proposed and how a
+sealed message is represented.
+"""
+
+from myrabbi.validation.answer import Claim, ClaimKind, DraftAnswer, has_authority_claim
+from myrabbi.validation.outbound import NoticeKind, OutboundMessage, Sealer, SealVerifier
 
 __all__ = [
-    "AnswerValidator",
     "Claim",
+    "ClaimKind",
     "DraftAnswer",
-    "ModelVerification",
     "NoticeKind",
     "OutboundMessage",
+    "SealVerifier",
     "Sealer",
-    "ValidationOutcome",
+    "has_authority_claim",
 ]

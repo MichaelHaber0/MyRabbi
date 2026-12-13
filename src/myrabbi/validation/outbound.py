@@ -55,23 +55,34 @@ class OutboundMessage:
     seal: str
 
 
-class Sealer:
-    def __init__(self, key: bytes | None = None) -> None:
-        self._key = key or secrets.token_bytes(32)
+class SealVerifier:
+    """Can check seals but cannot mint them. Transports hold only this."""
+
+    def __init__(self, key: bytes) -> None:
+        self._key = key
 
     def _mac(self, kind: str, text: str) -> str:
         msg = f"{kind}\n{text}".encode()
         return hmac.new(self._key, msg, hashlib.sha256).hexdigest()
 
+    def is_valid(self, message: object) -> bool:
+        if not isinstance(message, OutboundMessage):
+            return False
+        return hmac.compare_digest(message.seal, self._mac(message.kind, message.text))
+
+
+class Sealer(SealVerifier):
+    """Mints seals. Only the ``OutboundAuthorizer`` (layer 12) should ever hold one."""
+
+    def __init__(self, key: bytes | None = None) -> None:
+        super().__init__(key or secrets.token_bytes(32))
+
+    def verifier(self) -> SealVerifier:
+        return SealVerifier(self._key)
+
     def seal_answer(self, text: str) -> OutboundMessage:
-        """Only the AnswerValidator should call this, after all checks pass."""
         return OutboundMessage("answer", text, self._mac("answer", text))
 
     def notice(self, kind: NoticeKind) -> OutboundMessage:
         text = _NOTICE_TEXT[kind]
         return OutboundMessage("notice", text, self._mac("notice", text))
-
-    def is_valid(self, message: object) -> bool:
-        if not isinstance(message, OutboundMessage):
-            return False
-        return hmac.compare_digest(message.seal, self._mac(message.kind, message.text))

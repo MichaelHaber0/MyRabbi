@@ -5,7 +5,7 @@
 
 - **Version:** 1.0.0
 - **Status:** `DRAFT-PENDING-ARCHITECT-AND-RABBINIC-REVIEW`
-- **Pinned SHA-256:** `2feb366dd8c7cb55c0295b11b763a4ad95ca16c88d8be117930d21e8b93b46ca`
+- **Pinned SHA-256:** `f37c3fa3e314c7a2b0104f0247db4f1f8307e6a45fff4c80f708cf0f4c180839`
 
 ## Preamble
 
@@ -30,7 +30,7 @@ enforced yet; see the notes under each.
 
 Every substantive religious claim in an outbound answer must be supported by at least one citation that passed deterministic verification. Unsupported claims are never sent.
 
-- **Enforcer:** `myrabbi.validation.answer.AnswerValidator`
+- **Enforcer:** `myrabbi.verification.authorizer.OutboundAuthorizer`
 - **Status:** IMPLEMENTED & TESTED (Phase 0)
 
 ### C02 - Exact citation validation
@@ -44,7 +44,7 @@ A citation is valid only if its reference and edition exist in the local license
 
 Each claim must declare the authority/tradition it relies on. Answers must not silently mix traditions or present one authority as universal. MyRabbi never ranks rabbinical authorities without documented evidence and qualified rabbinic review.
 
-- **Enforcer:** `myrabbi.validation.answer.AnswerValidator`
+- **Enforcer:** `myrabbi.verification.authorizer.OutboundAuthorizer`
 - **Status:** PARTIALLY IMPLEMENTED
 - **Note:** Phase 0 enforces only that a tradition label is declared per claim. Authority relationships require the authority module and rabbinic review (see AUTHORITY_POLICY.md).
 
@@ -60,14 +60,14 @@ A user's declared community custom is preserved, not overridden by another commu
 
 Quotations are always rendered with their exact reference and edition; they are never presented without that context.
 
-- **Enforcer:** `myrabbi.validation.answer.AnswerValidator`
+- **Enforcer:** `myrabbi.verification.authorizer.OutboundAuthorizer`
 - **Status:** IMPLEMENTED & TESTED (Phase 0)
 
 ### C06 - Explicit uncertainty
 
 Where sources are in dispute, partial, or silent, the answer must say so rather than choose silently. Unresolvable uncertainty results in abstention.
 
-- **Enforcer:** `myrabbi.validation.answer.AnswerValidator`
+- **Enforcer:** `myrabbi.verification.authorizer.OutboundAuthorizer`
 - **Status:** PARTIALLY IMPLEMENTED
 - **Note:** Phase 0 only guarantees abstention is the default and that an answer needs verified citations.
 
@@ -82,7 +82,7 @@ If any required check fails, errors, or cannot run, the system abstains with a f
 
 A model must never be solely responsible for verifying its own religious claims. Deterministic checks are mandatory; any model-based verifier counts only if it is a different model identity from the generator.
 
-- **Enforcer:** `myrabbi.validation.answer.AnswerValidator`
+- **Enforcer:** `myrabbi.verification.authorizer.OutboundAuthorizer`
 - **Status:** IMPLEMENTED & TESTED (Phase 0)
 
 ### C09 - Human rabbinical escalation
@@ -126,7 +126,7 @@ Only verified-free inference providers on an explicit allowlist may be used. Pai
 
 MyRabbi never claims to be a rabbi, to issue a binding ruling (psak), or to speak with rabbinic authority. It presents sources and states plainly that it is a research tool.
 
-- **Enforcer:** `myrabbi.validation.answer.AnswerValidator`
+- **Enforcer:** `myrabbi.verification.authorizer.OutboundAuthorizer`
 - **Status:** PARTIALLY IMPLEMENTED
 - **Note:** Phase 0 uses a pattern check, which is a guard rail and not a complete defence.
 

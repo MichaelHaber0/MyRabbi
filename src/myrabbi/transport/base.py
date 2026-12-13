@@ -9,7 +9,7 @@ from datetime import datetime
 from pydantic import BaseModel, ConfigDict, Field
 
 from myrabbi.errors import UnverifiedOutboundError
-from myrabbi.validation.outbound import OutboundMessage, Sealer
+from myrabbi.validation.outbound import OutboundMessage, SealVerifier
 
 
 class InboundMessage(BaseModel):
@@ -22,7 +22,7 @@ class InboundMessage(BaseModel):
 
 
 class WhatsAppTransport(ABC):
-    def __init__(self, sealer: Sealer) -> None:
+    def __init__(self, sealer: SealVerifier) -> None:
         self._sealer = sealer
 
     def send(self, recipient_id: str, message: OutboundMessage) -> None:

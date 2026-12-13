@@ -7,7 +7,7 @@
       "id": "C01",
       "title": "Source-grounded answers",
       "text": "Every substantive religious claim in an outbound answer must be supported by at least one citation that passed deterministic verification. Unsupported claims are never sent.",
-      "enforcer": "myrabbi.validation.answer.AnswerValidator",
+      "enforcer": "myrabbi.verification.authorizer.OutboundAuthorizer",
       "status": "implemented"
     },
     {
@@ -21,7 +21,7 @@
       "id": "C03",
       "title": "Religious authority consistency",
       "text": "Each claim must declare the authority/tradition it relies on. Answers must not silently mix traditions or present one authority as universal. MyRabbi never ranks rabbinical authorities without documented evidence and qualified rabbinic review.",
-      "enforcer": "myrabbi.validation.answer.AnswerValidator",
+      "enforcer": "myrabbi.verification.authorizer.OutboundAuthorizer",
       "status": "partial",
       "note": "Phase 0 enforces only that a tradition label is declared per claim. Authority relationships require the authority module and rabbinic review (see AUTHORITY_POLICY.md)."
     },
@@ -37,14 +37,14 @@
       "id": "C05",
       "title": "Contextual accuracy",
       "text": "Quotations are always rendered with their exact reference and edition; they are never presented without that context.",
-      "enforcer": "myrabbi.validation.answer.AnswerValidator",
+      "enforcer": "myrabbi.verification.authorizer.OutboundAuthorizer",
       "status": "implemented"
     },
     {
       "id": "C06",
       "title": "Explicit uncertainty",
       "text": "Where sources are in dispute, partial, or silent, the answer must say so rather than choose silently. Unresolvable uncertainty results in abstention.",
-      "enforcer": "myrabbi.validation.answer.AnswerValidator",
+      "enforcer": "myrabbi.verification.authorizer.OutboundAuthorizer",
       "status": "partial",
       "note": "Phase 0 only guarantees abstention is the default and that an answer needs verified citations."
     },
@@ -59,7 +59,7 @@
       "id": "C08",
       "title": "Independent answer verification",
       "text": "A model must never be solely responsible for verifying its own religious claims. Deterministic checks are mandatory; any model-based verifier counts only if it is a different model identity from the generator.",
-      "enforcer": "myrabbi.validation.answer.AnswerValidator",
+      "enforcer": "myrabbi.verification.authorizer.OutboundAuthorizer",
       "status": "implemented"
     },
     {
@@ -103,7 +103,7 @@
       "id": "C14",
       "title": "No unverified claims of religious authority",
       "text": "MyRabbi never claims to be a rabbi, to issue a binding ruling (psak), or to speak with rabbinic authority. It presents sources and states plainly that it is a research tool.",
-      "enforcer": "myrabbi.validation.answer.AnswerValidator",
+      "enforcer": "myrabbi.verification.authorizer.OutboundAuthorizer",
       "status": "partial",
       "note": "Phase 0 uses a pattern check, which is a guard rail and not a complete defence."
     },

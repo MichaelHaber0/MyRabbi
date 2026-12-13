@@ -2,26 +2,40 @@
 
 Order (each step can only make the outcome *safer*):
   1. constitution integrity   2. pseudonymise sender   3. de-duplicate
-  4. screen for override/injection   5. responder -> draft
-  6. deterministic validation   7. audit   8. send sealed message
+  4. screen for override/injection   5. classify question (trusted code)
+  6. responder -> draft (untrusted, model-side)
+  7. layered verification (layers 1-11)   8. outbound authorization (layer 12, sole sealer)
+  9. audit (no question text)   10. send sealed message
 """
 
 from __future__ import annotations
 
 import contextlib
+import hashlib
 from enum import StrEnum
 from typing import Protocol
 
 from myrabbi.audit import AuditEvent, AuditLog
+from myrabbi.classification.classes import QuestionClass
 from myrabbi.constitution import load_constitution, screen_user_text
 from myrabbi.errors import FailClosedError
 from myrabbi.privacy import UserContext, UserIdHasher
 from myrabbi.transport import InboundDeduper, InboundMessage, WhatsAppTransport
-from myrabbi.validation import AnswerValidator, DraftAnswer, NoticeKind
+from myrabbi.validation import DraftAnswer, NoticeKind
+from myrabbi.verification import (
+    NO_PROFILE,
+    LayeredVerifier,
+    OutboundAuthorizer,
+    ProfileSnapshot,
+    ReleaseLevel,
+    VerificationRequest,
+    VersionPins,
+)
 
 
 class Outcome(StrEnum):
-    ANSWERED = "answered"
+    ANSWERED = "answered"  # definitive: system-rendered text or reviewed answer (class A/B)
+    SOURCES_ONLY = "sources-only"  # verified quotations, explicitly NOT an answer
     ABSTAINED = "abstained"
     REFUSED = "refused"
     DUPLICATE = "duplicate"
@@ -32,6 +46,34 @@ class Responder(Protocol):
     """Produces a structured draft. In Phase 1+ this wraps retrieval + a free model."""
 
     def respond(self, ctx: UserContext, text: str) -> DraftAnswer: ...
+
+
+class Classifier(Protocol):
+    """Trusted classification of a question: class + exact references it names."""
+
+    def classify(self, text: str) -> tuple[QuestionClass, tuple[str, ...]]: ...
+
+
+class FailClosedClassifier:
+    """Default until a classifier is configured: everything is UNCLASSIFIED -> abstain."""
+
+    def classify(self, text: str) -> tuple[QuestionClass, tuple[str, ...]]:
+        return QuestionClass.UNCLASSIFIED, ()
+
+
+class ProfileProvider(Protocol):
+    def snapshot_for(self, ctx: UserContext) -> ProfileSnapshot: ...
+
+
+class NoProfiles:
+    def snapshot_for(self, ctx: UserContext) -> ProfileSnapshot:
+        return NO_PROFILE
+
+
+def question_fingerprint(text: str) -> str:
+    """Exact, case/whitespace-insensitive fingerprint used for reviewed-answer lookup."""
+    norm = " ".join(text.casefold().split())
+    return hashlib.sha256(norm.encode()).hexdigest()
 
 
 class AbstainResponder:
@@ -47,20 +89,28 @@ class MessageProcessor:
         *,
         hasher: UserIdHasher,
         deduper: InboundDeduper,
-        validator: AnswerValidator,
+        verifier: LayeredVerifier,
+        authorizer: OutboundAuthorizer,
+        pins: VersionPins,
         transport: WhatsAppTransport,
         audit: AuditLog,
         responder: Responder | None = None,
+        classifier: Classifier | None = None,
+        profiles: ProfileProvider | None = None,
     ) -> None:
         self._hasher = hasher
         self._deduper = deduper
-        self._validator = validator
+        self._verifier = verifier
+        self._authorizer = authorizer
+        self._pins = pins
         self._transport = transport
         self._audit = audit
         self._responder: Responder = responder or AbstainResponder()
+        self._classifier: Classifier = classifier or FailClosedClassifier()
+        self._profiles: ProfileProvider = profiles or NoProfiles()
 
     def _notice(self, recipient: str, kind: NoticeKind) -> None:
-        self._transport.send(recipient, self._validator.sealer.notice(kind))
+        self._transport.send(recipient, self._authorizer.notice(kind))
 
     def handle(self, inbound: InboundMessage) -> Outcome:
         sender = inbound.sender_id
@@ -88,19 +138,38 @@ class MessageProcessor:
                 self._notice(sender, NoticeKind.REFUSED)
                 return Outcome.REFUSED
 
+            qclass, refs = self._classifier.classify(inbound.text)
             draft = self._responder.respond(ctx, inbound.text)
-            verdict = self._validator.approve(draft)
+            request = VerificationRequest(
+                user_hash=ctx.user_id,
+                question_hash=question_fingerprint(inbound.text),
+                question_class=qclass,
+                requested_refs=refs,
+                profile=self._profiles.snapshot_for(ctx),
+                pins=self._pins,
+                draft=draft,
+            )
+            report = self._verifier.verify(request)
+            decision = self._authorizer.authorize(request, report)
             self._audit.append(
                 AuditEvent(
                     kind="outbound",
                     user_hash=ctx.user_id,
                     rule_ids=("C01", "C02", "C07"),
-                    outcome="approved" if verdict.approved else "abstained",
-                    detail={"reasons": ",".join(verdict.reasons)},
+                    outcome=decision.level.value,
+                    detail={
+                        "class": qclass.value,
+                        "route": decision.route,
+                        "reasons": ",".join(decision.reasons)[:500],
+                    },
                 )
             )
-            self._transport.send(sender, verdict.message)
-            return Outcome.ANSWERED if verdict.approved else Outcome.ABSTAINED
+            self._transport.send(sender, decision.message)
+            if decision.level is ReleaseLevel.DEFINITIVE:
+                return Outcome.ANSWERED
+            if decision.level is ReleaseLevel.NON_DEFINITIVE_SOURCES:
+                return Outcome.SOURCES_ONLY
+            return Outcome.ABSTAINED
         except FailClosedError as exc:
             self._fail_closed(sender, type(exc).__name__)
             return Outcome.ERROR
