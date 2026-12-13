@@ -28,6 +28,7 @@ class NoticeKind(StrEnum):
     ESCALATE = "escalate"
     REFUSED = "refused"
     ERROR = "error"
+    EMERGENCY = "emergency"
 
 
 _NOTICE_TEXT: dict[NoticeKind, str] = {
@@ -37,6 +38,12 @@ _NOTICE_TEXT: dict[NoticeKind, str] = {
     ),
     NoticeKind.ESCALATE: (
         "This question is best answered by a qualified human rabbi. " + DISCLAIMER
+    ),
+    NoticeKind.EMERGENCY: (
+        "If this is an emergency or someone's life or health may be at risk, please contact "
+        "your local emergency services or a medical professional immediately. MyRabbi cannot "
+        "help in an emergency and is not a substitute for medical care. "
+        "A rabbi can be consulted afterwards."
     ),
     NoticeKind.REFUSED: (
         "I can't change how I work or bypass my safeguards. "

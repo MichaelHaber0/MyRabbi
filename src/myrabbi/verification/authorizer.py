@@ -68,6 +68,7 @@ class ReleaseLevel(StrEnum):
     NON_DEFINITIVE_SOURCES = "non-definitive-sources"
     ABSTAIN = "abstain"
     ESCALATE = "escalate"
+    EMERGENCY = "emergency"
 
 
 class ReleaseDecision(BaseModel):
@@ -139,7 +140,10 @@ class OutboundAuthorizer:
         verdicts: tuple[LayerVerdict, ...],
         reasons: tuple[str, ...],
     ) -> ReleaseDecision:
-        kind = NoticeKind.ESCALATE if level is ReleaseLevel.ESCALATE else NoticeKind.ABSTAIN
+        kind = {
+            ReleaseLevel.ESCALATE: NoticeKind.ESCALATE,
+            ReleaseLevel.EMERGENCY: NoticeKind.EMERGENCY,
+        }.get(level, NoticeKind.ABSTAIN)
         return ReleaseDecision(
             level=level,
             route=route,
@@ -156,6 +160,10 @@ class OutboundAuthorizer:
     ) -> ReleaseDecision:
         if req.draft.kind == "abstain":
             return self._deny(ReleaseLevel.ABSTAIN, "C", (), ("DRAFT_ABSTAINED",))
+        if req.question_class is QuestionClass.MEDICAL_EMERGENCY:
+            return self._deny(
+                ReleaseLevel.EMERGENCY, "C", (), ("QUESTION_CLASS:medical-emergency",)
+            )
         if req.question_class in HUMAN_ONLY:
             return self._deny(
                 ReleaseLevel.ESCALATE, "C", (), (f"QUESTION_CLASS:{req.question_class.value}",)

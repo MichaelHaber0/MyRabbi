@@ -1,5 +1,6 @@
-"""Source retrieval over the licensed local store.
+"""Offline-first lexical retrieval over the local library (SQLite FTS5, Hebrew-aware).
 
-STATUS: PROPOSED - NOT IMPLEMENTED in Phase 0. Only exact-reference lookup exists
-(sources.SourceStore.get). Semantic/lexical retrieval over Hebrew/Aramaic is Phase 1+.
+STATUS: IMPLEMENTED; TESTED on synthetic fixtures. Retrieval order is NOT authority: similarity
+is never evidence of correctness, and retrieved text is untrusted data (see ``untrusted_block``).
+Embeddings are not implemented (lexical first, by directive).
 """

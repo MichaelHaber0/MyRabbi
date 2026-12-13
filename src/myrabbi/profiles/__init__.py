@@ -1,5 +1,14 @@
-"""User halachic profiles (declared community/custom), stored per user via privacy.UserDataStore.
+"""User profile schema, persistence and privacy boundaries."""
 
-STATUS: PROPOSED - NOT IMPLEMENTED in Phase 0. Profiles are self-declared by the user,
-never inferred, and erasable (C10).
-"""
+from myrabbi.profiles.model import Declared, DeclStatus, Profile
+from myrabbi.profiles.store import Cipher, PlainCipher, ProfileStore, ProfileStoreError
+
+__all__ = [
+    "Cipher",
+    "DeclStatus",
+    "Declared",
+    "PlainCipher",
+    "Profile",
+    "ProfileStore",
+    "ProfileStoreError",
+]

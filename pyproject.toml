@@ -45,4 +45,6 @@ src = ["src", "tests", "scripts"]
 select = ["E", "F", "I", "B", "UP", "S", "SIM", "RUF", "PT"]
 
 [tool.ruff.lint.per-file-ignores]
-"tests/**" = ["S101", "S105", "S106", "PT018", "E501", "RUF001", "RUF003"]
+"tests/**" = ["RUF002", "S101", "S105", "S106", "PT018", "E501", "RUF001", "RUF003"]
+"src/myrabbi/hebrew/**" = ["RUF001", "RUF002", "RUF003"]  # Hebrew letters/marks are the point
+"src/myrabbi/classification/**" = ["RUF001", "RUF002", "RUF003"]

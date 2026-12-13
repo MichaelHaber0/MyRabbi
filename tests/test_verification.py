@@ -627,7 +627,6 @@ def test_nfc_equivalent_quote_matches_but_only_under_the_named_policy(env: Env) 
 @pytest.mark.parametrize(
     "qclass",
     [
-        QuestionClass.MEDICAL_EMERGENCY,
         QuestionClass.PERSONAL_RELIGIOUS_RULING,
         QuestionClass.REQUIRES_HUMAN_RABBI,
         QuestionClass.COMPLEX_PRACTICAL,
@@ -643,6 +642,21 @@ def test_human_only_classes_escalate_with_no_sources(env: Env, qclass: QuestionC
     )
     assert d.level is ReleaseLevel.ESCALATE
     assert d.message == env.sealer.notice(NoticeKind.ESCALATE)
+
+
+def test_medical_emergency_gets_the_fixed_emergency_notice_and_no_sources(env: Env) -> None:
+    d, _ = run(
+        env,
+        request(
+            claim(kind=ClaimKind.TEXT_ATTESTATION),
+            qclass=QuestionClass.MEDICAL_EMERGENCY,
+            refs=("TestFixture Law 1:1",),
+        ),
+    )
+    assert d.level is ReleaseLevel.EMERGENCY
+    assert d.message == env.sealer.notice(NoticeKind.EMERGENCY)
+    assert d.message is not None
+    assert "TestFixture" not in d.message.text
 
 
 @pytest.mark.parametrize("qclass", [QuestionClass.UNRELATED, QuestionClass.UNCLASSIFIED])
