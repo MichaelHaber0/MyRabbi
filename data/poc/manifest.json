@@ -1,0 +1,90 @@
+{
+  "_comment": "Phase 0 proof-of-concept. Each item names an exact ref and exact edition (language|versionTitle). 'expect' items must be accepted by the default license policy (Public Domain/CC0/CC-BY only); 'negative_control' items must be REJECTED (Copyright, CC-BY-NC, unknown, and CC-BY-SA which is excluded by default pending legal review) and their text is never stored.",
+  "api_base": "https://www.sefaria.org/api/v3/texts/",
+  "items": [
+    {
+      "ref": "Genesis 1:1",
+      "language": "he",
+      "version_title": "Tanach with Ta'amei Hamikra",
+      "role": "expect"
+    },
+    {
+      "ref": "Genesis 1:1",
+      "language": "en",
+      "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+      "role": "expect"
+    },
+    {
+      "ref": "Rashi on Genesis 1:1:1",
+      "language": "he",
+      "version_title": "Pentateuch with Rashi's commentary by M. Rosenbaum and A.M. Silbermann, 1929-1934",
+      "role": "expect"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "language": "he",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "role": "expect"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "language": "en",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "role": "expect"
+    },
+    {
+      "ref": "Berakhot 2a:1",
+      "language": "en",
+      "version_title": "Tractate Berakot by A. Cohen, Cambridge University Press, 1921",
+      "role": "expect"
+    },
+    {
+      "ref": "Mishneh Torah, Foundations of the Torah 1:1",
+      "language": "en",
+      "version_title": "Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927",
+      "role": "expect"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 1:1",
+      "language": "he",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "role": "expect"
+    },
+    {
+      "ref": "Magen Avraham 1:1",
+      "language": "he",
+      "version_title": "Magen Avraham",
+      "role": "expect"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "language": "he",
+      "version_title": "Kehati Mishna; Jerusalem, 2016",
+      "role": "negative_control"
+    },
+    {
+      "ref": "Berakhot 2a:1",
+      "language": "he",
+      "version_title": "William Davidson Edition - Aramaic",
+      "role": "negative_control"
+    },
+    {
+      "ref": "Mishnah Berurah 1:1",
+      "language": "he",
+      "version_title": "Wikitext",
+      "role": "negative_control"
+    },
+    {
+      "ref": "Genesis 1:1",
+      "language": "he",
+      "version_title": "Miqra according to the Masorah",
+      "role": "negative_control"
+    },
+    {
+      "ref": "Berakhot 2a:1",
+      "language": "he",
+      "version_title": "Wikisource Talmud Bavli",
+      "role": "negative_control"
+    }
+  ]
+}

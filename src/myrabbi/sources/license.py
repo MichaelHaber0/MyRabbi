@@ -2,8 +2,8 @@
 
 Fail-closed rules:
 * Unrecognised license strings classify as ``UNKNOWN`` and are never allowed.
-* The default policy is deliberately conservative: only public-domain/CC0/CC-BY/CC-BY-SA.
-  NonCommercial and NoDerivatives licenses are excluded by default pending a human
+* The default policy is deliberately conservative: only public-domain/CC0/CC-BY.
+  ShareAlike, NonCommercial and NoDerivatives licenses are excluded by default pending a human
   legal decision (see DECISIONS.md D-006, BLOCKERS.md B-004). This is NOT legal advice.
 * Policy is per *edition* (text-level), never per work.
 """
@@ -40,7 +40,7 @@ _PATTERNS: tuple[tuple[re.Pattern[str], LicenseClass], ...] = (
     (re.compile(r"\bcc[- ]?by[- ]?sa\b|attribution-sharealike", re.I), LicenseClass.CC_BY_SA),
     (re.compile(r"\bcc[- ]?by\b|\battribution\b", re.I), LicenseClass.CC_BY),
     (re.compile(r"\bcc0\b|cc[- ]?zero", re.I), LicenseClass.CC0),
-    (re.compile(r"^\s*public[- ]domain\s*$", re.I), LicenseClass.PUBLIC_DOMAIN),
+    (re.compile(r"^\s*(public[- ]domain|pd)\s*$", re.I), LicenseClass.PUBLIC_DOMAIN),
     (
         re.compile(r"copyright|all rights reserved|proprietary|permission", re.I),
         LicenseClass.PROPRIETARY,
@@ -57,8 +57,10 @@ def classify_license(raw: str | None) -> LicenseClass:
     return LicenseClass.UNKNOWN
 
 
+# CC-BY-SA is excluded by default: whether a chunked/embedded/paraphrased corpus is a
+# share-alike "adaptation" is an unresolved legal question (DECISIONS D-006, BLOCKERS B-004).
 DEFAULT_STORABLE: frozenset[LicenseClass] = frozenset(
-    {LicenseClass.PUBLIC_DOMAIN, LicenseClass.CC0, LicenseClass.CC_BY, LicenseClass.CC_BY_SA}
+    {LicenseClass.PUBLIC_DOMAIN, LicenseClass.CC0, LicenseClass.CC_BY}
 )
 
 

@@ -18,6 +18,7 @@ from tests.conftest import SegmentFactory, StoreFactory, make_segment
     ("raw", "expected"),
     [
         ("Public Domain", LicenseClass.PUBLIC_DOMAIN),
+        ("PD", LicenseClass.PUBLIC_DOMAIN),  # label actually used by Sefaria for some editions
         ("public domain", LicenseClass.PUBLIC_DOMAIN),
         ("CC0", LicenseClass.CC0),
         ("CC-BY", LicenseClass.CC_BY),
@@ -51,6 +52,7 @@ def test_nc_and_sa_are_not_confused_with_plain_cc_by() -> None:
     [
         "All rights reserved",
         "Copyright: Some Publisher",
+        "CC-BY-SA",  # share-alike scope for derived corpora is an open legal question
         "CC-BY-NC",  # excluded by default policy pending legal decision
         "CC-BY-NC-SA",
         "CC-BY-ND",
@@ -68,7 +70,7 @@ def test_invalid_license_is_rejected_and_not_stored(
     assert store.get(seg.ref, seg.edition.version_title) is None
 
 
-@pytest.mark.parametrize("ok", ["Public Domain", "CC0", "CC-BY", "CC-BY-SA"])
+@pytest.mark.parametrize("ok", ["Public Domain", "PD", "CC0", "CC-BY"])
 def test_allowed_licenses_are_stored(
     ok: str, segment_factory: SegmentFactory, store_factory: StoreFactory
 ) -> None:
@@ -85,6 +87,10 @@ def test_policy_is_explicit_and_changeable_only_by_construction(
     )
     permissive.add(segment_factory(license="CC-BY-NC"))
     assert permissive.count() == 1
+    # SA can be admitted only by an explicit, reviewed policy decision.
+    sa_ok = store_factory(LicensePolicy.from_classes({LicenseClass.CC_BY_SA}))
+    sa_ok.add(segment_factory(license="CC-BY-SA"))
+    assert sa_ok.count() == 1
     with pytest.raises(ValidationError):
         permissive.policy.storable = frozenset()  # type: ignore[misc]  # frozen
 
