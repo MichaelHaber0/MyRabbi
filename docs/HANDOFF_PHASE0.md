@@ -30,7 +30,7 @@ How the research was produced: three delegated research subagents did the web re
 ## 3. Repository status
 * Git repository existed (`MichaelHaber0/MyRabbi`, one initial commit). Work is on `claude/zealous-ramanujan-8ujolk`; draft PR opened to `main`.
 * **The GitHub repo is PUBLIC** (found at start). Brief asked for private-if-free. I did not change visibility (founder action, B-001). No secrets/user data committed; secret scanner passes.
-* CI workflow written but **not yet observed running** on GitHub.
+* CI (`check` job: ruff, format, mypy --strict, secret scan, pytest) ran **green on GitHub** for the PR head (2 runs, 2026-12-13).
 
 ## 4. Technology stack and justification  [PROPOSED - D-001]
 Python >=3.12 (env has 3.13), **uv** (lockfile, reproducible), **pydantic v2** (strict validated models), **SQLite** (stdlib; zero servers, $0), **pytest** (warnings-as-errors), **mypy --strict**, **ruff**, stdlib `urllib` for the one PoC fetch. Chosen for: $0 operation, no infrastructure, best Hebrew-NLP/eval ecosystem, small attack surface (one runtime dependency). Alternative considered: TypeScript (better WhatsApp SDKs); reversible since transport sits behind an ABC.
@@ -71,7 +71,7 @@ Groq free (best privacy on paper; 30 RPM/1K RPD/8K TPM/200K TPD on gpt-oss-120b;
 ## 10. Tests executed and actual results
 `uv run pytest`: **233 passed, 0 failed** (warnings are errors). `ruff check`/`format --check`: clean. `mypy --strict` (58 files): clean. Secret scan: clean.
 Required areas: invalid citations (test_citations), missing source info + invalid licenses (test_sources), unauthorized paid provider (test_routing, test_config), cross-user access (test_privacy), missing env vars (test_config), constitutional override attempts (test_constitution), duplicate inbound (test_pipeline), unverified outbound (test_outbound_gate, test_pipeline) - all covered. Extra: fail-closed on audit failure, constitution tamper, responder crash without leakage, fabricated citation never relayed, benign question not flagged as injection.
-Sabotage check (manual, one-off): 17/17 critical-gate breakages caught. **Not tested:** real transports/models, Hebrew retrieval/reasoning quality, load, multi-process concurrency, GitHub Actions execution, adversarial paraphrase injection.
+Sabotage check (manual, one-off): 17/17 critical-gate breakages caught. **Not tested:** real transports/models, Hebrew retrieval/reasoning quality, load, multi-process concurrency, adversarial paraphrase injection.
 
 ## 11. Security risks  (SECURITY.md)
 Heuristic injection screen; pin vs malicious committer; seal mintable in-process; provider/Meta see raw numbers and content; free model tiers may retain/train; **public repo**; at-most-once drop on crash; unencrypted SQLite at rest; no rate limiting yet; legal/privacy-law exposure for religious data (B-011).
@@ -94,4 +94,4 @@ D-006 license allowlist (**especially: exclude CC-BY-SA by default? creates Hebr
 5. Per-user rate limiting + provider quota tracker; encrypted-at-rest storage decision.
 6. Meta Cloud API test-number transport behind the ABC, allow-listed testers only.
 7. Rabbinic review workflow for authority/minhag/escalation data; constitution sign-off; flip C03/C04/C09 from partial/planned.
-8. Observe CI on GitHub; enable branch protection.
+8. Enable branch protection (CI already runs green).

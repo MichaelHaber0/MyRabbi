@@ -7,7 +7,7 @@ Legend: IMPLEMENTED = code exists; TESTED = automated tests pass; PROPOSED = des
 
 | Area | Implemented | Tested | Notes |
 |---|---|---|---|
-| Repo, uv lockfile, ruff, mypy --strict, pytest, CI workflow, secret scanner | yes | yes (locally) | CI workflow is written but has NOT been observed running on GitHub yet |
+| Repo, uv lockfile, ruff, mypy --strict, pytest, CI workflow, secret scanner | yes | yes (locally) | CI workflow ran green on GitHub for the Phase 0 PR head (2026-12-13) |
 | Constitution (15 articles, hash-pinned, immutable, generated .md) | yes | yes | Draft; 6 articles partial/planned - honest notes in file |
 | Injection/override screen | yes (heuristic) | yes | Will miss paraphrases (SECURITY.md) |
 | Source model + license policy + SQLite store | yes | yes | Default policy PD/CC0/CC-BY only |
@@ -36,7 +36,7 @@ Legend: IMPLEMENTED = code exists; TESTED = automated tests pass; PROPOSED = des
 
 ## Not tested / not known
 Any real transport or model; Hebrew/Aramaic retrieval or reasoning quality; behaviour under load or multi-process;
-GitHub Actions execution; adversarial injection paraphrases.
+adversarial injection paraphrases.
 
 ## Milestone log
 * 2026-12-13 Phase 0: repository foundation, constitution, enforcement skeleton, tests, three research reports (sources/licensing, WhatsApp, free models), PoC corpus, documentation set, handoff report.
