@@ -21,6 +21,7 @@ from myrabbi.classification.classes import QuestionClass
 from myrabbi.constitution import load_constitution, screen_user_text
 from myrabbi.emergency import EmergencyDetection, detect_emergency
 from myrabbi.errors import FailClosedError
+from myrabbi.pipeline.replies import DialogReply, Reroute
 from myrabbi.privacy import UserContext, UserIdHasher
 from myrabbi.transport import InboundDeduper, InboundMessage, WhatsAppTransport
 from myrabbi.transport.ratelimit import RateDecision, RateLimiter
@@ -42,9 +43,16 @@ class Outcome(StrEnum):
     ABSTAINED = "abstained"
     REFUSED = "refused"
     RATE_LIMITED = "rate-limited"
+    DIALOG = "dialog"
     EMERGENCY = "emergency"  # fixed emergency notice sent before any other processing
     DUPLICATE = "duplicate"
     ERROR = "error"
+
+
+class Conversation(Protocol):
+    """Front-door dialog logic (onboarding, clarification, commands). Deterministic code only."""
+
+    def handle(self, ctx: UserContext, text: str) -> DialogReply | Reroute | None: ...
 
 
 class Responder(Protocol):
@@ -103,7 +111,9 @@ class MessageProcessor:
         classifier: Classifier | None = None,
         profiles: ProfileProvider | None = None,
         limiter: RateLimiter | None = None,
+        conversation: Conversation | None = None,
     ) -> None:
+        self._conversation = conversation
         self._limiter = limiter
         self._hasher = hasher
         self._deduper = deduper
@@ -198,11 +208,23 @@ class MessageProcessor:
                 self._notice(mid, sender, NoticeKind.REFUSED)
                 return Outcome.REFUSED
 
-            qclass, refs = self._classifier.classify(inbound.text)
-            draft = self._responder.respond(ctx, inbound.text)
+            text = inbound.text
+            if self._conversation is not None:
+                reply = self._conversation.handle(ctx, text)
+                if isinstance(reply, DialogReply):
+                    self._audit.append(
+                        AuditEvent(kind="outbound", user_hash=ctx.user_id, outcome="dialog")
+                    )
+                    self._send(mid, sender, self._authorizer.dialog(reply.text, reply.quotes))
+                    return Outcome.DIALOG
+                if isinstance(reply, Reroute):
+                    text = reply.text  # system-generated text, re-enters the verified path
+
+            qclass, refs = self._classifier.classify(text)
+            draft = self._responder.respond(ctx, text)
             request = VerificationRequest(
                 user_hash=ctx.user_id,
-                question_hash=question_fingerprint(inbound.text),
+                question_hash=question_fingerprint(text),
                 question_class=qclass,
                 requested_refs=refs,
                 profile=self._profiles.snapshot_for(ctx),

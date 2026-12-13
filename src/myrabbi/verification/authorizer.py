@@ -18,14 +18,17 @@ Release levels:
 
 from __future__ import annotations
 
+import re
 import time
 from collections.abc import Callable, Sequence
 from enum import StrEnum
 
 from pydantic import BaseModel, ConfigDict
 
+from myrabbi.citations import Citation
 from myrabbi.classification.classes import HUMAN_ONLY, QuestionClass
 from myrabbi.reviewed import LookupOutcome, LookupStatus, ReviewedAnswer, ReviewedAnswerLibrary
+from myrabbi.validation.answer import has_authority_claim
 from myrabbi.validation.outbound import DISCLAIMER, NoticeKind, OutboundMessage, Sealer
 from myrabbi.verification.binding import (
     ReplayGuard,
@@ -36,7 +39,7 @@ from myrabbi.verification.binding import (
     VerifierRegistry,
 )
 from myrabbi.verification.context import VerificationRequest
-from myrabbi.verification.evidence import ResolvedSpan, SegmentSource
+from myrabbi.verification.evidence import ResolvedSpan, SegmentSource, resolve
 from myrabbi.verification.layers import (
     CHECKED_LAYERS,
     FOUNDATION_LAYERS,
@@ -125,6 +128,29 @@ class OutboundAuthorizer:
 
     def emergency_notice(self, lang: str) -> OutboundMessage:
         return self._sealer.emergency_notice(lang)
+
+    def dialog(self, text: str, quotes: Sequence[Citation] = ()) -> OutboundMessage:
+        """Seal system-rendered conversation text. It must not claim rabbinic authority, must be
+        bounded, and may contain a source quotation ONLY if that quotation is a verified span
+        (exists, exact edition, quotable licence) and appears verbatim in the text. Anything
+        in curly quotes that is not a verified quote is refused."""
+        if not text.strip() or len(text) > 3500:
+            raise VerificationBindingError("dialog text empty or too long")
+        if has_authority_claim(text):
+            raise VerificationBindingError("dialog text claims rabbinic authority")
+        allowed: list[str] = []
+        for c in quotes:
+            res = resolve(self._source, c)
+            if res.span is None:
+                raise VerificationBindingError(f"dialog quote failed verification: {res.failure}")
+            allowed.append(c.quote)
+        for q in re.findall(r"“([^”]*)”", text):
+            if q not in allowed:
+                raise VerificationBindingError("dialog contains an unverified quotation")
+        for q in allowed:
+            if q not in text:
+                raise VerificationBindingError("verified quote not present in dialog text")
+        return self._sealer.dialog(text)
 
     # ---- decision ---------------------------------------------------------------
 

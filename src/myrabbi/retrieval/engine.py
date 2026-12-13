@@ -135,6 +135,7 @@ class Retriever:
         query: str,
         *,
         phrase: bool = False,
+        any_term: bool = False,
         language: str | None = None,
         work_id: str | None = None,
         limit: int = 20,
@@ -144,7 +145,9 @@ class Retriever:
             return []
         quoted = ['"' + t.replace('"', "") + '"' for t in toks]
         match = (
-            '"' + " ".join(t.replace('"', "") for t in toks) + '"' if phrase else " ".join(quoted)
+            '"' + " ".join(t.replace('"', "") for t in toks) + '"'
+            if phrase
+            else (" OR " if any_term else " ").join(quoted)
         )
         sql = (
             "SELECT s.ref, s.text, e.body, bm25(fts) AS r FROM fts "

@@ -40,6 +40,9 @@ class Profile(BaseModel):
 
     version: int = Field(ge=1, default=1)
     tradition: Declared | None = None
+    other_traditions: tuple[
+        Declared, ...
+    ] = ()  # further traditions the user declared (mixed homes)
     community: Declared | None = None
     primary_authorities: tuple[Declared, ...] = ()
     topic_authorities: dict[str, Declared] = Field(default_factory=dict)
@@ -49,6 +52,7 @@ class Profile(BaseModel):
     personal_rabbi: Declared | None = None  # sensitive; never sent to any model
     relevant_location: Declared | None = None  # only if the user volunteers it
     learning_preferences: tuple[Declared, ...] = ()
+    answer_style: Declared | None = None  # "concise" | "detailed" (presentation only)
 
     def digest(self) -> str:
         body = json.dumps(self.model_dump(mode="json"), sort_keys=True, ensure_ascii=False)
@@ -68,9 +72,10 @@ class Profile(BaseModel):
             return frozenset(slug(d.value) for d in items if d and d.status is DeclStatus.DECLARED)
 
         trad = self.declared_tradition()
+        trads = ids((self.tradition, *self.other_traditions))
         return ProfileSnapshot.build(
             version=str(self.version),
-            traditions=frozenset({slug(trad)}) if trad else frozenset(),
+            traditions=trads | ({slug(trad)} if trad else set()),
             communities=ids((self.community,)),
             authorities=ids(self.primary_authorities),
             topic_authorities={

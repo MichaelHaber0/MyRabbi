@@ -99,6 +99,11 @@ class Sealer(SealVerifier):
         text = _NOTICE_TEXT[kind]
         return OutboundMessage("notice", text, self._mac("notice", text))
 
+    def dialog(self, text: str) -> OutboundMessage:
+        """Seal SYSTEM-RENDERED conversation text (menus, questions, confirmations). The caller
+        (``OutboundAuthorizer.dialog``) is responsible for screening it; models never reach here."""
+        return OutboundMessage("notice", text, self._mac("notice", text))
+
     def emergency_notice(self, lang: str) -> OutboundMessage:
         """Fixed, localized emergency notice (English always included). No model involved."""
         from myrabbi.emergency.notices import render_emergency

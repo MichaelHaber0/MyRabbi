@@ -58,6 +58,24 @@ _STOP = frozenset(
 )
 
 
+_EN_STOP = (
+    "a an the of on in at to for from by with about and or is are was were be been it this that "
+    "these those what which who whom how why when where does do did can could should would may "
+    "might must show me tell give find passages passage text texts source sources please i my "
+    "we our you your there their they them as if not no yes"
+)
+_HE_STOP = "של על את זה זו הוא היא מה מי איך למה האם עם אל או גם לא כן"
+_STOPWORDS = frozenset((_EN_STOP + " " + _HE_STOP).split())
+
+
+def content_words(question: str) -> str:
+    """Question -> content words (stopwords dropped). Heuristic recall aid, never a relevance
+    or authority judgement."""
+    words = [w for w in question.replace("?", " ").replace(",", " ").split() if w]
+    kept = [w for w in words if w.casefold().strip(".!:;") not in _STOPWORDS]
+    return " ".join(kept)
+
+
 class ResearchError(FailClosedError):
     """Engine misuse (e.g. a non-local model supplied)."""
 
@@ -165,10 +183,16 @@ class ResearchEngine:
 
         # 05 lexical retrieval ---------------------------------------------------------------
         before = len(hits)
-        for h in self._r.search(question, limit=self._max):
+        query = content_words(question) or question
+        found = self._r.search(query, limit=self._max)
+        how = "lexical"
+        if not found and len(query.split()) > 1:
+            found = self._r.search(query, limit=self._max, any_term=True)
+            how = "lexical-any-term"  # weaker: any content word matched; flagged in the dossier
+        for h in found:
             if (h.ref, h.version_title) not in seen and len(hits) < self._max:
                 seen.add((h.ref, h.version_title))
-                hits.append((h, "lexical"))
+                hits.append((h, how))
         rec(
             4,
             StepStatus.DONE if len(hits) > before else StepStatus.INCOMPLETE,
@@ -270,6 +294,8 @@ class ResearchEngine:
         concerns: list[EngineConcern] = []
         if len({p.ref for p in passages}) < 2:
             gaps.append("only one passage located: the surrounding discussion is incomplete")
+        if any(p.matched_by == "lexical-any-term" for p in passages):
+            gaps.append("some passages matched only some of your words: relevance is uncertain")
         if not codif:
             gaps.append("no codification recorded in the graph (absence is not evidence of none)")
         if not persp:
