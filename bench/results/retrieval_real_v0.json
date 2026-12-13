@@ -1,0 +1,43 @@
+{
+  "db_segments": 3128212,
+  "en": {
+    "known_item_hit_at_1": 0.69,
+    "known_item_hit_at_10": 0.92,
+    "latency_ms_p50": 3.0,
+    "latency_ms_p95": 25.9,
+    "missed_refs_sample": [
+      "Jerusalem Talmud Bava Batra 1:1:1",
+      "Bereshit Rabbah 1:5",
+      "Siddur Ashkenaz, Festivals, Chanukah, Service for Lighting Chanukah Candles, Hanerot Hallalu 1",
+      "Ramban on Leviticus 1:1:1",
+      "Joshua 1:1",
+      "Vayikra Rabbah 1:1",
+      "Shir HaShirim Rabbah 1:1:1",
+      "Midrash Tanchuma Buber, Bereshit 1:1",
+      "Midrash Tanchuma Buber, Bereshit 1:1",
+      "Shemot Rabbah 1:1"
+    ],
+    "note": "hit@1 can be < 1 when identical phrases occur in other segments",
+    "queries": 300
+  },
+  "he": {
+    "known_item_hit_at_1": 0.85,
+    "known_item_hit_at_10": 0.97,
+    "latency_ms_p50": 3.2,
+    "latency_ms_p95": 13.3,
+    "missed_refs_sample": [
+      "Tosafot on Ketubot 2a:1:1",
+      "Kol Bo 20:106",
+      "Ritva on Sukkah 46b:5",
+      "Tosefta Sotah 1:1",
+      "Mishnat Eretz Yisrael on Mishnah Peah, Introduction 1",
+      "Lechem Mishneh on Mishneh Torah, Sabbath 1:5:1",
+      "Mishnat Eretz Yisrael on Mishnah Peah, Introduction 1",
+      "Sifrei Devarim 1:1",
+      "Sha'arei Torat Eretz Yisrael on Jerusalem Talmud Terumot 1:1:4:1"
+    ],
+    "note": "hit@1 can be < 1 when identical phrases occur in other segments",
+    "queries": 300
+  },
+  "seed": 20261213
+}
