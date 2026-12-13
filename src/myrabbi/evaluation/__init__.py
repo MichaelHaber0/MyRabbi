@@ -1,5 +1,5 @@
-"""Evaluation (MyRabbi-Bench).
+"""MyRabbi-Bench V0: engineering benchmark for the release gates and retrieval.
 
-STATUS: PROPOSED - NOT IMPLEMENTED in Phase 0. Design is in docs/research/MODEL_RESEARCH.md
-and ARCHITECTURE.md. Gold answers require qualified rabbinic review.
+STATUS: IMPLEMENTED (engineering/synthetic cases only). Rabbinically approved cases: format and
+loader exist (``rabbinic``), ZERO cases exist. Never AI-generated ground truth.
 """

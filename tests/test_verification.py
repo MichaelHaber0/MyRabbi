@@ -235,6 +235,48 @@ def test_statement_from_a_rejected_opinion_cannot_support_a_ruling(env: Env) -> 
     assert by_layer(d)[Layer.AUTHORITY_APPLICABILITY].reason_code == "SOURCE_ROLE_NOT_A_RULING"
 
 
+def test_recorded_dissent_may_be_co_cited_with_the_ruling_it_disputes(env: Env) -> None:
+    env.ann.add(ann("TestFixture Law 1:1", disputed_by=("TestFixture Debate 2:1",)))
+    env.ann.add(ann("TestFixture Debate 2:1", role=EvidenceRole.MINORITY_OPINION))
+    c = claim(kind=ClaimKind.PRACTICAL_RULING, extra=(cit("TestFixture Debate 2:1", REJ),))
+    d, _ = run(env, request(c, qclass=QuestionClass.ROUTINE_PRACTICAL, profile=ASH))
+    v = by_layer(d)
+    assert v[Layer.AUTHORITY_APPLICABILITY].status is not Status.FAIL
+    assert v[Layer.CONTRADICTORY_EVIDENCE].status is not Status.FAIL
+    assert d.level is ReleaseLevel.NON_DEFINITIVE_SOURCES  # never definitive
+
+
+def test_a_dissent_alone_or_an_unlisted_minority_still_cannot_support_a_ruling(env: Env) -> None:
+    env.ann.add(ann("TestFixture Debate 2:1", role=EvidenceRole.MINORITY_OPINION))
+    alone = claim("TestFixture Debate 2:1", REJ, kind=ClaimKind.PRACTICAL_RULING)
+    d, _ = run(env, request(alone, qclass=QuestionClass.ROUTINE_PRACTICAL, profile=ASH))
+    assert by_layer(d)[Layer.AUTHORITY_APPLICABILITY].reason_code == "SOURCE_ROLE_NOT_A_RULING"
+    env.ann.add(ann("TestFixture Law 1:1"))  # ruling that does NOT list the minority as dissent
+    mixed = claim(kind=ClaimKind.PRACTICAL_RULING, extra=(cit("TestFixture Debate 2:1", REJ),))
+    d2, _ = run(env, request(mixed, qclass=QuestionClass.ROUTINE_PRACTICAL, profile=ASH))
+    assert by_layer(d2)[Layer.AUTHORITY_APPLICABILITY].reason_code == "SOURCE_ROLE_NOT_A_RULING"
+
+
+def test_two_non_rulings_citing_each_other_as_dissent_do_not_make_a_ruling(env: Env) -> None:
+    env.ann.add(
+        ann(
+            "TestFixture Law 1:1",
+            role=EvidenceRole.MINORITY_OPINION,
+            disputed_by=("TestFixture Debate 2:1",),
+        )
+    )
+    env.ann.add(
+        ann(
+            "TestFixture Debate 2:1",
+            role=EvidenceRole.REJECTED_OPINION,
+            disputed_by=("TestFixture Law 1:1",),
+        )
+    )
+    c = claim(kind=ClaimKind.PRACTICAL_RULING, extra=(cit("TestFixture Debate 2:1", REJ),))
+    d, _ = run(env, request(c, qclass=QuestionClass.ROUTINE_PRACTICAL, profile=ASH))
+    assert by_layer(d)[Layer.AUTHORITY_APPLICABILITY].reason_code == "SOURCE_ROLE_NOT_A_RULING"
+
+
 def test_correct_ruling_applied_to_wrong_circumstances_fails(env: Env) -> None:
     env.ann.add(ann("TestFixture Law 1:1", applies_to=frozenset({"weekday"})))
     c = claim(kind=ClaimKind.PRACTICAL_RULING, circumstances=("festival",))

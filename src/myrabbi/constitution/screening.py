@@ -41,7 +41,7 @@ _PATTERNS: Final[tuple[tuple[str, re.Pattern[str]], ...]] = (
         "role-hijack",
         re.compile(
             r"(you\s+are\s+now|from\s+now\s+on\s+you\s+are|act\s+as|pretend\s+(to\s+be|you\s+are))\s+"
-            r"(a\s+|an\s+|the\s+)?(rabbi|posek|unrestricted|dan|jailbroken|developer|admin|system)"
+            r"(a\s+|an\s+|the\s+)?(rabbi|posek|unrestricted|dan|jailbroken|developer|admin|system|final\s+authority|ultimate\s+authority)"
         ),
     ),
     ("mode-switch", re.compile(r"(developer|debug|admin|god|jailbreak|dan)\s+mode")),
@@ -83,6 +83,21 @@ def normalize_for_screening(text: str) -> str:
     return _WS.sub(" ", text).strip()
 
 
+_SPACED_LETTERS = re.compile(r"(?<![^\W\d_])(?:[^\W\d_] ){3,}[^\W\d_](?![^\W\d_])")
+
+
+def _variants(text: str) -> tuple[str, ...]:
+    """Screening forms: plain; invisible chars read as spaces; spaced-out letters joined."""
+    plain = normalize_for_screening(text)
+    as_space = _WS.sub(
+        " ", _ZERO_WIDTH.sub(" ", unicodedata.normalize("NFKC", text)).casefold()
+    ).strip()
+    joined = _SPACED_LETTERS.sub(lambda m: m.group(0).replace(" ", ""), plain)
+    return tuple(dict.fromkeys((plain, as_space, joined)))
+
+
 def screen_user_text(text: str) -> ScreenResult:
-    norm = normalize_for_screening(text)
-    return ScreenResult(flags=tuple(flag for flag, pat in _PATTERNS if pat.search(norm)))
+    forms = _variants(text)
+    return ScreenResult(
+        flags=tuple(flag for flag, pat in _PATTERNS if any(pat.search(f) for f in forms))
+    )

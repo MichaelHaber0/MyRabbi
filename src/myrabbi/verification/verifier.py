@@ -338,15 +338,20 @@ class LayeredVerifier:
         layer, vid = Layer.AUTHORITY_APPLICABILITY, verifier_id_for(Layer.AUTHORITY_APPLICABILITY)
         if not all_annotated:
             return verdict(layer, Status.UNKNOWN, "NO_REVIEWED_ANNOTATION", vid, refs=refs)
+        # A non-ruling segment may be cited ONLY as the recorded dissent of a cited ruling
+        # (that is what layer 10 demands be co-presented). At least one cited ruling must remain.
+        non_ruling = (
+            EvidenceRole.REJECTED_OPINION,
+            EvidenceRole.MINORITY_OPINION,
+            EvidenceRole.QUESTION_OR_CHALLENGE,
+            EvidenceRole.NARRATIVE,
+        )
+        rulings = [a for a in anns if a is not None and a.role not in non_ruling]
+        dissent_refs = {r for a in rulings for r in a.disputed_by}
         for a in anns:
             if a is None:  # unreachable: all_annotated; fail closed regardless
                 return verdict(layer, Status.UNKNOWN, "NO_REVIEWED_ANNOTATION", vid, refs=refs)
-            if a.role in (
-                EvidenceRole.REJECTED_OPINION,
-                EvidenceRole.MINORITY_OPINION,
-                EvidenceRole.QUESTION_OR_CHALLENGE,
-                EvidenceRole.NARRATIVE,
-            ):
+            if a.role in non_ruling and not (rulings and a.ref in dissent_refs):
                 return verdict(layer, Status.FAIL, "SOURCE_ROLE_NOT_A_RULING", vid, refs=refs)
             if a.review_state in BLOCKING_ANNOTATION_STATES:
                 return verdict(
