@@ -5,12 +5,14 @@ assistant intended to operate exclusively through WhatsApp. Accuracy outranks sp
 and answer completion: **when MyRabbi cannot substantiate an answer from verified, licensed sources,
 it abstains.** It is a research tool, not a rabbi, and never issues rulings.
 
-> **Status: Phase 0 (foundations) complete, awaiting architect review. Nothing is deployed, no
-> messaging platform or AI model is connected, and the system cannot yet answer questions** - its only
-> responder abstains. See PROJECT_STATE.md for exactly what is implemented, tested, proposed and blocked.
+> **Status: Phase 1 (knowledge infrastructure and religious accuracy) engineering complete on a draft PR, awaiting
+> architect review. Production deployment is NOT authorised; nothing is deployed, no messaging platform or AI model is
+> connected.** Today the system can only (a) quote whole stored segments of an exactly-requested reference,
+> system-rendered, and (b) abstain/escalate. It cannot answer interpretive or practical halachic questions, by design.
+> See PROJECT_STATE.md and docs/HANDOFF_PHASE1.md for exactly what is implemented, tested, proposed, unverified and blocked.
 
 ## Principles (enforced in code, outside any generative model)
-* Every substantive claim needs an exactly-verified citation to a locally stored, license-permitted edition.
+* Every substantive claim needs an exactly-verified citation to a locally stored, license-permitted edition, and must pass 12 separate verification layers.
 * A model can draft, never verify itself, approve output, or change the rules.
 * Fail closed: any failed or unrunnable check -> a fixed notice, never a best-effort answer.
 * $0 budget: free inference only, no silent paid fallback, any spend halts the system.
@@ -39,7 +41,9 @@ uv run python scripts/fetch_poc_corpus.py --verify   # re-fetch and report drift
 | SOURCE_POLICY.md / AUTHORITY_POLICY.md | Licensing rules, authority/minhag stance |
 | ROADMAP.md | Phased plan; CLAUDE.md = contributor/AI-engineer instructions |
 | docs/research/ | Sources, WhatsApp and free-model research (dated, cited, with unverified items flagged) |
-| docs/HANDOFF_PHASE0.md | Phase 0 handoff report for the chief architect |
+| docs/HANDOFF_PHASE0.md / docs/HANDOFF_PHASE1.md | Handoff reports for the chief architect |
+| docs/VERIFICATION.md | The 12 verification layers and answer classes |
+| docs/COVERAGE.md / docs/BENCH_V0_RESULTS.md | Measured corpus coverage; bench results |
 
 ## Attribution
 Proof-of-concept texts come via the public Sefaria API ("via Sefaria.org") and are limited to editions

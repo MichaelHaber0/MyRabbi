@@ -53,3 +53,9 @@ Sefaria's PD labels are Sefaria's assertions. 20th-century items (Cohen 1921, Ro
 Sefaria's Terms of Use (updated 2026-04-15) contain a blanket prohibition on commercial use "unless
 expressly stated otherwise", in tension with per-text CC grants: LAWYER, ideally written confirmation
 from Sefaria before any monetisation.
+
+## Phase 1 update (2026-12-13)
+* **Corrected finding:** permissive Hebrew exists for Rashi/Tosafot/Rif/Ritva/Rashba/Ramban/Rosh, Shulchan Arukh, Tur and Yerushalmi (provider-asserted labels). Hebrew Bavli *base text* is only partly available, Hebrew Mishneh Torah base text has **no usable permissive edition** after the Mechon Mamre hold, and Mishnah Berurah has one Hebrew edition. Exact figures: `docs/COVERAGE.md`.
+* **Provider labels are not rights evidence.** Editions whose upstream source states different terms (Torat Emet NC-SA, Wikisource SA, Gerlitz/Oraita modern edition, Mechon Mamre private study) are on `RIGHTS_HOLD` (D-027).
+* **CC-BY-SA** is a separate, unauthorized collection (D-025). **NC / unknown / copyrighted** editions are never ingested.
+* **Never send text to an external model** unless its edition is quotable *and* the model route is approved for it (none is; B-007). Sefaria's ToS does not address LLM/API use (B-013).

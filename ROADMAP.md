@@ -2,18 +2,19 @@
 
 Phases are gated: ChatGPT (chief architect) approves each before the next begins.
 
-## Phase 0 - Foundations (COMPLETE, awaiting architect review)
-Repo, docs, constitution, enforcement skeleton, mock transport, research (sources, WhatsApp, models), tests.
+## Phase 0 - Foundations (COMPLETE)
+## Phase 1 - Knowledge infrastructure and religious accuracy (ENGINEERING COMPLETE, awaiting review)
+See docs/HANDOFF_PHASE1.md.
 
-## Phase 1 - Proposed (NOT STARTED; see handoff report section 15)
-1. Resolve blockers B-001..B-006 with the founder (repo visibility, WhatsApp path, license policy, rabbinic reviewer).
-2. Extend the PoC corpus pipeline: pinned Sefaria-Export snapshot, per-version license gating, Hebrew-aware normalisation (niqqud/cantillation modes).
-3. Retrieval: exact-ref + lexical search over the licensed store (Hebrew/Aramaic aware); no embeddings until evaluated.
-4. Draft-only reasoning module behind the router with 1-2 evaluated free providers (no real user data until privacy terms are verified).
-5. MyRabbi-Bench v0: citation fidelity, abstention correctness, injection resistance, hallucinated-citation rate (automatable, no rabbinic gold needed).
-6. Per-user rate limiting + provider quota tracker.
-7. Real WhatsApp transport behind the existing ABC (only the option approved by the architect/founder), tested with allowlisted test numbers.
-8. Rabbinic review workflow for authority/minhag/escalation policy data.
+## Phase 2 - Proposed (NOT STARTED)
+Ordering is by what unblocks accuracy, not features.
+1. **Founder/legal decisions first:** rights review of quoted editions (B-013), CC-BY-SA go/no-go (B-014), WhatsApp path and whether to send the drafted Meta/Photon inquiries (B-015), key-management approach (B-017).
+2. **Rabbinic review workflow:** recruit at least one reviewing rabbi; review the classifier's classes, escalation categories, constitution draft, and the first batch of authority-graph entries; produce the first signed MyRabbi-Bench rabbinic cases (target >= 100 across categories) and the first class-B reviewed answers.
+3. **Corpus gaps:** permissive Hebrew Bavli, Mishneh Torah, Mishnah Berurah (B-008); re-measure with `scripts/coverage_report.py`.
+4. **Retrieval relevance:** build a relevance judgement set (rabbi/learned-reviewer labelled), then evaluate lexical vs. embeddings (local, free) with similarity never treated as authority.
+5. **Local free model for drafting only:** finish the model benchmark on the actual target hardware; keep every provider disabled for real user data until terms are verified; model output never sent.
+6. **Transport:** only after the architect/founder approve the WhatsApp path - build behind the existing ABC, with allowlisted test numbers; wire profile export/erase commands; shared-state rate limiting/dedupe.
+7. **Operations:** secret store, encrypted DB at rest, audit-head anchoring, backups of the library DB, monitoring that respects the no-raw-question-logging rule.
 
 ## Later
-Community-specific minhag support; human escalation workflow; wider corpus; Hebrew-first UX; monitoring.
+Community-specific minhag support; human escalation workflow; wider corpus; Hebrew-first UX.
