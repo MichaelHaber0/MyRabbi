@@ -1,0 +1,18 @@
+{
+ "model": "gemma-4-e4b-it-q4km",
+ "model_file": "gemma-4-E4B-it-Q4_K_M.gguf",
+ "model_size_bytes": 4977171584,
+ "llama_cpp_python": "0.3.38",
+ "threads": 3,
+ "n_ctx": 4096,
+ "load_s": 25.19,
+ "rss_after_load_mb": 7746,
+ "peak_rss_mb": 8135,
+ "gen_mult": 1.0,
+ "template_kw": {},
+ "chat_template_sha": "241c50d86bdf",
+ "general_name": "Gemma-4-E4B-It",
+ "general_arch": "gemma4",
+ "general_license": "apache-2.0",
+ "finished_at": "2026-12-13T20:13:22"
+}

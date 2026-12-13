@@ -22,7 +22,7 @@ Owner: F = founder, A = architect, L = lawyer, R = qualified rabbinic reviewer.
 | B-015 | **H** | F | **Meta / Photon inquiries drafted, NOT sent** | `docs/inquiries/*_DRAFT.md` contain placeholders; sending needs founder approval and a decision on whose identity sends them. |
 | B-016 | **H** | R | **Reviewed-answer library, annotations, authority graph and rabbinic bench are empty** | Everything above class A (exact whole-segment text) needs human-reviewed data. Until then MyRabbi cannot give a definitive answer to any interpretive/practical question (by design). |
 | B-017 | M | A, F | **No key management / secret store** | `FernetCipher` and verifier master keys exist but there is no provisioned secret store, key ceremony or rotation schedule; keys would live in env vars. |
-| B-018 | M | A | Local model benchmark incomplete | See docs/research/MODEL_BENCHMARK_V0.md (status recorded there). No model is approved for real user data (B-007). |
+| B-018 | M | A | Local model benchmark is a small synthetic screen | 5 models x 53 items, one run, no rabbi review. Needs a rabbi-authored gold set (>=150-300 items) + repeated runs before any model is considered; Qwen3.5-9B / Gemma-4-12B untested. No model approved for real user data (B-007). |
 | B-019 | L | A | Rate limiter and replay guard are process-local; classifier is a rule heuristic | Multi-process deployment and paraphrase coverage need design before launch. |
 
 ## Unverified items inherited from research (do not rely on)

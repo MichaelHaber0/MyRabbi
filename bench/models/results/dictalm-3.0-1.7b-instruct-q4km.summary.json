@@ -1,0 +1,18 @@
+{
+ "model": "dictalm-3.0-1.7b-instruct-q4km",
+ "model_file": "dictalm-1.7b-q4km.gguf",
+ "model_size_bytes": 1107405376,
+ "llama_cpp_python": "0.3.38",
+ "threads": 3,
+ "n_ctx": 4096,
+ "load_s": 0.86,
+ "rss_after_load_mb": 2661,
+ "peak_rss_mb": 2845,
+ "gen_mult": 1.0,
+ "template_kw": {},
+ "chat_template_sha": "00d3026f698f",
+ "general_name": "DictaLM 3.0 1.7B",
+ "general_arch": "qwen3",
+ "general_license": null,
+ "finished_at": "2026-12-13T19:08:08"
+}

@@ -20,7 +20,7 @@ Legend: IMPLEMENTED = code exists; TESTED = automated tests pass; PROPOSED = des
 | Question classifier (12 classes, rule-based, abstain-on-unknown) | yes | yes | Heuristic; class definitions need rabbinic review |
 | MyRabbi-Bench V0 engine + 389 synthetic cases + rabbinic loader (0 rabbinic cases) | yes | yes | All 8 gates pass; both trivial baselines fail gates |
 | Security hardening (idempotency state machine, rate limiting, Fernet/rotation, injection isolation, adversarial Unicode) | yes | yes | See SECURITY.md limits |
-| Free-model benchmark | partial | n/a | See docs/research/MODEL_BENCHMARK_V0.md; **no model approved** |
+| Free-model benchmark (5 local models, CPU) | yes | measured | docs/research/MODEL_BENCHMARK_V0.md; synthetic, not rabbi-reviewed; **no model approved**; all models weak on injection (pipeline must defend) |
 | WhatsApp / Meta / Photon investigation | research only | n/a | Inquiries **drafted, not sent** |
 | Real WhatsApp transport / real model provider | **no** | no | BLOCKED (B-003, B-007) |
 

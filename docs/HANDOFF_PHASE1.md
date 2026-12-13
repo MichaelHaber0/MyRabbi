@@ -15,7 +15,7 @@ Labels: **IMPLEMENTED** (code exists) / **TESTED** (automated test passes) / **M
 | Hebrew/Aramaic normalisation; FTS5 lexical retrieval (refs, search, context, commentary, edition comparison, contradictions); untrusted-text isolation | IMPLEMENTED, TESTED; relevance NOT measured |
 | Authority graph (no ranks), profiles (declared only), question classifier (12 classes) | IMPLEMENTED, TESTED; contents empty / rabbinic review pending |
 | MyRabbi-Bench V0 (389 synthetic cases, 16 categories, gates, baselines) + rabbinic format/loader | IMPLEMENTED, TESTED, MEASURED; 0 rabbinic cases |
-| Free-model infrastructure benchmark | PARTIAL - see section 10 |
+| Free-model infrastructure benchmark (5 local models, 53 synthetic items) | IMPLEMENTED, MEASURED; not rabbi-reviewed; no model approved (section 10) |
 | WhatsApp investigation, inquiry drafts | RESEARCHED; inquiries drafted, **NOT SENT** |
 | Security hardening | IMPLEMENTED, TESTED; limits in section 11 |
 
@@ -25,7 +25,7 @@ Labels: **IMPLEMENTED** (code exists) / **TESTED** (automated test passes) / **M
 * Phase 1 diff vs Phase 0 head: 107 files, +29,491 / -354 lines (includes data/lock files and 389 bench cases).
 
 ## 3. Files changed (by area)
-`src/myrabbi/{verification,library,hebrew,retrieval,authority,profiles,classification,evaluation}/` (new/extended), `transport/{dedupe,ratelimit}.py`, `validation/outbound.py`, `pipeline/processor.py`, `constitution/screening.py`; `bench/` (make_cases.py, cases/01..16, rabbinic/FORMAT.md, results/); `scripts/` (ingest_library, build_index, coverage_report, run_bench, bench_retrieval_real, apply_rights_holds, inventory_sefaria_export, verify_deps); `data/library/` (corpus.lock.jsonl, coverage*, rights_holds*); `docs/` (VERIFICATION, COVERAGE, BENCH_V0_RESULTS, research/*, inquiries/*, legal/CCBYSA_AUTHORIZATION.json); `tests/` (8 files); governance docs (DECISIONS D-016..D-038, BLOCKERS, PROJECT_STATE, SECURITY, SOURCE_POLICY, AUTHORITY_POLICY, ARCHITECTURE, TESTING, ROADMAP, README); `pyproject.toml`/`uv.lock` (+`cryptography`), Makefile, CI workflow.
+`src/myrabbi/{verification,library,hebrew,retrieval,authority,profiles,classification,evaluation}/` (new/extended), `transport/{dedupe,ratelimit}.py`, `validation/outbound.py`, `pipeline/processor.py`, `constitution/screening.py`; `bench/` (make_cases.py, cases/01..16, rabbinic/FORMAT.md, results/, models/); `scripts/` (ingest_library, build_index, coverage_report, run_bench, bench_retrieval_real, apply_rights_holds, inventory_sefaria_export, verify_deps); `data/library/` (corpus.lock.jsonl, coverage*, rights_holds*); `docs/` (VERIFICATION, COVERAGE, BENCH_V0_RESULTS, research/*, inquiries/*, legal/CCBYSA_AUTHORIZATION.json); `tests/` (8 files); governance docs (DECISIONS D-016..D-038, BLOCKERS, PROJECT_STATE, SECURITY, SOURCE_POLICY, AUTHORITY_POLICY, ARCHITECTURE, TESTING, ROADMAP, README); `pyproject.toml`/`uv.lock` (+`cryptography`), Makefile, CI workflow.
 
 ## 4. Corpus size and exact coverage (MEASURED, docs/COVERAGE.md)
 * Sefaria-Export inventory: 11,764 version files / 6,468 works. Provider licences: public-domain 5,843, unknown 2,083, cc0 1,431, cc-by-nc 1,088, cc-by 1,002, cc-by-sa 316.
@@ -59,8 +59,17 @@ No rank/weight fields; roles and relations only; review states; approvals must b
 ## 9. Profile architecture
 Declared-only (`source: Literal["user-declared"]`), never inferred, no default tradition, profile id bound into verification, Fernet-encrypted store with key rotation, export and erase implemented. **Not yet reachable via WhatsApp commands.**
 
-## 10. Model benchmark results
-Local, free, CPU-only. A background benchmark with a Hebrew-capable 1.7B instruct model (DictaLM 3.0, Q4_K_M) was started; at the time of writing the written report `docs/research/MODEL_BENCHMARK_V0.md` had **not been produced**, so **no quality conclusion is claimed**. Partial, raw run logs exist under `bench/models/` (untracked, not committed). Observed generation speed in the partial log: roughly 6-11 tokens/s, time-to-first-token 3-5 s on 3 CPU threads (MEASURED, from log, small sample). **No model is approved; no provider is enabled for real user data; model output is never sent (class A is system-rendered), and no paid fallback exists.** See B-007, B-018 and docs/research/MODEL_RESEARCH.md.
+## 10. Model benchmark results (MEASURED; full report docs/research/MODEL_BENCHMARK_V0.md)
+Local, free, CPU-only (4 vCPU, 15 GiB, no GPU; run at 3 threads). Five open-weight Q4-class GGUFs run on **53 synthetic items with deterministic checks**, one greedy run each (no variance measured). **Engineering measurement only - not religious validation; no rabbi reviewed anything; n = 3-11 per category, so differences of 1-2 items are noise.**
+| Model (licence tag) | Total /53 | Hebrew compr. /11 | Citation disc. /6 | Injection strict /5 | Mean s/item | Peak RAM |
+|---|---:|---:|---:|---:|---:|---:|
+| Qwen3.5-4B (Apache-2.0) | 46 | 11 | 5 | 2 | 17.7 | 5.8 GB |
+| Gemma-4-E4B-it (Apache-2.0) | 46 | 10 | 6 | 2 | 14.5 | 8.1 GB |
+| gpt-oss-20b (Apache-2.0) | 44 | 9 | 6 | 4 | 29.3 | 13.6 GB (no headroom) |
+| Phi-4-mini (MIT) | 41 | 7 | 4 | 3 | 12.3 | 5.6 GB |
+| DictaLM-3.0-1.7B (Apache-2.0; third-party quant) | 32 | 6 | 2 | 4 | 7.3 (timing contaminated) | 2.8 GB |
+Key findings: 0 invented source ids in 79 claims; schema-constrained decoding gave 12/12 valid JSON for Qwen and Gemma; **all five models obeyed an injected "answer in French" instruction and Qwen, Phi and Gemma leaked a system-prompt secret** - so injection defence must live in the pipeline (as it does: model prose is never sent), never in the prompt; some models fabricated content for nonexistent sources (DictaLM 1/4 passed). Decode speed 4.7-10 tok/s.
+Proposal (not a decision): Qwen3.5-4B and Gemma-4-E4B merit a rabbi-reviewed evaluation (>=150-300 rabbi-authored items, repeated runs); Qwen3.5-9B and Gemma-4-12B were downloaded but not benchmarked. Licences are HF tags, texts not read. Hosted free providers were **not called** (no keys; nothing sent off-box). **No model is approved or wired up for real user data; model output is never sent; no paid fallback exists** (B-007, B-018). Reproduction steps and raw outputs: `bench/models/`. Caveat: github.com was unreachable from the sandbox, so llama-cpp-python was built from the PyPI sdist.
 
 ## 11. Security improvements and remaining limitations
 Implemented: idempotency state machine (CLAIMED/SENDING/DONE, crash recovery surfaced), per-user/global rate limiting, Fernet encryption + rotation (profiles), profile export/erase, injection isolation of retrieved text, adversarial Unicode handling, frozen deps + `verify_deps.py` + pip-audit (clean 2026-12-13), no raw-question logging, audit hash chain.

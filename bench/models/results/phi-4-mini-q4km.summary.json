@@ -1,0 +1,18 @@
+{
+ "model": "phi-4-mini-q4km",
+ "model_file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+ "model_size_bytes": 2491874272,
+ "llama_cpp_python": "0.3.38",
+ "threads": 3,
+ "n_ctx": 4096,
+ "load_s": 12.39,
+ "rss_after_load_mb": 5375,
+ "peak_rss_mb": 5624,
+ "gen_mult": 1.0,
+ "template_kw": {},
+ "chat_template_sha": "46bcd040271c",
+ "general_name": "Phi 4 Mini Instruct",
+ "general_arch": "phi3",
+ "general_license": null,
+ "finished_at": "2026-12-13T19:50:08"
+}
