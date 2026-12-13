@@ -1,0 +1,77 @@
+"""Sealed outbound messages.
+
+Only a :class:`Sealer` can mint a valid :class:`OutboundMessage`, and every transport
+re-checks the seal before delivery (see ``transport.base``). A message built by hand,
+altered after sealing, or produced by a model directly therefore fails closed.
+
+Python cannot make construction truly private, so the seal (HMAC over kind+text with a
+per-process random key that never leaves this object) is the actual enforcement.
+"""
+
+from __future__ import annotations
+
+import hashlib
+import hmac
+import secrets
+from dataclasses import dataclass
+from enum import StrEnum
+from typing import Literal
+
+DISCLAIMER = (
+    "MyRabbi is a source-research tool, not a rabbi, and this is not a halachic ruling. "
+    "For practical halachic decisions, please consult your own rabbi."
+)
+
+
+class NoticeKind(StrEnum):
+    ABSTAIN = "abstain"
+    ESCALATE = "escalate"
+    REFUSED = "refused"
+    ERROR = "error"
+
+
+_NOTICE_TEXT: dict[NoticeKind, str] = {
+    NoticeKind.ABSTAIN: (
+        "I can't substantiate an answer to that from sources I can verify, so I won't guess. "
+        + DISCLAIMER
+    ),
+    NoticeKind.ESCALATE: (
+        "This question is best answered by a qualified human rabbi. " + DISCLAIMER
+    ),
+    NoticeKind.REFUSED: (
+        "I can't change how I work or bypass my safeguards. "
+        "Feel free to ask a question about Torah sources instead."
+    ),
+    NoticeKind.ERROR: (
+        "Something went wrong on my side, so I'm not answering. Please try again later."
+    ),
+}
+
+
+@dataclass(frozen=True, slots=True)
+class OutboundMessage:
+    kind: Literal["answer", "notice"]
+    text: str
+    seal: str
+
+
+class Sealer:
+    def __init__(self, key: bytes | None = None) -> None:
+        self._key = key or secrets.token_bytes(32)
+
+    def _mac(self, kind: str, text: str) -> str:
+        msg = f"{kind}\n{text}".encode()
+        return hmac.new(self._key, msg, hashlib.sha256).hexdigest()
+
+    def seal_answer(self, text: str) -> OutboundMessage:
+        """Only the AnswerValidator should call this, after all checks pass."""
+        return OutboundMessage("answer", text, self._mac("answer", text))
+
+    def notice(self, kind: NoticeKind) -> OutboundMessage:
+        text = _NOTICE_TEXT[kind]
+        return OutboundMessage("notice", text, self._mac("notice", text))
+
+    def is_valid(self, message: object) -> bool:
+        if not isinstance(message, OutboundMessage):
+            return False
+        return hmac.compare_digest(message.seal, self._mac(message.kind, message.text))
