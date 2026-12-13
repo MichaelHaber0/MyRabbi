@@ -1,0 +1,114 @@
+{
+  "candidate_id": "shabbat-melachot",
+  "topic": "shabbat",
+  "canonical_question": "What are the categories of work prohibited on Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ad0f497c540e0eb446fc7fa7948f9993ad851edca9f6c476b8c13515265eebb1",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "fe986b012ba8ab9b6d79aeedcdaf3871125334558260796107f190a5065a220c",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "60aabf4e4f6340599697ddb0d7430edd7ff1d50043d8420a4e604f3d7a687ca4",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "803cefc4df1e8c120d17cad6d9f57b86ccb260ee91d4d9c9d4b6404c58fcbc11",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "1bd7c4833d97c76e69dd1777f4682d836fcc0ebfeefddeeffd149211c2a956e1",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e28e3f12cc387794a4c6dd979e6540a05cdc1039b8518f789a0c7646ec0888ce",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "625df0d754db73ade380afa19cfec5a85fc573f5951f1eec636679b373fe3a85",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishnah Shabbat 7:2",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "63e6b72dd7307d28f26b9f77c229bf850056e7cfb7522877a44f02a43edc7a7a",
+      "retrieval_query": "ref:Mishnah Shabbat 7:2"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "29adde38d784ed773f6f4cf982fee5d2d99f11b5e9abbe8e0ffe950341b9ef8f",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 1:1"
+    },
+    {
+      "ref": "Tur HaArokh, Exodus 35:2:1",
+      "version_title": "Tur on the Torah, trans. Eliyahu Munk",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b67401e286e937e9c5eb9ebb6112e17cdf0e506dea296414ff9353fc2935c1be",
+      "retrieval_query": "forbidden work Sabbath categories"
+    },
+    {
+      "ref": "Jerusalem Talmud Shevuot 2:1:12",
+      "version_title": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1af2484d04bd39dc008929e94c2a2be33c2bab91ba62eb280f642421b7bcf418",
+      "retrieval_query": "forbidden work Sabbath categories"
+    },
+    {
+      "ref": "Jerusalem Talmud Sanhedrin 7:11:2",
+      "version_title": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f9a837b1a28e3e25d5c2e8a82e2ee7e0bdac0f740752104d0be79a49f0b1a222",
+      "retrieval_query": "forbidden work Sabbath categories"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

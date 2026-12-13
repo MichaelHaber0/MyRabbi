@@ -93,10 +93,13 @@ class ReviewerDirectory:
         r = self._by_id.get(reviewer_id)
         return bool(r and r.revoked_at is None and r.can_revoke)
 
-    def verify(self, reviewer_id: str, payload: bytes, signature_b64: str) -> bool:
-        """True iff the reviewer is enrolled, NOT revoked, and the Ed25519 signature is valid."""
+    def verify(
+        self, reviewer_id: str, payload: bytes, signature_b64: str, *, allow_revoked: bool = False
+    ) -> bool:
+        """True iff the reviewer is enrolled, NOT revoked, and the Ed25519 signature is valid.
+        ``allow_revoked`` is for auditing HISTORY only (never for authorising anything)."""
         r = self._by_id.get(reviewer_id)
-        if r is None or r.revoked_at is not None:
+        if r is None or (r.revoked_at is not None and not allow_revoked):
             return False
         if r.synthetic and self._production:
             return False

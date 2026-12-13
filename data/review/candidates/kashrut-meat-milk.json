@@ -1,0 +1,114 @@
+{
+  "candidate_id": "kashrut-meat-milk",
+  "topic": "kashrut",
+  "canonical_question": "What are the laws on mixing meat and milk?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Chullin 8:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f0926fc97fb67be4a2d99260fb40be131b1f65a259f0b734679cb0adaa1f2693",
+      "retrieval_query": "ref:Mishnah Chullin 8:1"
+    },
+    {
+      "ref": "Mishnah Chullin 8:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5ba03d3cb9e6f6438ecde903c396ac26c4597a9d26df9fe868128b511add64a4",
+      "retrieval_query": "ref:Mishnah Chullin 8:1"
+    },
+    {
+      "ref": "Mishnah Chullin 8:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "3ed73a887c10322b5e196fa5ed766271098080b644a506205d699adce82912d7",
+      "retrieval_query": "ref:Mishnah Chullin 8:1"
+    },
+    {
+      "ref": "Mishnah Chullin 8:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9d368deeb058b47f33b1aaecbf56aa1ce1ab18a04e60650e1c4133a8601b4d1a",
+      "retrieval_query": "ref:Mishnah Chullin 8:1"
+    },
+    {
+      "ref": "Mishnah Chullin 8:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2aa1db8922c4407b60c71a089cb9364fea423a66af3c6145622404a56b0c89cb",
+      "retrieval_query": "ref:Mishnah Chullin 8:1"
+    },
+    {
+      "ref": "Mishnah Chullin 8:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b5ae0c41074dbd8d2e538bd39020a8bd8c62dead5caeeb2b0812c6e61a58f589",
+      "retrieval_query": "ref:Mishnah Chullin 8:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 9:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "95901eddd127d00a801d793cbfe670cd3d0dc6e5d0d66665bd029a6574da5597",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 9:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 87:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4994ed7115cedd59cf3a970dc5d7e5ec9c9b28ee88bdf46a86631ccc3ad3f503",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 87:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 87:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8090c91108fd67dba3966a272440ce2230b84d2ab8448806d93761efbb5efa17",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 87:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 87:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "68782d3fdf69b9812d741eba88adb79cfbf79f985bc007a54543ec64dac898f0",
+      "retrieval_query": "meat and milk"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 91:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "da821664f5160f0399d8a0804541a8e41829984d29fcc246bfa0c7f96e5fe521",
+      "retrieval_query": "meat and milk"
+    },
+    {
+      "ref": "English Explanation of Mishnah Chullin 8:3:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5baadcc9aee586a83b8ed2e0735e40049fcce9282b08f0dc663e88afe89c11ac",
+      "retrieval_query": "meat and milk"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

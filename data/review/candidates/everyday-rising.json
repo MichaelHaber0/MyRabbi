@@ -1,0 +1,50 @@
+{
+  "candidate_id": "everyday-rising",
+  "topic": "everyday-practice",
+  "canonical_question": "How does the tradition describe the start of the day?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 1:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "569d295ca2330a359f6f4c077eec2762ec72a608fdd388da0f75cf3ac2471aa2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 1:1"
+    },
+    {
+      "ref": "I Samuel 29:10",
+      "version_title": "The Metsudah Tanach series, Lakewood, N.J",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3b3d57a11fd5e5316e6a53ebf4ad2aeb1276137380e4fd4411c089c1a2a99d5e",
+      "retrieval_query": "rise in the morning"
+    },
+    {
+      "ref": "Targum Jonathan on I Samuel 29:10",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "523bd71ab48f35bb06fd4f50f5b1f936239566f0c74f4e77dd8f3bfa81c29aaf",
+      "retrieval_query": "rise in the morning"
+    },
+    {
+      "ref": "I Samuel 29:10",
+      "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "dbb07fc8147c18f9cddb4c492cdc7bba28d0f87e732eec8e8bf31286861582ee",
+      "retrieval_query": "rise in the morning"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

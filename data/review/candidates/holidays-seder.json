@@ -1,0 +1,114 @@
+{
+  "candidate_id": "holidays-seder",
+  "topic": "holidays",
+  "canonical_question": "What are the main elements of the Passover seder?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "9733248931c181b564ee50ecf5effbd4c01cb9dd079d44055547380a3bcfd409",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "354f0b8de98abc964cd27450e4a85492443ceba89308ff3e5434fd0fd8f6c267",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "bf532ee13707d8ba9cfd24133ba90828ffc1a50f34a886fda5aff72f3edec8e1",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "168a82568b70a6c56444fdb43f38e72737596d5b32860cb9b492c6001cdff036",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "703a9eaa10d5f9eee7a2b60c23daddd09d7563952620acbaa84c7b4f7b45b081",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c4a94eaabfcfd2c1da5d25dee9bf4a5284140c2fa97693b7b5946459664f0cf6",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7e4d54b74f74f65dd2c4b6fc5f8f89272dffa9f861cacb140b007804cd19bc09",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ecb6cac40517439e6be7ade15f55c4d25bbe89143f75a44a1e6df00a3076ebdf",
+      "retrieval_query": "ref:Mishnah Pesachim 10:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 7:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c59167264510098c77f4e9e0f63b2ec94ee621331c22a7db4505c78a5f74a1c3",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 7:1"
+    },
+    {
+      "ref": "Marbeh Lesaper on Pesach Haggadah, Magid, Ha Lachma Anya 3:5",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "592f1dae82127d39360bc77af0c3e6afa292a6ac7261f87d7c3b227934ebe907",
+      "retrieval_query": "Passover eve seder matzah"
+    },
+    {
+      "ref": "Minchat Ani on Pesach Haggadah, Magid, Ha Lachma Anya 3:2",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "99bc94797cbf0c8b576a284cc5ee4e1909e58c8c52a198e74425a2e14ccf18f9",
+      "retrieval_query": "Passover eve seder matzah"
+    },
+    {
+      "ref": "Marbeh Lesaper on Pesach Haggadah, Magid, Four Questions 2:3",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "42745c07d86cbf46e5d9f284c6ede9700e7e76c8b1fb63dc202ca10d62cd25f7",
+      "retrieval_query": "Passover eve seder matzah"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,114 @@
+{
+  "candidate_id": "blessings-bread",
+  "topic": "blessings",
+  "canonical_question": "What is the blessing over bread and what does it cover?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "90f62f033d9d1a011095f0fc2d14bf2e947f27927a679e4bf4bb1cbe812cb9a1",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b67100877652a630888124836ffc59270afcf5857d444eacf910949994e297c6",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "025d202e40e08d6acba32a7d1c050eadfc6343f0555214fc15b08783f064e281",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "6a751f4b490eda672a3caa3ad9facd88ca9750cd2bae7ffac19f2e074a362bd8",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "522a1657d86b594b5de51158dde8ce1bfdaf356d3903c8e31e8e802b7df70f91",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c22a694dae99c5d175706e2dae5d13fa6a7e28d005f93cbcce1f4a38553d7d1b",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "89317eec5fcc1923ecfcb7e7a31d3d76ef1fc74222f14c19cf9da295921e33a9",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 167:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9b85dc08918b244b8aafac848c134a68f4dd6ad7aa5c1aa5b1cbe0dbb76e9911",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 167:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 167:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "12f5fc4be9f71cecbc451b6d082ed0da4c01eb3985b88877a49739468d3a3943",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 167:1"
+    },
+    {
+      "ref": "English Explanation of Mishnah Berakhot 6:5:4",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "37906d541ff83bba9955f6e8349c1c73f047a5319627b1ed7c7a84bac4191cfc",
+      "retrieval_query": "blessing over bread"
+    },
+    {
+      "ref": "Chidushei Agadot on Chullin 7b:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0cd6bb2354ccf46b69d1ead44660f73532610e857484f619b045b11979edaba5",
+      "retrieval_query": "blessing over bread"
+    },
+    {
+      "ref": "Rashi on Chullin 7b:16:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c714478285826f7db573b91cdd800615eb52bb309f57c81e555a8ac1286f21f9",
+      "retrieval_query": "blessing over bread"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

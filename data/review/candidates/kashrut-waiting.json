@@ -1,0 +1,42 @@
+{
+  "candidate_id": "kashrut-waiting",
+  "topic": "kashrut",
+  "canonical_question": "How long is waiting between meat and dairy?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 89:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b78862b72108187adf35e1d0f1f9354104bf4ecf4606a24a6057bc406db59c27",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 89:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 89:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6ef08a16f206520e898d04d675a0a6744a334362edce9f62492ee6f9763d50e9",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 89:1"
+    },
+    {
+      "ref": "Gray Matter II, Pesach, May One Kasher a Conventional Oven for Pesach 26",
+      "version_title": "Gray Matter, by Chaim Jachter. Teaneck, N.J, 2000-2012",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "dc9d45932520c32d1f4e4ca751d995e34eb1e8b9d5abb4385cb357df2e4b8741",
+      "retrieval_query": "waiting between meat and milk"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

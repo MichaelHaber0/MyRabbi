@@ -1,0 +1,98 @@
+{
+  "candidate_id": "holidays-new-year",
+  "topic": "holidays",
+  "canonical_question": "What does the tradition say about the days of the year that mark a new year?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "4d94e4569a0205aff7f0dd1cec41e93a4a474b7adca49a401e93fc4173cb6d89",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8ed255ad81abd7f9b55df19110170ff307c56434389e8c00a7db61486a3fa0ef",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b18179cd95edbec8941ec2ae3c2be2b8c3cbf2654321d1220bc2496a06249020",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3e2ccbdc4268b24bfd0b560eaad58b244498b00863062d8b2f96183d7e6348e9",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "ec9e3058411b17952529174a1037d824faa5ef055a6152ac511a5126153efd93",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "235b0e4cf81c376f8f36cb504cb3645a8933fcc3f09bf5323069d5bd9e4ed47b",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d510a5feede3d2ccdd33f2221c7280b133bedec9a98d7446b1fa646807bac50a",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7f87b1d8143db2dac2ea36be43e160c4cd2517662870151ab9f4ab0a8456b5c0",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 1:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4db5da57333aafd8d6010deeb8ceb0135bca9fe5f9b62cf518df5d70ad8b5fa8",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
+    },
+    {
+      "ref": "Book of Jubilees 6:35",
+      "version_title": "The Book of Jubilees, trans. R. H. Charles. London [1917]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "31f4f4ffbe5aaa7ba4828d1b27a5057cc2a5f18caf78b94d65f9e377a19ea40a",
+      "retrieval_query": "new year four"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

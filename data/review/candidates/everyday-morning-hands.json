@@ -1,0 +1,82 @@
+{
+  "candidate_id": "everyday-morning-hands",
+  "topic": "everyday-practice",
+  "canonical_question": "What is the practice of washing hands in the morning?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 4:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "cc6eb9bd5f8f7996f384fa1b5a8dd2f819b3cdfe3c2150bd4bf3b1a62d15d178",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 4:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 4:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "a1199cdefd12f624ce759af7923922de0b0d38426acc347fe0b1c31b91a6da8a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 4:1"
+    },
+    {
+      "ref": "Mishneh Torah, Prayer and the Priestly Blessing 4:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "226899ee017a67616b5bed87e72888fbcc9c376445e7013fdf688e9bd12534a4",
+      "retrieval_query": "ref:Mishneh Torah, Prayer and the Priestly Blessing 4:1"
+    },
+    {
+      "ref": "Mishneh Torah, Prayer and the Priestly Blessing 4:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "fe3985ba6be4a24e03eb5c26c574281b9b928683efb4f0e15221359ca4fadc13",
+      "retrieval_query": "ref:Mishneh Torah, Prayer and the Priestly Blessing 4:1"
+    },
+    {
+      "ref": "Mishneh Torah, Prayer and the Priestly Blessing 4:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "95c1616637fef9dc9ef6eb24cf1dfd5f944299fea36335ca7e2b3e16e1e67c2f",
+      "retrieval_query": "ref:Mishneh Torah, Prayer and the Priestly Blessing 4:1"
+    },
+    {
+      "ref": "Weekday Siddur Sefard Linear, The Morning Prayers, Upon Arising in the Morning 1",
+      "version_title": "The Metsudah siddur: a new linear siddur with English translation by Avrohom Davis, 1981 [en]",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b417234d7e8c7ea1f6cd7cd02e83aad8397af8132b0190364bc8fd996137e067",
+      "retrieval_query": "washing hands morning"
+    },
+    {
+      "ref": "Machzor Rosh Hashanah Ashkenaz, The Morning Prayers, Upon Arising in the Morning 1",
+      "version_title": "The Metsudah Machzor. Metsudah Publications, New York -- en (paragraph ed.)",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "a9681e5537c1a5869a1d03c3354325ef28a1856b22253e07f8ec6f5ebb386cc8",
+      "retrieval_query": "washing hands morning"
+    },
+    {
+      "ref": "Siddur Sefard, Upon Arising, Modeh Ani 1",
+      "version_title": "Translation based on the Metsudah linear siddur, by Avrohom Davis, 1981",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4a6069244797db49d391096b7bb8ce29fb5bdc30714e4d9d8dfbd0c2f61913a0",
+      "retrieval_query": "washing hands morning"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}
