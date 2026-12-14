@@ -58,10 +58,21 @@ Limits: consent wording is a DRAFT (B-022); the Hebrew/command lexicon is minima
 ## 8. Reviewer-interface demonstration
 `docs/REVIEWER_DEMO_TRANSCRIPT.md` (reproduce: `uv run python -m scripts.demo_review_session`): queue, show, source comparison, answer template, **refusal of a non-verbatim quote, refusal on wrong passphrase with nothing recorded**, signed approval, revocation. Synthetic key/corpus. Plain-language instructions: `docs/RABBI_REVIEWER_GUIDE.md` (DRAFT). **No real rabbi has used it; usability for a non-technical reviewer is UNVERIFIED (B-025).** 18 candidate packages in `data/review/candidates/`, all UNAPPROVED, evidence by identifier + sha256 only.
 
-## 9. Retrieval results
-**PENDING - see section 9b (filled from docs/research/RETRIEVAL_BENCH_V1.md when the delegated benchmark completes).**
+## 9. Retrieval results (MEASURED; full report docs/research/RETRIEVAL_BENCH_V1.md; commit `88387da`)
+298 queries (270 answerable, 28 insufficient-information) in 12 categories, **all gold labels engineering-authored, NOT rabbinically reviewed, single author/single pass, incomplete (recall underestimated)**. Run on two **non-random subsets**: F (114,756 segments, ~3.8% of the library) and M (15,000, easier, not comparable to F). Metric S@10 = a primary gold passage in the top 10, answerable queries only. 95% bootstrap CIs are wide (n = 270): only the gaps to the production path are clearly outside noise.
 
-Already known and important (from the delegated agent's interim report, 298 engineering-authored queries, subset of 114,756 segments, primary metric Success@10; interim, one run, UNVERIFIED until the final report): production `Retriever.search` **0.004** on natural-language questions, a bench BM25-OR **0.285**, local e5-small dense **0.259**, hybrid RRF **0.300**. This matches D-053: the production retriever AND-matches whole questions. The research engine mitigates with content-word extraction and an any-term fallback; neither is relevance-validated by a rabbi or learned reviewer.
+| System (corpus F) | S@10 | Note |
+|---|---:|---|
+| Production `Retriever.search` (AND over all tokens) | **0.004** | not a bug: keyword queries work; whole questions do not |
+| Production index in OR mode (`any_term`) | 0.226 | p50 197 ms, p95 1.5 s on the full index |
+| BM25-OR (bench-only, stopword-aware) | 0.285 | 3 ms p50 |
+| e5-small dense (local) | 0.259 | 61 segments/s to embed on 2 threads |
+| Hybrid RRF (BM25-OR + e5-small) | 0.300 | inside the CI of BM25-OR |
+| Hybrid + cross-encoder rerank (mmarco, top 30) | 0.337 | ~1.3 s/query on CPU |
+
+On M: **bge-m3 is the strongest single retriever (0.582)** vs BM25-OR 0.400 and e5-small 0.389, but it embeds at 5.4 segments/s (about 6 h per 115k segments, extrapolated; not run on F); bge-reranker-v2-m3 reaches 0.589 at ~12 s/query (impractical). Hybrid with bge-m3 was worse than bge-m3 alone.
+Other findings: **transliterated Hebrew is essentially unsolved** (0.000 on F for all lexical systems and e5; best 0.129 on M); **raw top scores give no usable abstention signal** (AUROC 0.67-0.85; false-confident rate 0.54-1.0), so abstention needs its own gate; 147 queries (F) and 73 (M) fail under every system (listed verbatim in the report).
+**Recommendation (PROPOSED, not adopted, no production code changed for it):** stop sending whole natural-language questions through the AND path (at minimum content-word OR / a BM25 query builder with stopword lists; profile latency first); consider a local dense retriever in hybrid only if budget allows and evaluate bge-m3 at F-size before committing; add transliteration, follow-up query rewriting, commentary-aware retrieval and a separate abstention gate; **retrieval rank is never authority**; obtain learned/rabbinic review of the gold before using any number as relevance truth. The research engine's content-word-then-any-term fallback (D-053) predates this benchmark and is not validated by it.
 
 ## 10. Model results
 Phase 1 benchmark (MEASURED, docs/research/MODEL_BENCHMARK_V0.md): five local CPU models on 53 synthetic items; Qwen3.5-4B and Gemma-4-E4B best (46/53); **all five obeyed an injected instruction and three leaked a system-prompt secret**, so injection defence must stay architectural (model prose is never sent). **Extra benchmark of Qwen3.5-9B and Gemma-4-12B: PENDING** (deliberately not run while the retrieval benchmark uses the CPU, to avoid contaminating both measurements). No model is approved for real user data (B-007); hosted free providers were never called.
@@ -105,7 +116,7 @@ Measured on this 4-CPU/16 GB sandbox: corpus DB 5.32 GB; retrieval process peak 
 * Candidate-package anchors with the wrong spelling ("Yoreh Deah" vs "Yoreh De'ah") initially resolved to nothing; fixed and reported rather than invented.
 * All five local models failed the injection items (Phase 1).
 * Earlier candidate packages suggested evidence from now-held editions (Gray Matter, Guggenheimer); caught by the new holds and regenerated.
-* Local-model benchmark extension and embedding variants beyond e5-small: pending (section 9/10).
+* Retrieval experiments that failed or were not run (RETRIEVAL_BENCH_V1.md section 10): no Hebrew-trained embedding model found; gte-multilingual-base needs remote code (skipped); bge-m3 on F (~5.9 h) and bge-reranker on F not run; ANN index not built; transliteration scored 0.000.
 
 ## 19. Verification at the time of writing
 `uv run pytest`: **697 passed** (warnings are errors); `mypy --strict` clean; `ruff` clean on tracked code; `scan_secrets.py` clean; `verify_deps.py` 22 packages, 0 problems; Bench V1 752/752, G1-G9 PASS. Final-commit CI status is recorded in the PR description. These results prove engineering behaviour only.
