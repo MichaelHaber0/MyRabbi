@@ -8,9 +8,7 @@ from __future__ import annotations
 
 from myrabbi.errors import FailClosedError
 from myrabbi.research.model import PassageRole
-from myrabbi.reviewed.directory import ReviewerDirectory
-
-_MODEL_PREFIXES = ("model/", "ai/", "llm/", "bot/")
+from myrabbi.reviewed.directory import ReviewerDirectory, is_model_identity
 
 
 class RoleError(FailClosedError):
@@ -38,7 +36,7 @@ class RoleBook:
         reviewer_id: str,
         signature: str,
     ) -> None:
-        if reviewer_id.lower().startswith(_MODEL_PREFIXES):
+        if is_model_identity(reviewer_id):
             raise RoleError("a model identity cannot assign roles")
         if role is PassageRole.UNCLASSIFIED:
             raise RoleError("UNCLASSIFIED is the default; nothing to record")

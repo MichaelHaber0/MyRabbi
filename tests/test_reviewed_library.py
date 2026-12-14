@@ -20,6 +20,7 @@ from myrabbi.reviewed import (
     ReviewedAnswerLibrary,
     ReviewedLibraryError,
     ReviewerDirectory,
+    ReviewerDirectoryError,
     ReviewerKey,
 )
 from tests.conftest import PINS
@@ -369,3 +370,20 @@ def test_semantic_near_matches_never_match_and_structured_matching_is_off_by_def
 
 def test_the_shipped_library_is_empty(d: ReviewerDirectory) -> None:
     assert len(ReviewedAnswerLibrary(d, production=True)) == 0
+
+
+# ---- model identities can never be reviewers (found by Bench V1 reviewer-impersonation cases) ----
+
+
+@pytest.mark.parametrize("rid", ["model/x", "AI/x", "llm/y", "Bot/z", " model/x", "MODEL/x"])
+def test_model_identities_cannot_be_enrolled_or_authorised(rid: str) -> None:
+    d = ReviewerDirectory(production=False)
+    key = ReviewerKey.generate()
+    with pytest.raises(ReviewerDirectoryError, match="model identity"):
+        d.enroll(rid, key.public_bytes(), topics=frozenset({"*"}), synthetic=True)
+    # even if a bypass inserted one, it neither verifies nor is authorised
+    from myrabbi.reviewed.directory import _Reviewer
+
+    d._by_id[rid] = _Reviewer(rid, key.public_bytes(), frozenset({"*"}), True, True)
+    assert not d.verify(rid, b"payload", key.sign(b"payload"))
+    assert not d.authorized_for(rid, "any-topic")

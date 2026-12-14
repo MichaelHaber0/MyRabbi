@@ -28,9 +28,8 @@ from myrabbi.graph.model import (
     Origin,
     edge_signing_payload,
 )
-from myrabbi.reviewed.directory import ReviewerDirectory
+from myrabbi.reviewed.directory import ReviewerDirectory, is_model_identity
 
-_MODEL_ID_PREFIXES = ("model/", "ai/", "llm/", "bot/")
 _REVOKE_DOMAIN = "myrabbi/graph-revoke/v1"
 
 
@@ -106,7 +105,7 @@ class TorahGraph:
         cur = self._latest(edge_id)
         if cur.origin is Origin.IMPORTED_STRUCTURAL:
             raise GraphError("structural imports are not approvable as rulings")
-        if reviewer_id.lower().startswith(_MODEL_ID_PREFIXES):
+        if is_model_identity(reviewer_id):
             raise GraphError("a model identity cannot approve")
         topic = cur.topic or "general"
         if not self._dir.authorized_for(reviewer_id, topic):
@@ -165,7 +164,7 @@ class TorahGraph:
             rid is None
             or sig is None
             or edge.origin is Origin.IMPORTED_STRUCTURAL
-            or rid.lower().startswith(_MODEL_ID_PREFIXES)
+            or is_model_identity(rid)
             or not self._dir.authorized_for(rid, edge.topic or "general")
             or not self._dir.verify(rid, edge_signing_payload(edge), sig)
         ):

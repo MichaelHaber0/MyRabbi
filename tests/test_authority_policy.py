@@ -19,7 +19,7 @@ from myrabbi.authority.policy import (
 )
 from myrabbi.authority.scope import ProfileSnapshot
 from myrabbi.authority.states import ReviewState
-from myrabbi.reviewed import ReviewerDirectory
+from myrabbi.reviewed import ReviewerDirectory, ReviewerKey
 from tests.reviewed_helpers import enroll
 
 
@@ -168,7 +168,9 @@ def test_signature_must_match_content_and_reviewer_must_be_authorised_human() ->
     p = book.propose(_pol())
     k_ok = enroll(d, "human/ok", topics=frozenset({"t1"}))
     k_off = enroll(d, "human/off-topic", topics=frozenset({"other"}))
-    k_model = enroll(d, "model/x", topics=frozenset({"t1"}))
+    with pytest.raises(Exception, match="model identity"):
+        enroll(d, "model/x", topics=frozenset({"t1"}))  # refused at enrolment
+    k_model = ReviewerKey.generate()
     payload = policy_signing_payload(p)
     with pytest.raises(PolicyError, match="signature"):
         book.approve("p1", 1, "human/ok", k_ok.sign(b"something else"))

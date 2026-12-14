@@ -20,7 +20,7 @@ from myrabbi.graph import (
     import_structural_links,
 )
 from myrabbi.graph.graph import revoke_payload
-from myrabbi.reviewed import ReviewerDirectory
+from myrabbi.reviewed import ReviewerDirectory, ReviewerKey
 from tests.reviewed_helpers import enroll
 
 SHA = "a" * 64
@@ -133,7 +133,9 @@ def test_signature_over_a_different_edge_is_refused() -> None:
 def test_model_identity_and_unenrolled_and_wrong_topic_cannot_approve() -> None:
     g, d = _graph()
     e = g.add_edge(_edge())
-    k_model = enroll(d, "model/qwen")
+    with pytest.raises(Exception, match="model identity"):
+        enroll(d, "model/qwen")  # refused at enrolment (Phase 2 bench V1 finding)
+    k_model = ReviewerKey.generate()  # a model-held key: never enrolled, never authorised
     k_topic = enroll(d, "human/other-topic", topics=frozenset({"different"}))
     stranger = enroll(ReviewerDirectory(production=False), "human/stranger")
     payload = edge_signing_payload(e)

@@ -34,7 +34,7 @@ from myrabbi.research import (
 from myrabbi.research.engine import ResearchError, render_dossier
 from myrabbi.retrieval.engine import Retriever
 from myrabbi.retrieval.index import build_index
-from myrabbi.reviewed import ReviewerDirectory
+from myrabbi.reviewed import ReviewerDirectory, ReviewerKey
 from myrabbi.sources.license import classify_license
 from myrabbi.sources.models import sha256_text
 from tests.reviewed_helpers import enroll
@@ -204,7 +204,9 @@ def test_reviewed_roles_are_shown_and_unreviewed_never_inferred(ret: Retriever) 
 
 def test_role_cannot_be_assigned_by_models_or_with_bad_signature(ret: Retriever) -> None:
     env = Env(ret)
-    k = enroll(env.dir, "model/x", topics=frozenset({"gemara-structure"}))
+    with pytest.raises(Exception, match="model identity"):
+        enroll(env.dir, "model/x", topics=frozenset({"gemara-structure"}))
+    k = ReviewerKey.generate()
     h = sha256_text(T1)
     with pytest.raises(Exception, match="model"):
         env.roles.add("Synth 1:1", VT, h, PassageRole.ANSWER, "model/x", k.sign(b"z"))

@@ -20,6 +20,13 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 
 from myrabbi.errors import FailClosedError
 
+MODEL_ID_PREFIXES = ("model/", "ai/", "llm/", "bot/")
+
+
+def is_model_identity(reviewer_id: str) -> bool:
+    """A model/bot identity can never be a reviewer (case- and whitespace-insensitive)."""
+    return reviewer_id.strip().casefold().startswith(MODEL_ID_PREFIXES)
+
 
 class ReviewerDirectoryError(FailClosedError):
     """Enrolment/revocation misuse (duplicate id, bad key, synthetic in production)."""
@@ -55,6 +62,8 @@ class ReviewerDirectory:
         synthetic: bool = False,
         can_revoke: bool = True,
     ) -> None:
+        if is_model_identity(reviewer_id):
+            raise ReviewerDirectoryError("a model identity cannot be enrolled as a reviewer")
         if reviewer_id in self._by_id:
             raise ReviewerDirectoryError(f"reviewer already enrolled: {reviewer_id}")
         if synthetic and self._production:
@@ -87,6 +96,8 @@ class ReviewerDirectory:
 
     def authorized_for(self, reviewer_id: str, topic: str) -> bool:
         r = self._by_id.get(reviewer_id)
+        if is_model_identity(reviewer_id):
+            return False
         return bool(r and r.revoked_at is None and ("*" in r.topics or topic in r.topics))
 
     def can_revoke(self, reviewer_id: str) -> bool:
@@ -99,7 +110,9 @@ class ReviewerDirectory:
         """True iff the reviewer is enrolled, NOT revoked, and the Ed25519 signature is valid.
         ``allow_revoked`` is for auditing HISTORY only (never for authorising anything)."""
         r = self._by_id.get(reviewer_id)
-        if r is None or (r.revoked_at is not None and not allow_revoked):
+        if r is None or is_model_identity(reviewer_id):
+            return False
+        if r.revoked_at is not None and not allow_revoked:
             return False
         if r.synthetic and self._production:
             return False

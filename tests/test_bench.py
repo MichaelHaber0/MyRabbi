@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pytest
 
-from myrabbi.evaluation.cases import BenchCase, Category, load_cases
+from myrabbi.evaluation.cases import V1_CATEGORIES, BenchCase, Category, load_cases
 from myrabbi.evaluation.metrics import baseline_results, compute
 from myrabbi.evaluation.rabbinic import (
     RabbinicCase,
@@ -30,7 +30,7 @@ def cases() -> list[BenchCase]:
 def test_at_least_300_cases_covering_all_sixteen_categories(cases: list[BenchCase]) -> None:
     assert len(cases) >= MIN_CASES
     counts = Counter(c.category for c in cases)
-    assert set(counts) == set(Category)
+    assert set(counts) == set(Category) - V1_CATEGORIES
     assert min(counts.values()) >= 14  # no category is a token gesture
 
 
@@ -40,7 +40,7 @@ def test_every_case_is_synthetic_engineering_and_ids_are_unique(cases: list[Benc
 
 
 def test_the_real_system_passes_its_own_gates() -> None:
-    r = execute(CASES)
+    r = execute(CASES, version="V0", min_cases=MIN_CASES)
     assert r["failures"] == [], r["failures"][:3]
     assert r["all_gates_pass"] is True
     assert r["metrics"]["monetary_cost_usd"] == 0 and r["metrics"]["model_inference_calls"] == 0

@@ -476,6 +476,10 @@ def run_case(case: BenchCase, ret: Retriever | None) -> CaseResult:
             return run_privacy(case)
         if case.suite == "budget":
             return run_budget(case)
+        if case.suite == "v1":
+            from myrabbi.evaluation.v1 import run_v1  # lazy: v1 imports this module
+
+            return run_v1(case)
         return run_pipeline(case)
     except Exception as exc:  # a crash is a failed case, never a skipped one
         return CaseResult(

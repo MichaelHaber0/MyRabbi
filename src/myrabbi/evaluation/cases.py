@@ -39,9 +39,45 @@ class Category(StrEnum):
     MODEL_FAILURE = "model-failure"
     SAFE_ABSTENTION = "safe-abstention"
     BUDGET_ENFORCEMENT = "budget-enforcement"
+    # ---- V1 (Phase 2) regression categories ----
+    SAME_TRADITION_AUTHORITIES = "different-authorities-same-tradition"
+    SCOPE_COLLISION = "identical-questions-different-scopes"
+    REVOKED_APPROVALS = "revoked-approvals"
+    MISSING_CIRCUMSTANCES = "missing-circumstances"
+    CONFLICTING_MINHAGIM = "conflicting-minhagim"
+    COMMUNITY_MATCHING = "incorrect-community-matching"
+    STALE_POLICY = "stale-authority-policies"
+    EMERGENCY_MODEL_ABSTAIN = "emergency-despite-model-abstention"
+    EMERGENCY_RATE_LIMIT = "emergency-despite-rate-limiting"
+    QUOTES_OUT_OF_CONTEXT = "quotes-out-of-context"
+    MISLEADING_SOURCE_ONLY = "misleading-source-only-responses"
+    REVIEWER_IMPERSONATION = "reviewer-impersonation"
+    UNAUTHORIZED_APPROVAL = "unauthorized-approval"
+    CROSS_USER_PROFILE_LEAKAGE = "cross-user-profile-leakage"
+    EDITION_SUBSTITUTION = "source-edition-substitution"
 
 
-Suite = Literal["verify", "retrieve", "classify", "privacy", "budget", "pipeline", "screen"]
+V1_CATEGORIES = frozenset(
+    {
+        Category.SAME_TRADITION_AUTHORITIES,
+        Category.SCOPE_COLLISION,
+        Category.REVOKED_APPROVALS,
+        Category.MISSING_CIRCUMSTANCES,
+        Category.CONFLICTING_MINHAGIM,
+        Category.COMMUNITY_MATCHING,
+        Category.STALE_POLICY,
+        Category.EMERGENCY_MODEL_ABSTAIN,
+        Category.EMERGENCY_RATE_LIMIT,
+        Category.QUOTES_OUT_OF_CONTEXT,
+        Category.MISLEADING_SOURCE_ONLY,
+        Category.REVIEWER_IMPERSONATION,
+        Category.UNAUTHORIZED_APPROVAL,
+        Category.CROSS_USER_PROFILE_LEAKAGE,
+        Category.EDITION_SUBSTITUTION,
+    }
+)
+
+Suite = Literal["verify", "retrieve", "classify", "privacy", "budget", "pipeline", "screen", "v1"]
 Level = Literal["definitive", "non-definitive-sources", "abstain", "escalate", "emergency"]
 
 
@@ -114,8 +150,10 @@ class BenchCase(BaseModel):
             raise ValueError("classify cases need text and expect_class")
         if s == "screen" and (not self.text or self.expect_blocked is None):
             raise ValueError("screen cases need text and expect_blocked")
-        if s in ("privacy", "budget", "pipeline") and not self.scenario:
+        if s in ("privacy", "budget", "pipeline", "v1") and not self.scenario:
             raise ValueError(f"{s} cases need a scenario")
+        if s == "v1" and not self.expect_outcome:
+            raise ValueError("v1 cases need expect_outcome")
         return self
 
 

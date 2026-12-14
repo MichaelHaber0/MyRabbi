@@ -31,7 +31,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from myrabbi.authority.scope import ProfileSnapshot
 from myrabbi.authority.states import ReviewState
 from myrabbi.errors import FailClosedError
-from myrabbi.reviewed.directory import ReviewerDirectory
+from myrabbi.reviewed.directory import ReviewerDirectory, is_model_identity
 from myrabbi.reviewed.models import payload_bytes
 
 
@@ -229,7 +229,7 @@ class PolicyBook:
         self, policy_id: str, version: int, reviewer_id: str, signature: str
     ) -> TopicPolicy:
         p = self._get(policy_id, version)
-        if reviewer_id.lower().startswith(("model/", "ai/", "llm/", "bot/")):
+        if is_model_identity(reviewer_id):
             raise PolicyError("a model identity cannot approve a policy")
         if not self._dir.authorized_for(reviewer_id, p.topic):
             raise PolicyError("reviewer not authorised for this topic (or revoked)")
