@@ -217,6 +217,12 @@ def cmd_candidates(tag: str, system: str, depth: int) -> None:
 def report_tag(tag: str, queries: list[dict[str, Any]]) -> tuple[dict[str, Any], dict[str, Any]]:
     systems, meta = load_systems(tag)
     add_hybrids(systems)
+    for name, m in meta.items():  # rerank latency = rerank time + base-system latency (end-to-end)
+        if name.startswith("rerank:"):
+            base = systems[m["base_system"]]
+            for qid, modes in systems[name].items():
+                for mode, rec in modes.items():
+                    rec["latency_ms"] = rec["latency_ms"] + base[qid][mode]["latency_ms"]
     results: dict[str, Any] = {"systems": {}, "ablation_context_standalone": {}, "meta": meta}
     ctx_mode = {q["id"]: "ctx" for q in queries}
     solo_mode = {q["id"]: ("solo" if q["context"] else "ctx") for q in queries}

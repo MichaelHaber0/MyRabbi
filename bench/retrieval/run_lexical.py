@@ -14,6 +14,7 @@ The library DB is opened read-only/immutable. Output: bench/retrieval/runs/lexic
 from __future__ import annotations
 
 import argparse
+import inspect
 import json
 import resource
 import sqlite3
@@ -23,6 +24,8 @@ from pathlib import Path
 from common import OUT_DIR, WORK_DIR, make_retriever, open_ro, read_jsonl
 from lexical_utils import content_tokens, expand_plus
 from retrieval_lib import RANK_DEPTH, dedupe_refs, dedupe_with_sids, load_queries, query_text
+
+from myrabbi.retrieval.engine import Retriever
 
 
 def fts_query(toks: list[str]) -> str:
@@ -35,6 +38,7 @@ def main() -> None:
     a = ap.parse_args()
     suffix = "" if a.tag == "F" else f"_{a.tag}"
     queries = load_queries(OUT_DIR / "queries.jsonl")
+    has_any_term = "any_term" in inspect.signature(Retriever.search).parameters
     rows = read_jsonl(WORK_DIR / "subset.jsonl")
     sid_ref = [r["ref"] for r in rows]
     manifest = json.loads((OUT_DIR / "subset_manifest.json").read_text(encoding="utf-8"))
@@ -60,9 +64,17 @@ def main() -> None:
             t0 = time.perf_counter()
             toks = content_tokens(text)
             if a.tag == "F":
-                for prefix, qtxt in (("lex_prod", text), ("lex_prod_content", " ".join(toks))):
+                variants: list[tuple[str, str, dict[str, bool]]] = [
+                    ("lex_prod", text, {}),
+                    ("lex_prod_content", " ".join(toks), {}),
+                ]
+                if (
+                    has_any_term
+                ):  # OR-mode option present in the working tree (not part of the audited commit)
+                    variants.append(("lex_prod_any", " ".join(toks), {"any_term": True}))
+                for prefix, qtxt, kw in variants:
                     t0 = time.perf_counter()
-                    hits = ret.search(qtxt, limit=300)
+                    hits = ret.search(qtxt, limit=300, **kw)
                     lat = (time.perf_counter() - t0) * 1000
                     refs, _ = dedupe_refs([h.ref for h in hits])
                     rec[prefix] = {

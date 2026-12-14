@@ -1,0 +1,16 @@
+{
+ "model": "intfloat/multilingual-e5-base",
+ "tag": "M",
+ "n_segments": 15000,
+ "dim": 768,
+ "max_len_tokens": 128,
+ "truncated_fraction_sampled": 0.1577,
+ "threads": 2,
+ "wall_s_this_run": 836.8,
+ "segments_embedded_this_run_upper_bound": 15000,
+ "segs_per_s_this_run": 17.93,
+ "peak_rss_mb": 2089,
+ "index_bytes_fp32": 46080000,
+ "prefix_passage": "passage: ",
+ "torch": "2.15.0+cpu"
+}

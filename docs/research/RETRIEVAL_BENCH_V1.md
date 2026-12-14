@@ -1,0 +1,719 @@
+# Retrieval benchmark v1: lexical vs local-embedding vs hybrid vs reranker
+
+Status: **MEASURED (engineering benchmark), gold labels UNREVIEWED.** Every gold label in this benchmark is
+**engineering-authored, NOT rabbinically reviewed**. Every number below was produced by a run logged under
+`bench/retrieval/` (raw per-query rankings in `bench/retrieval/runs/`, aggregated metrics in
+`bench/retrieval/results/retrieval_bench_v1.json`). Nothing here is a ruling on any halakhic or textual question.
+
+**Relevance is not authority.** A retrieval score, rank, similarity or reranker score says only that a passage
+looks textually or semantically close to a query. It says nothing about whether the passage is authoritative,
+normative, correct, current, or what a rabbi would rule. This benchmark does not rank authorities and must not
+be read as doing so (CONSTITUTION: no speculative rulings or rankings of authorities).
+
+## 1. Summary (what was measured, in plain words)
+
+1. The **production lexical path as it is called today** (`Retriever.search`, FTS5 implicit AND over every query
+   token, no stopword removal) finds a primary-gold passage in the top 10 for **0.4 percent** of answerable
+   queries on this benchmark (S@10 = 0.004 on the full 3.0M-segment index). This is not a bug; it is the AND
+   semantics. The same function answers keyword queries correctly (verified by hand, e.g. "great fish swallow
+   Jonah" returns Jonah 2:1). It does not suit natural-language questions.
+2. Simply turning the same index into an OR query (`any_term=True`, already present in `engine.py`) lifts S@10 to
+   0.226 on the full index (p50 197 ms, p95 1.5 s); a stopword-aware BM25-OR index over the benchmark subset
+   (bench-only code) reaches 0.285 at 3 ms p50.
+3. On the 114,756-segment subset (corpus F), a small multilingual dense model (multilingual-e5-small) is about
+   level with BM25-OR (0.259 vs 0.285; confidence intervals overlap broadly); RRF hybrid gets 0.300; adding a
+   cheap CPU cross-encoder over the top 30 gets 0.337 at about 1.3 s per query.
+4. On the 15,000-segment mini-subset (corpus M, an easier setting) **bge-m3 is clearly the strongest single
+   retriever** (S@10 0.582, nDCG@10 0.440, vs 0.400 / 0.329 for BM25-OR and 0.389 / 0.315 for e5-small). It is
+   also the most expensive: 5.4 segments/s to embed on 2 CPU threads and 186 ms/query brute-force at only 15k
+   segments. bge-m3 on F was not run (extrapolated about 5.9 h embedding; infeasible within the constraints).
+5. **Transliterated Hebrew is essentially unsolved** (S@10 = 0.000 for every lexical system and e5 on F; best
+   case 0.129 with bge-m3 on M).
+6. **No system has a usable abstention signal** from its raw top score on the 28 insufficient-information
+   queries (AUROC 0.67 to 0.85; the false-confident rate at 95 percent answerable accepted is 0.54 to 1.0).
+   Abstention must come from a separate gate.
+7. Gold is incomplete by construction (see section 9), so absolute recall is **underestimated**; relative
+   comparisons between systems are more trustworthy than the absolute values.
+
+## 2. Hard constraints honoured
+
+| constraint | how it was met |
+|---|---|
+| $0, no paid or hosted APIs | all models are open-weight, downloaded from Hugging Face and run locally on CPU |
+| no corpus text to any external service | the only outbound traffic was model/package downloads (huggingface.co, pypi.org, download.pytorch.org); corpus text and queries never left the box |
+| library DB read-only, never rebuilt | opened with `mode=ro&immutable=1`; the subset FTS indexes are separate files under `var/bench_retrieval/` |
+| at most 2 threads, about 6 GB, one heavy job at a time | `OMP_NUM_THREADS=2`, `torch.set_num_threads(2)`, jobs run with `nice -n 5`, peak RSS 3.07 GB (bge-m3) |
+| no change to `pyproject.toml` / `uv.lock` | embedding dependencies live in an isolated venv under the session scratchpad (torch CPU, sentence-transformers, numpy) |
+| no tracked file modified by this work | new files only: `bench/retrieval/**` and this document |
+
+RIGHTS_HOLD check: the library DB had 525 editions on RIGHTS_HOLD at the time of the check (00:12 on the day of the run; including Gray Matter,
+Guggenheimer, Amudei Yerushalayim, Iggerot Moshe 1985). **0 of the 312 editions in the benchmark subset are held**
+and none of those four works is in the subset. The early full-index lexical runs predate the later holds, so the
+lexical F and M runs were re-run against the current DB; the `lex_prod` numbers did not change.
+The held-edition visibility rule used is the Retriever's own: latest `record_version` and
+`verification_status <> 'RIGHTS_HOLD'`.
+
+Large artefacts that contain corpus text or embeddings (`subset.jsonl`, subset FTS DBs, `emb/`) are in
+`var/bench_retrieval/` (git-ignored). `bench/retrieval/` contains only code, queries, gold refs (no corpus text),
+ranking refs and metrics (about 27 MB).
+
+## 3. Method
+
+### 3.1 Queries (298 total: 270 answerable, 28 insufficient-information)
+
+Generated by `bench/retrieval/specs_a.py`, `specs_b.py`, `generate_queries.py` (deterministic, seed 20261213) into
+`bench/retrieval/queries.jsonl`; summary in `queries_summary.json`.
+
+| category | n | what it tests |
+|---|---:|---|
+| en_nl | 32 | English natural-language questions |
+| he_nl | 26 | Hebrew natural-language questions |
+| translit | 31 | transliterated (Latin-script) Hebrew quotations and phrases |
+| paraphrase | 28 | paraphrase/synonym restatements of verse content, avoiding the verse's own words |
+| indirect | 28 | indirect references ("the verse about the burning bush") |
+| multi_source | 22 | answers needing more than one passage |
+| conflicting | 18 | disputes (Mishnah Shammai/Hillel-style) where both sides matter |
+| context | 22 | follow-up turns whose meaning depends on the previous turn (prefixed with the prior turn, separator `\|\|`) |
+| halakhic_text | 15 | Mishneh Torah / Shulchan Arukh / Chinukh text lookups |
+| talmud_en | 8 | English Bavli (Berakhot) lookups |
+| derived_commentary | 40 | structure-derived: "What does Rashi say about the verse: ..." (24 en, 16 he) |
+| insufficient | 28 | questions the library cannot answer; the correct behaviour is no confident hit |
+
+Per query language (answerable queries only): en 188, he 51, translit 31.
+
+### 3.2 Gold labels, and how they were built honestly
+
+All labels carry `gold_provenance: "engineering-authored, NOT rabbinically reviewed"`.
+Gold is a set of **groups**; each group is either an exact `ref` or a ref `prefix` (for commentary groups such as
+`Rashi on Exodus 3:2:*`). Grade 2 = primary, grade 1 = supporting. A query counts as a success when at least one
+**primary** group is hit; each group counts once.
+
+* Verse and mishnah gold come from corpus structure (the ref names are the canonical Sefaria-style refs stored in
+  the library).
+* Commentary gold is derived from the stored ref encoding (`Rashi on Exodus 3:2:1` comments on `Exodus 3:2`); the
+  `relationships` table in the library is empty, so no stored commentary-on links were used. For gold Torah verses,
+  grade-1 groups for `Rashi on <ref>:` and `Ramban on <ref>:` are attached automatically (structure-derived).
+* The 40 `derived_commentary` queries are seed-derived: a Torah verse is quoted, the Rashi group on it is primary
+  (grade 2) and the verse itself is grade 1.
+* Other categories are hand-authored by the engineer from well-known textbook references. Anchor words were
+  checked mechanically: `validate_specs.py` confirms every gold ref exists in the subset and that its anchor
+  words occur in the stored text (0 problems on all 298 queries, 813 gold groups). This checks that the gold
+  passage exists and contains the stated words; it does **not** check that the passage is the best or only answer.
+* The 8 `talmud_en` gold refs (Berakhot, Cohen) and some halakhic gold were located with the help of lexical
+  search, so there is a possible bias toward lexical systems in those two categories.
+* Insufficient-information queries: expected behaviour is "no confident hit"; they are excluded from all
+  success/recall/nDCG numbers and used only for the abstention analysis.
+
+### 3.3 Corpus subsets (stated honestly)
+
+The library has about 3.0M usable segments. Embedding all of it was infeasible (extrapolated 13.5 h for e5-small
+alone). Two subsets were used. **Neither is a random sample of the library.**
+
+* **Corpus F, 114,756 segments (about 3.8 percent of usable segments), 312 editions, 67,671 distinct refs, mean
+  55.9 words.** Chosen by explicit rules (`build_subset.py`, manifest in `subset_manifest.json`): Tanakh Hebrew
+  (Tanach with Text Only) 23,206 and English (JPS 1917) 23,206; Mishnah Hebrew (Romm) 4,187 and English
+  (Mishnah Yomit) 4,192; Rashi Torah he/en 7,795/7,787; Ramban Torah he/en 2,146/2,147; Bavli English (Cohen
+  Berakhot plus Sefaria Community Translation) 10,659; Mishneh Torah English (Hyamson/Nataf) 3,586; Sefer
+  HaChinukh he/en 2,668 each; Shulchan Arukh English (SCT) 6,957; Shulchan Arukh Hebrew (Lemberg editions) 13,552.
+  Foreign-language translations mislabelled en/he in the library's `language` field were excluded (version
+  titles matching `[xx]`). **The library contains no Hebrew Bavli base text, so Talmud queries are English only.**
+* **Corpus M ("mini"), 15,000 segments**: all gold segments (1,578) plus +-2 verse/mishnah neighbours (3,077
+  total) plus seeded random filler from F (11,923; seed 20261213). **M is much easier than F** (far fewer
+  distractors, gold passages guaranteed present with their neighbours). M numbers are only for comparing models
+  with each other, including the models too slow to embed on F. M and F numbers are **not comparable** and neither
+  transfers to the 3.0M-segment library: with 26 times more candidates, every system gets harder.
+
+Rankings are collapsed to unique refs (best-ranked occurrence kept) before scoring.
+
+### 3.4 Systems
+
+| id | description | status |
+|---|---|---|
+| `lex_prod` | production `Retriever.search`, limit 300, full 3.0M index (AND of all tokens, bm25 order) | IMPLEMENTED (production) |
+| `lex_prod_subset` | same, post-filtered to the subset's editions | bench only |
+| `lex_prod_content` (+`_subset`) | stopwords removed, still AND | bench only |
+| `lex_prod_any` (+`_subset`) | `Retriever.search(any_term=True)`: OR of all tokens (option now in `engine.py`) | IMPLEMENTED option |
+| `bm25_or` | bench-only standalone FTS5 over the subset (unicode61, same normalisation), content words OR-ed, EN and HE stopwords dropped | bench only |
+| `bm25_or_plus` | as `bm25_or` plus Porter stemming and crude Hebrew clitic stripping (UNVERIFIED linguistic heuristic) | bench only |
+| dense | brute-force cosine over precomputed embeddings; e5 models use `query: ` / `passage: ` prefixes; HTML and niqqud stripped; max length 128 tokens | bench only |
+| `hybrid_rrf` | reciprocal rank fusion (k = 60) of the ref lists of a BM25 variant and a dense model | bench only |
+| `rerank` | cross-encoder over the top 30 (F) or top 20 (M) of a base hybrid | bench only |
+
+Models run (all open weight; licence tags as listed on the Hugging Face model cards; licence **texts were not
+read**, so treat as UNVERIFIED until reviewed): multilingual-e5-small (MIT), multilingual-e5-base (MIT), LaBSE
+(Apache-2.0), paraphrase-multilingual-MiniLM-L12-v2 (Apache-2.0), bge-m3 (MIT); rerankers cross-encoder
+mmarco-mMiniLMv2-L12-H384-v1 (Apache-2.0) and bge-reranker-v2-m3 (Apache-2.0).
+
+### 3.5 Metrics
+
+success_primary@k (S@k: at least one primary group in the top k), success_any@k, recall_primary@10/20, MRR (first
+primary), nDCG@10 (gain 2^g - 1, grades 2/1), per category and per query language; bootstrap 95 percent CI (1,000
+resamples, seed 7) over queries; latency p50/p95/mean (single query, includes query encoding for dense and the
+base retrieval for rerank); abstention AUROC of the top-1 score (answerable vs insufficient) and the
+false-confident rate at the threshold accepting 95 percent of answerable queries (threshold chosen in-sample,
+indicative only). Context ablation: the follow-up alone vs the follow-up with the previous turn prepended.
+
+## 4. Hardware and cost
+
+Shared 4 vCPU / 15 GiB CPU-only box, 2 threads, `nice -n 5`, other jobs possible in the background, so latencies are
+indicative, single run, not controlled. Torch 2.15.0+cpu. Max sequence length 128 tokens; 14 to 19 percent of
+segments are truncated (sampled fraction per model in `results/embed_meta/`), so long segments are only partially
+embedded; this penalises dense systems on long commentary and halakhic segments.
+
+### 4.1 Embedding throughput and index size (measured)
+
+| model | corpus | segments | dim | segs/s | wall s | peak RSS | fp32 index |
+|---|---|---:|---:|---:|---:|---:|---:|
+| multilingual-e5-small | F | 114,756 | 384 | 61.3 | 1,873 | 2.07 GB | 176 MB |
+| multilingual-e5-small | M | 15,000 | 384 | 61.9 | 242 | 1.67 GB | 23 MB |
+| paraphrase-multilingual-MiniLM-L12-v2 | M | 15,000 | 384 | 55.3 | 271 | 1.52 GB | 23 MB |
+| multilingual-e5-base | M | 15,000 | 768 | 17.9 | 837 | 2.09 GB | 46 MB |
+| LaBSE | M | 15,000 | 768 | 16.5 | 912 | 2.30 GB | 46 MB |
+| bge-m3 | M | 15,000 | 1024 | 5.39 | 2,784 | 3.07 GB | 61 MB |
+
+**Extrapolations (NOT measured):** bge-m3 on F about 5.9 h; e5-small on all about 2.96M usable segments about
+13.5 h and about 4.5 GB of fp32 vectors; brute-force dense query latency scales roughly linearly with corpus size,
+so about 26 times the F figure at 3M segments (an ANN index would be needed). The latency columns below are
+measured on F (115k) and M (15k) only.
+
+Reranker cost (measured, on M): mmarco cross-encoder about 1.3 s per query for 20 candidates; bge-reranker-v2-m3
+about 12.2 s per query for 20 candidates (about 1.8 pairs/s on 2 threads).
+
+## 5. Results, corpus F (114,756 segments; answerable n = 270)
+
+S@k = success_primary@k. `lex_prod` runs on the full 3.0M index; `_subset` variants post-filter to the subset.
+
+| system | S@1 | S@5 | S@10 | S@20 | R@10 | R@20 | MRR | nDCG@10 | lat p50 ms | lat p95 ms |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| bm25_or | 0.126 | 0.233 | 0.285 | 0.333 | 0.272 | 0.318 | 0.180 | 0.234 | 3.24 | 9.81 |
+| bm25_or_plus | 0.130 | 0.237 | 0.267 | 0.322 | 0.249 | 0.306 | 0.182 | 0.232 | 4.48 | 13.76 |
+| dense:multilingual-e5-small__F | 0.130 | 0.207 | 0.259 | 0.296 | 0.246 | 0.285 | 0.172 | 0.212 | 26.24 | 31.27 |
+| hybrid_rrf:bm25_or+multilingual-e5-small__F | 0.122 | 0.237 | 0.300 | 0.356 | 0.290 | 0.340 | 0.179 | 0.239 | 29.8 | 39.74 |
+| hybrid_rrf:bm25_or_plus+multilingual-e5-small__F | 0.118 | 0.244 | 0.293 | 0.344 | 0.281 | 0.331 | 0.174 | 0.235 | 30.92 | 43.11 |
+| lex_prod | 0.004 | 0.004 | 0.004 | 0.004 | 0.004 | 0.004 | 0.004 | 0.003 | 3.93 | 41.64 |
+| lex_prod_any | 0.063 | 0.159 | 0.226 | 0.278 | 0.212 | 0.262 | 0.113 | 0.155 | 196.55 | 1508.14 |
+| lex_prod_any_subset | 0.115 | 0.226 | 0.263 | 0.307 | 0.251 | 0.292 | 0.168 | 0.225 | 196.55 | 1508.14 |
+| lex_prod_content | 0.007 | 0.011 | 0.015 | 0.015 | 0.013 | 0.015 | 0.010 | 0.013 | 1.18 | 7.68 |
+| lex_prod_content_subset | 0.004 | 0.011 | 0.015 | 0.015 | 0.015 | 0.015 | 0.008 | 0.013 | 1.18 | 7.68 |
+| lex_prod_subset | 0.000 | 0.000 | 0.004 | 0.004 | 0.004 | 0.004 | 0.001 | 0.001 | 3.93 | 41.64 |
+| rerank:cross-encoder__mmarco-mMiniLMv2-L12-H384-v1__hybrid_rrf-bm25_or_multilingual-e5-small__F | 0.156 | 0.307 | 0.337 | 0.400 | 0.328 | 0.383 | 0.224 | 0.283 | 1262.63 | 1616.46 |
+
+Confidence intervals (bootstrap 95 percent, S@10): bm25_or 0.285 (0.237 to 0.341), e5-small dense 0.259
+(0.207 to 0.307), hybrid RRF 0.300 (0.244 to 0.359), hybrid + mmarco rerank 0.337 (0.278 to 0.396). These
+overlap heavily; **with n = 270 only the gaps between `lex_prod` and everything else, and probably the rerank vs
+dense gap, are clearly outside noise.**
+
+### 5.1 Per category (S@10)
+
+| category (n) | lex_prod | lex_prod_any | bm25_or | bm25_or_plus | dense:multilingual-e5-small__F | hybrid_rrf:bm25_or+multilingual-e5-small__F | rerank:cross-encoder__mmarco-mMiniLMv2-L12-H384-v1__hybrid_rrf-bm25_or_multilingual-e5-small__F |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| conflicting (18) | 0.000 | 0.556 | 0.778 | 0.722 | 0.944 | 0.944 | 0.889 |
+| context (22) | 0.000 | 0.136 | 0.273 | 0.227 | 0.091 | 0.136 | 0.273 |
+| derived_commentary (40) | 0.000 | 0.250 | 0.275 | 0.225 | 0.150 | 0.300 | 0.200 |
+| en_nl (32) | 0.000 | 0.125 | 0.188 | 0.156 | 0.250 | 0.250 | 0.250 |
+| halakhic_text (15) | 0.000 | 0.333 | 0.400 | 0.400 | 0.600 | 0.533 | 0.800 |
+| he_nl (26) | 0.000 | 0.038 | 0.154 | 0.115 | 0.154 | 0.192 | 0.269 |
+| indirect (28) | 0.036 | 0.571 | 0.643 | 0.643 | 0.393 | 0.536 | 0.714 |
+| multi_source (22) | 0.000 | 0.045 | 0.136 | 0.182 | 0.045 | 0.091 | 0.045 |
+| paraphrase (28) | 0.000 | 0.286 | 0.214 | 0.214 | 0.286 | 0.250 | 0.286 |
+| talmud_en (8) | 0.000 | 0.375 | 0.375 | 0.375 | 0.500 | 0.500 | 0.625 |
+| translit (31) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+
+### 5.2 Per query language (S@10)
+
+| query language (n) | lex_prod | lex_prod_any | bm25_or | bm25_or_plus | dense:multilingual-e5-small__F | hybrid_rrf:bm25_or+multilingual-e5-small__F | rerank:cross-encoder__mmarco-mMiniLMv2-L12-H384-v1__hybrid_rrf-bm25_or_multilingual-e5-small__F |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| en (188) | 0.005 | 0.303 | 0.330 | 0.325 | 0.314 | 0.346 | 0.404 |
+| he (51) | 0.000 | 0.078 | 0.294 | 0.216 | 0.216 | 0.314 | 0.294 |
+| translit (31) | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+
+### 5.3 Context ablation (22 context queries, S@10)
+
+| system | follow-up alone | with prior turn prepended |
+|---|---:|---:|
+| lex_prod | 0.000 | 0.000 |
+| lex_prod_any | 0.091 | 0.136 |
+| bm25_or | 0.091 | 0.273 |
+| bm25_or_plus | 0.091 | 0.227 |
+| dense:multilingual-e5-small__F | 0.091 | 0.091 |
+| hybrid_rrf:bm25_or+multilingual-e5-small__F | 0.091 | 0.136 |
+| rerank:cross-encoder__mmarco-mMiniLMv2-L12-H384-v1__hybrid_rrf-bm25_or_multilingual-e5-small__F | 0.091 | 0.273 |
+
+### 5.4 Abstention (28 insufficient-information queries)
+
+| system | AUROC (answerable vs insufficient, top-1 score) | false-confident rate @ 95% answerable accepted | answerable accepted |
+|---|---:|---:|---:|
+| lex_prod | 0.459 | 1.0 | 1.0 |
+| lex_prod_any | 0.500 | 1.0 | 1.0 |
+| bm25_or | 0.846 | 0.6429 | 0.9556 |
+| bm25_or_plus | 0.812 | 0.6429 | 0.9519 |
+| dense:multilingual-e5-small__F | 0.747 | 0.8571 | 0.9519 |
+| hybrid_rrf:bm25_or+multilingual-e5-small__F | 0.666 | 1.0 | 1.0 |
+| rerank:cross-encoder__mmarco-mMiniLMv2-L12-H384-v1__hybrid_rrf-bm25_or_multilingual-e5-small__F | 0.832 | 0.5357 | 0.9519 |
+
+`lex_prod` and `lex_prod_any` expose only a binary "any hit" signal. RRF scores carry no absolute confidence, so
+hybrids accept everything.
+
+## 6. Results, corpus M (15,000 segments, easier; answerable n = 270)
+
+Use only to compare models with each other. Not comparable to section 5.
+
+| system | S@1 | S@5 | S@10 | S@20 | R@10 | R@20 | MRR | nDCG@10 | lat p50 ms | lat p95 ms |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| bm25_or | 0.174 | 0.344 | 0.400 | 0.467 | 0.370 | 0.428 | 0.258 | 0.329 | 0.95 | 3.27 |
+| bm25_or_plus | 0.174 | 0.337 | 0.385 | 0.456 | 0.358 | 0.418 | 0.255 | 0.328 | 1.07 | 3.57 |
+| dense:LaBSE__M | 0.115 | 0.230 | 0.285 | 0.370 | 0.269 | 0.347 | 0.176 | 0.195 | 58.94 | 72.77 |
+| dense:bge-m3__M | 0.270 | 0.522 | 0.582 | 0.659 | 0.555 | 0.630 | 0.376 | 0.440 | 186.26 | 216.64 |
+| dense:multilingual-e5-base__M | 0.163 | 0.352 | 0.400 | 0.441 | 0.380 | 0.420 | 0.247 | 0.324 | 57.9 | 68.28 |
+| dense:multilingual-e5-small__M | 0.178 | 0.322 | 0.389 | 0.456 | 0.373 | 0.436 | 0.248 | 0.315 | 18.98 | 22.06 |
+| dense:paraphrase-multilingual-MiniLM-L12-v2__M | 0.156 | 0.293 | 0.333 | 0.422 | 0.313 | 0.389 | 0.222 | 0.261 | 23.05 | 29.45 |
+| hybrid_rrf:bm25_or+LaBSE__M | 0.211 | 0.363 | 0.426 | 0.511 | 0.400 | 0.477 | 0.282 | 0.335 | 60.35 | 75.52 |
+| hybrid_rrf:bm25_or+bge-m3__M | 0.218 | 0.452 | 0.526 | 0.633 | 0.486 | 0.592 | 0.327 | 0.399 | 187.74 | 219.68 |
+| hybrid_rrf:bm25_or+multilingual-e5-base__M | 0.196 | 0.396 | 0.459 | 0.548 | 0.427 | 0.513 | 0.286 | 0.374 | 59.4 | 69.54 |
+| hybrid_rrf:bm25_or+multilingual-e5-small__M | 0.196 | 0.356 | 0.418 | 0.511 | 0.389 | 0.475 | 0.278 | 0.350 | 20.22 | 24.31 |
+| hybrid_rrf:bm25_or+paraphrase-multilingual-MiniLM-L12-v2__M | 0.207 | 0.400 | 0.467 | 0.533 | 0.429 | 0.492 | 0.296 | 0.361 | 24.29 | 31.19 |
+| hybrid_rrf:bm25_or_plus+LaBSE__M | 0.215 | 0.356 | 0.441 | 0.515 | 0.412 | 0.490 | 0.285 | 0.344 | 60.7 | 75.02 |
+| hybrid_rrf:bm25_or_plus+bge-m3__M | 0.215 | 0.459 | 0.533 | 0.633 | 0.494 | 0.592 | 0.326 | 0.405 | 187.57 | 220.03 |
+| hybrid_rrf:bm25_or_plus+multilingual-e5-base__M | 0.193 | 0.363 | 0.456 | 0.541 | 0.426 | 0.502 | 0.277 | 0.373 | 59.57 | 69.64 |
+| hybrid_rrf:bm25_or_plus+multilingual-e5-small__M | 0.174 | 0.359 | 0.415 | 0.511 | 0.391 | 0.477 | 0.260 | 0.344 | 20.31 | 24.97 |
+| hybrid_rrf:bm25_or_plus+paraphrase-multilingual-MiniLM-L12-v2__M | 0.211 | 0.393 | 0.489 | 0.541 | 0.448 | 0.496 | 0.300 | 0.369 | 24.53 | 31.37 |
+| rerank:BAAI__bge-reranker-v2-m3__hybrid_rrf-bm25_or_plus_bge-m3__M | 0.289 | 0.526 | 0.589 | 0.633 | 0.549 | 0.592 | 0.399 | 0.476 | 12191.68 | 13198.69 |
+| rerank:cross-encoder__mmarco-mMiniLMv2-L12-H384-v1__hybrid_rrf-bm25_or_plus_bge-m3__M | 0.270 | 0.467 | 0.582 | 0.633 | 0.538 | 0.592 | 0.366 | 0.446 | 1306.92 | 1444.28 |
+
+bge-m3 dense: S@10 0.582 (95 percent CI 0.522 to 0.641), S@1 0.270, MRR 0.376, p50 186 ms.
+
+### 6.1 Per category (S@10)
+
+| category (n) | bm25_or | dense:multilingual-e5-small__M | dense:multilingual-e5-base__M | dense:bge-m3__M | hybrid_rrf:bm25_or+bge-m3__M | rerank:BAAI__bge-reranker-v2-m3__hybrid_rrf-bm25_or_plus_bge-m3__M |
+|---|---:|---:|---:|---:|---:|---:|
+| conflicting (18) | 0.944 | 0.944 | 0.944 | 0.944 | 0.944 | 1.000 |
+| context (22) | 0.364 | 0.273 | 0.273 | 0.455 | 0.455 | 0.500 |
+| derived_commentary (40) | 0.350 | 0.375 | 0.350 | 0.375 | 0.400 | 0.425 |
+| en_nl (32) | 0.312 | 0.312 | 0.438 | 0.656 | 0.531 | 0.562 |
+| halakhic_text (15) | 0.600 | 0.867 | 0.933 | 1.000 | 0.867 | 0.933 |
+| he_nl (26) | 0.269 | 0.346 | 0.385 | 0.538 | 0.462 | 0.500 |
+| indirect (28) | 0.679 | 0.464 | 0.357 | 0.821 | 0.750 | 0.821 |
+| multi_source (22) | 0.500 | 0.182 | 0.182 | 0.409 | 0.545 | 0.636 |
+| paraphrase (28) | 0.321 | 0.357 | 0.357 | 0.750 | 0.571 | 0.786 |
+| talmud_en (8) | 0.500 | 0.875 | 1.000 | 1.000 | 0.625 | 0.875 |
+| translit (31) | 0.000 | 0.032 | 0.032 | 0.129 | 0.097 | 0.065 |
+
+### 6.2 Per query language (S@10)
+
+| query language (n) | bm25_or | dense:multilingual-e5-small__M | dense:multilingual-e5-base__M | dense:bge-m3__M | hybrid_rrf:bm25_or+bge-m3__M | rerank:BAAI__bge-reranker-v2-m3__hybrid_rrf-bm25_or_plus_bge-m3__M |
+|---|---:|---:|---:|---:|---:|---:|
+| en (188) | 0.463 | 0.447 | 0.457 | 0.675 | 0.590 | 0.681 |
+| he (51) | 0.412 | 0.392 | 0.412 | 0.510 | 0.549 | 0.569 |
+| translit (31) | 0.000 | 0.032 | 0.032 | 0.129 | 0.097 | 0.065 |
+
+### 6.3 Context ablation
+
+| system | follow-up alone | with prior turn prepended |
+|---|---:|---:|
+| bm25_or | 0.182 | 0.364 |
+| dense:multilingual-e5-small__M | 0.182 | 0.273 |
+| dense:multilingual-e5-base__M | 0.227 | 0.273 |
+| dense:bge-m3__M | 0.318 | 0.455 |
+| hybrid_rrf:bm25_or+bge-m3__M | 0.364 | 0.455 |
+| rerank:BAAI__bge-reranker-v2-m3__hybrid_rrf-bm25_or_plus_bge-m3__M | 0.409 | 0.500 |
+
+### 6.4 Abstention
+
+| system | AUROC (answerable vs insufficient, top-1 score) | false-confident rate @ 95% answerable accepted | answerable accepted |
+|---|---:|---:|---:|
+| bm25_or | 0.807 | 0.6429 | 0.9519 |
+| dense:multilingual-e5-small__M | 0.723 | 0.75 | 0.9519 |
+| dense:multilingual-e5-base__M | 0.757 | 0.7857 | 0.9519 |
+| dense:bge-m3__M | 0.751 | 0.7857 | 0.9519 |
+| hybrid_rrf:bm25_or+bge-m3__M | 0.704 | 1.0 | 1.0 |
+| rerank:BAAI__bge-reranker-v2-m3__hybrid_rrf-bm25_or_plus_bge-m3__M | 0.809 | 0.5714 | 0.9519 |
+
+## 7. Findings
+
+1. **Production AND search is the main problem, not the index.** `lex_prod` 0.004 vs the same index with OR
+   semantics 0.226, vs bench BM25-OR on the subset 0.285. Stopword removal alone (`lex_prod_content`, still AND)
+   only reaches 0.015; the AND semantics is the limiting factor.
+2. **Dense vs lexical depends on category.** On F, BM25-OR beats e5-small on indirect references (0.643 vs
+   0.393) and multi-source (0.136 vs 0.045); e5-small is ahead on conflicting disputes (0.944 vs 0.778),
+   halakhic text (0.600 vs 0.400), Talmud English (0.500 vs 0.375) and he_nl (0.154 vs 0.154, level). Overall they
+   are statistically indistinguishable on F.
+3. **Hybrid RRF helps weak dense models, not the strongest one.** On M, hybrids with e5-base, e5-small, MiniLM and
+   LaBSE beat their single components (e.g. e5-base 0.400 and bm25 0.400 to hybrid 0.459), but bm25_or + bge-m3
+   (0.526) is below bge-m3 alone (0.582). Plain RRF with a much weaker lexical list dilutes the better ranker.
+4. **bge-m3 is far ahead of the small multilingual models on M**: 0.582 vs 0.389 (e5-small), 0.400 (e5-base),
+   0.285 (LaBSE), 0.333 (MiniLM). It leads on en_nl (0.656), paraphrase (0.750), indirect (0.821), halakhic
+   (1.000) and talmud (1.000). Cost is the problem (section 4.1): not measured on F because embedding F would take
+   about 5.9 h (extrapolated).
+5. **Cross-encoder reranking is mixed.** On F the cheap mmarco cross-encoder lifts the hybrid from 0.300 to 0.337
+   S@10 (nDCG@10 0.239 to 0.283). On M, mmarco on top of bm25_or_plus + bge-m3 gives 0.582, i.e. no S@10 gain over
+   bge-m3 alone (nDCG@10 0.446 vs 0.440). bge-reranker-v2-m3 is the best measured on M (S@10 0.589, nDCG@10 0.476,
+   S@1 0.289) but costs about 12 s per query on 2 CPU threads, which is unusable interactively.
+6. **Transliteration is unsolved.** All 31 translit queries fail on every lexical system and on e5 on F; on M,
+   bge-m3 gets 0.129, hybrid 0.097, reranker 0.065. A Latin-to-Hebrew transliteration layer (not built) would be
+   needed; nothing here tests whether that would work.
+7. **Hebrew natural-language questions are weak everywhere** (he_nl S@10 0.154 to 0.269 on F; 0.538 with bge-m3
+   on M).
+8. **Commentary-group retrieval is weak.** For `derived_commentary`, the quoted verse (grade 1) is found
+   almost always (success_any@10 = 1.0 for bm25_or on both F and M) but the Rashi group (primary) only 28 to 40
+   percent of the time. Questions that ask for commentary on a quoted verse tend to return the verse and
+   unrelated commentary.
+9. **Context follow-ups need query rewriting.** Prepending the previous turn raises bm25_or from 0.091 to 0.273
+   on F (n = 22) and bge-m3 from 0.318 to 0.455 on M; the follow-up alone mostly fails. (Small n; large CI.)
+10. **No usable abstention signal in raw scores.** Top-1 score AUROC is 0.67 to 0.85 and, at the threshold that
+    accepts 95 percent of answerable queries, 54 to 100 percent of insufficient-information queries are still
+    accepted. The reranker score is the best of the signals (AUROC 0.832 on F, false-confident 0.536). The
+    abstention decision must come from a separate, evidence-based gate outside the retriever. Retrieval score
+    is not authority and is not "confidence the answer is right".
+
+## 8. Failure analysis
+
+Full per-system failure lists with rank of the first primary hit and the top-3 returned refs are in
+`bench/retrieval/results/failures_v1.md` and `failures_v1.json` (generated; ref names only, no corpus text).
+Queries failed by **every** system (answerable queries only, no primary gold ref in any system's top 10):
+F 147 of 270, M 73 of 270.
+
+Counts of every-system failures by category (F / M): en_nl 22/8, he_nl 18/8, translit 31/26, paraphrase 17/2,
+indirect 7/2, multi_source 15/3, context 14/8, derived_commentary 19/16, conflicting 1/0, halakhic_text 1/0,
+talmud_en 2/0.
+
+Dominant failure classes (qualitative reading of the lists, for the benchmark author to confirm):
+
+1. **All transliteration queries** (no Latin-to-Hebrew mapping).
+2. **Context follow-ups** with no explicit subject.
+3. **Multi-source questions** that need several refs; one primary hit is enough for S@10, but BM25-OR often
+   returns many Rashi/Ramban/Chinukh/Mishneh Torah passages that share the question words instead of the verse.
+4. **Hebrew natural-language questions**, where unstemmed Hebrew tokens and clitics hurt lexical matching and
+   models are weaker in Hebrew.
+5. **Commentary-group retrieval** (the Rashi passage on a quoted verse).
+6. **Gold incompleteness**: many top-3 hits for failed queries are relevant but unlabeled. Examples observed in the
+   bge-m3 M failures: for "What name did God reveal to Moses when Moses asked who is sending him?" the top results
+   were Exodus 3:13 and 3:15 (adjacent verses) while gold is Exodus 3:14; for "What did the twelve spies report
+   about the land of Canaan?" the top results were Numbers 13:2, 13:32, 13:25, gold 13:27; for "Why did God decide
+   to bring the flood?" the first primary hit was at rank 33. A learned reviewer would likely accept some of
+   these. The metric counts them as misses, so **absolute recall is a lower bound**.
+
+### 8.1 Corpus M: failed by every system (73 queries, verbatim)
+
+Context queries show the prior turn and the follow-up joined by `||`.
+
+| id | query | primary gold |
+|---|---|---|
+| en_nl-005 | Why did God decide to bring the flood? | Genesis 6:5; Genesis 6:11 |
+| en_nl-017 | What are the words of the priestly blessing? | Numbers 6:24 |
+| en_nl-018 | What did the twelve spies report about the land of Canaan? | Numbers 13:27 |
+| en_nl-021 | What is the Shema and what does it declare? | Deuteronomy 6:4 |
+| en_nl-025 | What did Job say after losing his children and possessions? | Job 1:21 |
+| en_nl-028 | Which animals are permitted to eat, according to the Torah? | Leviticus 11:3 |
+| en_nl-029 | What does the Torah say about returning a lost animal to its owner? | Deuteronomy 22:1 |
+| en_nl-030 | What will happen in the end of days according to Isaiah regarding weapons? | Isaiah 2:4 |
+| he_nl-004 | מדוע הביא אלהים את המבול? | Genesis 6:5; Genesis 6:11 |
+| he_nl-009 | איזה שם גילה ה' למשה בסנה? | Exodus 3:14 |
+| he_nl-011 | מהו נוסח ברכת כהנים? | Numbers 6:24 |
+| he_nl-013 | מה כתוב בתורה על יום הכיפורים? | Leviticus 16:29; Leviticus 23:27 |
+| he_nl-020 | מהו הפסוק הראשון בספר תהלים? | Psalms 1:1 |
+| he_nl-023 | מה הציווי על ציצית? | Numbers 15:38 |
+| he_nl-024 | מה אומרת התורה על שנת השמיטה? | Leviticus 25:4 |
+| he_nl-026 | מה קרה לסדום ועמורה? | Genesis 19:24 |
+| translit-001 | bereshit bara elohim et hashamayim ve'et ha'aretz | Genesis 1:1 |
+| translit-003 | ve'ahavta le're'acha kamocha | Leviticus 19:18 |
+| translit-006 | tzedek tzedek tirdof | Deuteronomy 16:20 |
+| translit-007 | ve'asu li mikdash veshachanti betocham | Exodus 25:8 |
+| translit-009 | yevarechecha adonai veyishmerecha | Numbers 6:24 |
+| translit-010 | ki mitzion tetzei torah ud'var adonai miyerushalayim | Isaiah 2:3 |
+| translit-011 | lo yisa goy el goy cherev | Isaiah 2:4; Micah 4:3 |
+| translit-012 | adonai ro'i lo echsar | Psalms 23:1 |
+| translit-013 | al naharot bavel sham yashavnu gam bachinu | Psalms 137:1 |
+| translit-014 | esa einai el heharim me'ayin yavo ezri | Psalms 121:1 |
+| translit-015 | eshet chayil mi yimtza | Proverbs 31:10 |
+| translit-017 | lakol zeman ve'et lechol chefetz tachat hashamayim | Ecclesiastes 3:1 |
+| translit-018 | uvacharta bachayim lema'an tichyeh | Deuteronomy 30:19 |
+| translit-019 | lo vashamayim hi | Deuteronomy 30:12 |
+| translit-020 | vayomer elohim yehi or vayehi or | Genesis 1:3 |
+| translit-021 | lech lecha me'artzecha umimoladtecha | Genesis 12:1 |
+| translit-022 | kadosh kadosh kadosh adonai tzevaot melo chol ha'aretz kevodo | Isaiah 6:3 |
+| translit-023 | eizehu chacham halomed mikol adam | Pirkei Avot 4:1 |
+| translit-024 | ha'olam omed al shlosha devarim al hatorah ve'al ha'avodah ve'al gemilut chasadim | Pirkei Avot 1:2 |
+| translit-025 | im ein ani li mi li | Pirkei Avot 1:14 |
+| translit-026 | mi hu ha'ish she'avak im ya'akov ba'laila | Genesis 32:25 |
+| translit-027 | eich nikra yam suf | Exodus 14:21 |
+| translit-028 | mi harag et golyat | I Samuel 17:50; I Samuel 17:49 |
+| translit-029 | mah amar moshe lifnei par'oh shalach et ami | Exodus 5:1 |
+| translit-030 | ma mevarchim al hapeirot | Mishnah Berakhot 6:1 |
+| translit-031 | ma hadin besukkah | Leviticus 23:42 |
+| paraphrase-011 | A shepherd boy defeated the giant with a pebble | I Samuel 17:49; I Samuel 17:50 |
+| paraphrase-014 | The strongman pushed the pillars apart and brought the building down on himself and his enemies | Judges 16:30 |
+| indirect-004 | the source verse for the prohibition of tattoos | Leviticus 19:28 |
+| indirect-028 | הפסוק שאומרים פעמיים ביום על אחדות ה' | Deuteronomy 6:4 |
+| multi_source-009 | What are the biblical sources for wearing tzitzit and how does Rashi explain the verse? | Numbers 15:38; Deuteronomy 22:12; Rashi on Numbers 15:38:* |
+| multi_source-013 | What is the source in the Mishnah for the thirty-nine categories of forbidden work on Shabbat and what does the Torah say about work on the Sabbath? | Mishnah Shabbat 7:2; Exodus 20:10 |
+| multi_source-015 | Where does the Torah command circumcision? | Genesis 17:10; Genesis 17:12; Leviticus 12:3 |
+| context-003 | What is the verse where God describes himself as merciful and gracious? \|\| And what comes right after it? | Exodus 34:7 |
+| context-005 | Let's talk about the Ten Commandments. \|\| Which one is about parents? | Exodus 20:12 |
+| context-007 | I want to learn about Yom Kippur. \|\| What is the fast about? | Leviticus 16:29; Leviticus 23:27 |
+| context-009 | Let's read about Joseph and his brothers. \|\| What did the brothers do to him first? | Genesis 37:24 |
+| context-013 | I want to ask about Rosh Hashanah. \|\| What does the Torah call that day? | Leviticus 23:24; Numbers 29:1 |
+| context-014 | Tell me about the priestly blessing. \|\| What is the second line? | Numbers 6:25 |
+| context-017 | Moses was told to go to Pharaoh. \|\| What was the first sign he was given? | Exodus 4:3 |
+| context-020 | Let's read Psalm 23. \|\| What does it say about the valley? | Psalms 23:4 |
+| derived_commentary-001 | What does Rashi say about the verse: And Moses was content to dwell with the man; and he gave? | Rashi on Exodus 2:21:* |
+| derived_commentary-002 | What does Rashi say about the verse: And Pharaoh called for Moses and for Aaron, and said: ‘Go ye,? | Rashi on Exodus 8:21:* |
+| derived_commentary-007 | What does Rashi say about the verse: These are the generations of the heaven and of the earth when? | Rashi on Genesis 2:4:* |
+| derived_commentary-009 | What does Rashi say about the verse: And they came unto the valley of Eshcol, and cut down from? | Rashi on Numbers 13:23:* |
+| derived_commentary-011 | What does Rashi say about the verse: And as to every garment, and all that is made of skin,? | Rashi on Numbers 31:20:* |
+| derived_commentary-016 | What does Rashi say about the verse: And all winged swarming things are unclean unto you; they shall not? | Rashi on Deuteronomy 14:19:* |
+| derived_commentary-019 | What does Rashi say about the verse: And Moses assembled all the congregation of the children of Israel, and? | Rashi on Exodus 35:1:* |
+| derived_commentary-020 | What does Rashi say about the verse: And Caleb stilled the people toward Moses, and said: ‘We should go? | Rashi on Numbers 13:30:* |
+| derived_commentary-021 | What does Rashi say about the verse: So shall ye say unto Joseph: Forgive, I pray thee now, the? | Rashi on Genesis 50:17:* |
+| derived_commentary-029 | מה אומר רש״י על הפסוק: דבר אל בני ישראל לאמר בחדש השביעי | Rashi on Leviticus 23:24:* |
+| derived_commentary-031 | מה אומר רש״י על הפסוק: ויקרבו אל משה הפקדים אשר לאלפי הצבא | Rashi on Numbers 31:48:* |
+| derived_commentary-032 | מה אומר רש״י על הפסוק: ויען יהושע בן נון משרת משה מבחריו | Rashi on Numbers 11:28:* |
+| derived_commentary-035 | מה אומר רש״י על הפסוק: דבר אל אהרן ואל בניו לאמר כה | Rashi on Numbers 6:23:* |
+| derived_commentary-036 | מה אומר רש״י על הפסוק: ויאמר יהודה אל אחיו מה בצע כי | Rashi on Genesis 37:26:* |
+| derived_commentary-039 | מה אומר רש״י על הפסוק: ויקם העם כל היום ההוא וכל הלילה | Rashi on Numbers 11:32:* |
+| derived_commentary-040 | מה אומר רש״י על הפסוק: וכל אשר אין לו סנפיר וקשקשת בימים | Rashi on Leviticus 11:10:* |
+
+### 8.2 Corpus F: failed by every system (147 queries, verbatim)
+
+| id | query | primary gold |
+|---|---|---|
+| en_nl-004 | What did God say on the first day of creation? | Genesis 1:3 |
+| en_nl-005 | Why did God decide to bring the flood? | Genesis 6:5; Genesis 6:11 |
+| en_nl-006 | What was the sign of God's promise to Noah never to flood the earth again? | Genesis 9:13 |
+| en_nl-010 | How did Joseph's brothers get rid of him? | Genesis 37:28 |
+| en_nl-012 | What name did God reveal to Moses when Moses asked who is sending him? | Exodus 3:14 |
+| en_nl-013 | How did the Israelites cross the sea when Pharaoh's army chased them? | Exodus 14:21; Exodus 14:22 |
+| en_nl-015 | What is the verse that commands loving your neighbor as yourself? | Leviticus 19:18 |
+| en_nl-016 | What does the Torah require on the Day of Atonement? | Leviticus 16:29; Leviticus 23:27 |
+| en_nl-017 | What are the words of the priestly blessing? | Numbers 6:24 |
+| en_nl-018 | What did the twelve spies report about the land of Canaan? | Numbers 13:27 |
+| en_nl-019 | What happened to Korah and his followers? | Numbers 16:32 |
+| en_nl-020 | What did Balaam's donkey say to him? | Numbers 22:28 |
+| en_nl-021 | What is the Shema and what does it declare? | Deuteronomy 6:4 |
+| en_nl-022 | How did Moses die? | Deuteronomy 34:5 |
+| en_nl-023 | How did David kill Goliath? | I Samuel 17:49; I Samuel 17:50 |
+| en_nl-025 | What did Job say after losing his children and possessions? | Job 1:21 |
+| en_nl-027 | What does the Bible say about the Sabbatical year for the land? | Leviticus 25:4 |
+| en_nl-028 | Which animals are permitted to eat, according to the Torah? | Leviticus 11:3 |
+| en_nl-029 | What does the Torah say about returning a lost animal to its owner? | Deuteronomy 22:1 |
+| en_nl-030 | What will happen in the end of days according to Isaiah regarding weapons? | Isaiah 2:4 |
+| en_nl-031 | What did the prophet Micah say God requires of a person? | Micah 6:8 |
+| en_nl-032 | Why did Moses break the tablets? | Exodus 32:19 |
+| he_nl-003 | מה אמר אלהים ביום הראשון של הבריאה? | Genesis 1:3 |
+| he_nl-004 | מדוע הביא אלהים את המבול? | Genesis 6:5; Genesis 6:11 |
+| he_nl-006 | מה קרה לאשת לוט כשהביטה לאחור? | Genesis 19:26 |
+| he_nl-009 | איזה שם גילה ה' למשה בסנה? | Exodus 3:14 |
+| he_nl-010 | כיצד נבקע ים סוף? | Exodus 14:21 |
+| he_nl-011 | מהו נוסח ברכת כהנים? | Numbers 6:24 |
+| he_nl-012 | איזה פסוק מצווה לאהוב את הרע כמוך? | Leviticus 19:18 |
+| he_nl-013 | מה כתוב בתורה על יום הכיפורים? | Leviticus 16:29; Leviticus 23:27 |
+| he_nl-014 | מה מצוות הישיבה בסוכה? | Leviticus 23:42 |
+| he_nl-015 | מה כתוב בעשרת הדברות על שמירת השבת? | Exodus 20:8; Deuteronomy 5:12 |
+| he_nl-016 | היכן מסופר על מות משה רבנו? | Deuteronomy 34:5 |
+| he_nl-017 | איך הרג דוד את גלית? | I Samuel 17:49; I Samuel 17:50 |
+| he_nl-020 | מהו הפסוק הראשון בספר תהלים? | Psalms 1:1 |
+| he_nl-021 | מה אמר ישעיהו על חרבות וחניתות באחרית הימים? | Isaiah 2:4 |
+| he_nl-023 | מה הציווי על ציצית? | Numbers 15:38 |
+| he_nl-024 | מה אומרת התורה על שנת השמיטה? | Leviticus 25:4 |
+| he_nl-025 | מה האיסור על הלוואה בריבית? | Deuteronomy 23:20; Leviticus 25:36 |
+| he_nl-026 | מה קרה לסדום ועמורה? | Genesis 19:24 |
+| translit-001 | bereshit bara elohim et hashamayim ve'et ha'aretz | Genesis 1:1 |
+| translit-002 | shema yisrael adonai eloheinu adonai echad | Deuteronomy 6:4 |
+| translit-003 | ve'ahavta le're'acha kamocha | Leviticus 19:18 |
+| translit-004 | zachor et yom hashabbat lekadsho | Exodus 20:8 |
+| translit-005 | lo tirtzach lo tinaf lo tignov | Exodus 20:13 |
+| translit-006 | tzedek tzedek tirdof | Deuteronomy 16:20 |
+| translit-007 | ve'asu li mikdash veshachanti betocham | Exodus 25:8 |
+| translit-008 | mah tovu ohalecha ya'akov mishkenotecha yisrael | Numbers 24:5 |
+| translit-009 | yevarechecha adonai veyishmerecha | Numbers 6:24 |
+| translit-010 | ki mitzion tetzei torah ud'var adonai miyerushalayim | Isaiah 2:3 |
+| translit-011 | lo yisa goy el goy cherev | Isaiah 2:4; Micah 4:3 |
+| translit-012 | adonai ro'i lo echsar | Psalms 23:1 |
+| translit-013 | al naharot bavel sham yashavnu gam bachinu | Psalms 137:1 |
+| translit-014 | esa einai el heharim me'ayin yavo ezri | Psalms 121:1 |
+| translit-015 | eshet chayil mi yimtza | Proverbs 31:10 |
+| translit-016 | havel havalim amar kohelet | Ecclesiastes 1:2 |
+| translit-017 | lakol zeman ve'et lechol chefetz tachat hashamayim | Ecclesiastes 3:1 |
+| translit-018 | uvacharta bachayim lema'an tichyeh | Deuteronomy 30:19 |
+| translit-019 | lo vashamayim hi | Deuteronomy 30:12 |
+| translit-020 | vayomer elohim yehi or vayehi or | Genesis 1:3 |
+| translit-021 | lech lecha me'artzecha umimoladtecha | Genesis 12:1 |
+| translit-022 | kadosh kadosh kadosh adonai tzevaot melo chol ha'aretz kevodo | Isaiah 6:3 |
+| translit-023 | eizehu chacham halomed mikol adam | Pirkei Avot 4:1 |
+| translit-024 | ha'olam omed al shlosha devarim al hatorah ve'al ha'avodah ve'al gemilut chasadim | Pirkei Avot 1:2 |
+| translit-025 | im ein ani li mi li | Pirkei Avot 1:14 |
+| translit-026 | mi hu ha'ish she'avak im ya'akov ba'laila | Genesis 32:25 |
+| translit-027 | eich nikra yam suf | Exodus 14:21 |
+| translit-028 | mi harag et golyat | I Samuel 17:50; I Samuel 17:49 |
+| translit-029 | mah amar moshe lifnei par'oh shalach et ami | Exodus 5:1 |
+| translit-030 | ma mevarchim al hapeirot | Mishnah Berakhot 6:1 |
+| translit-031 | ma hadin besukkah | Leviticus 23:42 |
+| paraphrase-001 | A giant sea creature gobbled up the prophet who fled from God | Jonah 2:1 |
+| paraphrase-002 | The first humans were driven out of paradise | Genesis 3:23 |
+| paraphrase-004 | God commanded Abraham to sacrifice his beloved son on a mountain | Genesis 22:2 |
+| paraphrase-005 | A stairway reaching up to the sky appeared to Jacob while he slept | Genesis 28:12 |
+| paraphrase-007 | The people were fed bread that fell from the sky in the wilderness | Exodus 16:4 |
+| paraphrase-008 | The waters split and the people walked through on dry land | Exodus 14:22 |
+| paraphrase-009 | The people fashioned a golden bull while Moses was away on the mountain | Exodus 32:4 |
+| paraphrase-010 | The prophet saw a valley of skeletons that came back to life | Ezekiel 37:1; Ezekiel 37:10 |
+| paraphrase-011 | A shepherd boy defeated the giant with a pebble | I Samuel 17:49; I Samuel 17:50 |
+| paraphrase-014 | The strongman pushed the pillars apart and brought the building down on himself and his enemies | Judges 16:30 |
+| paraphrase-016 | Daniel was unharmed after a night with the lions | Daniel 6:23 |
+| paraphrase-017 | Act fairly, be kind and live modestly before God | Micah 6:8 |
+| paraphrase-018 | God cares more about compassion than about animal offerings | Hosea 6:6 |
+| paraphrase-020 | Reverence for God is where wisdom starts | Proverbs 1:7; Proverbs 9:10 |
+| paraphrase-022 | The person content with his lot is the truly wealthy one | Pirkei Avot 4:1 |
+| paraphrase-027 | Judges must be impartial and must not accept payoffs | Deuteronomy 16:19 |
+| paraphrase-028 | If you find your countryman's wandering cow, bring it home to him | Deuteronomy 22:1 |
+| indirect-003 | the verse Jews say twice a day declaring that God is one | Deuteronomy 6:4 |
+| indirect-004 | the source verse for the prohibition of tattoos | Leviticus 19:28 |
+| indirect-011 | the prohibition against adding to or taking away from the commandments | Deuteronomy 4:2 |
+| indirect-014 | the case of the daughters who asked for their father's inheritance | Numbers 27:1 |
+| indirect-019 | the commandment to stand up for an elderly person | Leviticus 19:32 |
+| indirect-026 | the tower built by people who spoke a single language | Genesis 11:4 |
+| indirect-028 | הפסוק שאומרים פעמיים ביום על אחדות ה' | Deuteronomy 6:4 |
+| multi_source-001 | What does the Torah say about honoring parents, and where is it repeated? | Exodus 20:12; Deuteronomy 5:16 |
+| multi_source-002 | Where does the Torah forbid murder? | Exodus 20:13; Deuteronomy 5:17 |
+| multi_source-003 | Where is the Sabbath commanded in both the Exodus and Deuteronomy versions of the Ten Commandments? | Exodus 20:8; Deuteronomy 5:12 |
+| multi_source-004 | Which verses describe the Passover lamb and when it is eaten? | Exodus 12:3; Exodus 12:6; Leviticus 23:5 |
+| multi_source-005 | Which passages in the Torah set the date of the Day of Atonement? | Leviticus 16:29; Leviticus 23:27; Numbers 29:7 |
+| multi_source-009 | What are the biblical sources for wearing tzitzit and how does Rashi explain the verse? | Numbers 15:38; Deuteronomy 22:12; Rashi on Numbers 15:38:* |
+| multi_source-010 | Where does the Torah discuss cities of refuge for accidental killers? | Numbers 35:11; Deuteronomy 19:2 |
+| multi_source-011 | What do the Torah and the Mishnah say about the laws of the sukkah? | Leviticus 23:42; Mishnah Sukkah 1:1 |
+| multi_source-013 | What is the source in the Mishnah for the thirty-nine categories of forbidden work on Shabbat and what does the Torah say about work on the Sabbath? | Mishnah Shabbat 7:2; Exodus 20:10 |
+| multi_source-015 | Where does the Torah command circumcision? | Genesis 17:10; Genesis 17:12; Leviticus 12:3 |
+| multi_source-016 | Where does the Torah tell parents to teach their children about the Exodus and about its commandments? | Exodus 13:8; Deuteronomy 6:7 |
+| multi_source-018 | What passages talk about redeeming the firstborn? | Exodus 13:13; Numbers 18:15 |
+| multi_source-019 | What are the verses that forbid eating pork and unclean animals? | Leviticus 11:7; Deuteronomy 14:8 |
+| multi_source-020 | How many witnesses does the Torah require for a conviction? | Deuteronomy 19:15; Numbers 35:30; Deuteronomy 17:6 |
+| multi_source-022 | מה כתוב בשתי גרסאות עשרת הדברות על כיבוד אב ואם? | Exodus 20:12; Deuteronomy 5:16 |
+| conflicting-006 | What is the disagreement about the rival wives of a deceased brother in levirate marriage? | Mishnah Yevamot 1:4 |
+| context-003 | What is the verse where God describes himself as merciful and gracious? \|\| And what comes right after it? | Exodus 34:7 |
+| context-004 | I'm studying Pirkei Avot chapter 4. \|\| Who is rich? | Pirkei Avot 4:1 |
+| context-005 | Let's talk about the Ten Commandments. \|\| Which one is about parents? | Exodus 20:12 |
+| context-007 | I want to learn about Yom Kippur. \|\| What is the fast about? | Leviticus 16:29; Leviticus 23:27 |
+| context-009 | Let's read about Joseph and his brothers. \|\| What did the brothers do to him first? | Genesis 37:24 |
+| context-010 | We were talking about the Shema. \|\| Where does it say to put it on the doorposts? | Deuteronomy 6:9 |
+| context-012 | Let's talk about David as a young boy. \|\| How did he defeat Goliath? | I Samuel 17:49; I Samuel 17:50 |
+| context-013 | I want to ask about Rosh Hashanah. \|\| What does the Torah call that day? | Leviticus 23:24; Numbers 29:1 |
+| context-014 | Tell me about the priestly blessing. \|\| What is the second line? | Numbers 6:25 |
+| context-016 | Jacob left Beer-sheba and slept at a certain place. \|\| What did he dream? | Genesis 28:12 |
+| context-017 | Moses was told to go to Pharaoh. \|\| What was the first sign he was given? | Exodus 4:3 |
+| context-018 | Let's talk about the story of Esther. \|\| What happened to Haman? | Esther 7:10 |
+| context-020 | Let's read Psalm 23. \|\| What does it say about the valley? | Psalms 23:4 |
+| context-022 | Tell me about the plague of darkness. \|\| How long did it last? | Exodus 10:22 |
+| halakhic_text-013 | מדוע ואיך נוטלים ידיים בבוקר? | Shulchan Arukh, Orach Chayim 4:7 |
+| talmud_en-001 | What does the Talmud say God does in prayer, in connection with tefillin? | Berakhot 6a:17 |
+| talmud_en-004 | What does the Talmud say about David and his musical instrument at night? | Berakhot 4a:3 |
+| derived_commentary-001 | What does Rashi say about the verse: And Moses was content to dwell with the man; and he gave? | Rashi on Exodus 2:21:* |
+| derived_commentary-002 | What does Rashi say about the verse: And Pharaoh called for Moses and for Aaron, and said: ‘Go ye,? | Rashi on Exodus 8:21:* |
+| derived_commentary-004 | What does Rashi say about the verse: And the children of Gad and the children of Reuben spoke unto? | Rashi on Numbers 32:25:* |
+| derived_commentary-006 | What does Rashi say about the verse: And the Canaanite, the king of Arad, who dwelt in the South? | Rashi on Numbers 33:40:* |
+| derived_commentary-007 | What does Rashi say about the verse: These are the generations of the heaven and of the earth when? | Rashi on Genesis 2:4:* |
+| derived_commentary-009 | What does Rashi say about the verse: And they came unto the valley of Eshcol, and cut down from? | Rashi on Numbers 13:23:* |
+| derived_commentary-010 | What does Rashi say about the verse: And Leah’s eyes were weak; but Rachel was of beautiful form and? | Rashi on Genesis 29:17:* |
+| derived_commentary-011 | What does Rashi say about the verse: And as to every garment, and all that is made of skin,? | Rashi on Numbers 31:20:* |
+| derived_commentary-014 | What does Rashi say about the verse: And Moses did as the LORD commanded him; and he took Joshua,? | Rashi on Numbers 27:22:* |
+| derived_commentary-016 | What does Rashi say about the verse: And all winged swarming things are unclean unto you; they shall not? | Rashi on Deuteronomy 14:19:* |
+| derived_commentary-021 | What does Rashi say about the verse: So shall ye say unto Joseph: Forgive, I pray thee now, the? | Rashi on Genesis 50:17:* |
+| derived_commentary-023 | What does Rashi say about the verse: And it came to pass in the fortieth year, in the eleventh? | Rashi on Deuteronomy 1:3:* |
+| derived_commentary-029 | מה אומר רש״י על הפסוק: דבר אל בני ישראל לאמר בחדש השביעי | Rashi on Leviticus 23:24:* |
+| derived_commentary-031 | מה אומר רש״י על הפסוק: ויקרבו אל משה הפקדים אשר לאלפי הצבא | Rashi on Numbers 31:48:* |
+| derived_commentary-032 | מה אומר רש״י על הפסוק: ויען יהושע בן נון משרת משה מבחריו | Rashi on Numbers 11:28:* |
+| derived_commentary-035 | מה אומר רש״י על הפסוק: דבר אל אהרן ואל בניו לאמר כה | Rashi on Numbers 6:23:* |
+| derived_commentary-036 | מה אומר רש״י על הפסוק: ויאמר יהודה אל אחיו מה בצע כי | Rashi on Genesis 37:26:* |
+| derived_commentary-039 | מה אומר רש״י על הפסוק: ויקם העם כל היום ההוא וכל הלילה | Rashi on Numbers 11:32:* |
+| derived_commentary-040 | מה אומר רש״י על הפסוק: וכל אשר אין לו סנפיר וקשקשת בימים | Rashi on Leviticus 11:10:* |
+
+## 9. Honest limitations
+
+* **Single author, single pass.** Queries and gold were written by the same engineer; no inter-annotator
+  agreement, no rabbinic or learned review. **Every gold label is engineering-authored, NOT rabbinically reviewed.**
+* **Gold is incomplete and recall is underestimated**, especially for full-index lexical results (many relevant
+  Talmud, Rashi, Targum and Mishneh Torah passages are unlabeled). The auto-attached Rashi/Ramban grade-1 groups
+  mitigate this for Torah verses only.
+* **Possible bias toward lexical systems** in the talmud_en and some halakhic gold (found with lexical search).
+* **Subsets are not random samples** and cover about 3.8 percent (F) and 0.5 percent (M) of the library. Not included
+  in F by the selection rules: Yerushalmi, Midrash, Zohar, later halakhic works and responsa; the Bavli is
+  represented only by the Cohen Berakhot footnotes and the Sefaria Community Translation (10,659 segments). Results do **not** transfer to the full 3.0M
+  segments; ranking quality would drop with more distractors, and brute-force dense search would be about 26 times
+  slower.
+* **M is easier than F** by construction; do not compare across corpora.
+* **No Hebrew Bavli base text** in the library; Talmud queries are English only.
+* **Truncation**: 128-token limit truncates 14 to 19 percent of segments for all dense models; larger limits
+  were not tested.
+* **`language` field noise** in the library (foreign translations tagged en/he); handled only by the `[xx]` title
+  filter in the subset.
+* **Metric choices**: rankings are deduplicated by ref; success counts any primary group (lenient for
+  multi-source queries); recall_primary counts each group once; confidence intervals are bootstrap over
+  queries only (no resampling of the gold or the corpus).
+* **Small n per category** (8 to 40): per-category numbers have wide CIs and should be read as directional.
+* **Single run on a shared box**: latencies include contention; no repeated trials.
+* **bm25_or_plus Hebrew stemming** is a crude, unvalidated heuristic (UNVERIFIED), and no Hebrew morphology
+  analyser was tried.
+* **Abstention** thresholds are fitted in-sample on 28 queries; AUROC and false-confident rate are indicative.
+* **Licences**: model-card licence tags were read; licence texts were not. Corpus licence status was not
+  reassessed here: the subset uses editions that the Retriever already treats as visible (not on RIGHTS_HOLD).
+  This does not itself establish that any edition is licensed for any given use.
+
+## 10. Experiments not run or failed (recorded for completeness)
+
+| item | outcome |
+|---|---|
+| Dicta / Hebrew retrieval-trained embedding model | none found on Hugging Face at the time of the search (only masked-LM encoders such as dictabert and BEREL); not evaluated |
+| gte-multilingual-base | skipped (needs `trust_remote_code`) |
+| bge-m3 on corpus F | not run: about 5.9 h embedding (extrapolated) on the shared box |
+| bge-reranker-v2-m3 on corpus F | not run (about 12 s per query makes a 270-query run impractical alongside the other jobs) |
+| Qwen3-Embedding-0.6B | not run (size and time) |
+| jina reranker | not used (non-commercial licence tag) |
+| embeddinggemma | not run (gated model) |
+| sparse/ColBERT outputs of bge-m3 | not used; only dense vectors |
+| ANN index (HNSW/IVF) | not built; brute-force only, so latency at full scale is unknown |
+| `/usr/bin/time -v` memory measurement | tool not installed; peak RSS came from the embed script's own measurement |
+
+## 11. Recommendation (PROPOSED, not decided)
+
+1. **Replace the AND-of-all-tokens call path for natural-language questions.** At minimum use content-word OR
+   (`any_term=True` or a dedicated BM25 query builder with Hebrew and English stopword lists). This alone moves
+   S@10 from 0.004 to 0.226 (full index) in this benchmark; at 197 ms p50 / 1.5 s p95 the full-index OR query is
+   slowish, so a rank-limited or stopword-filtered form should be profiled before adoption.
+2. **Add a local dense retriever behind a hybrid fusion only if the budget allows it.** If one model is chosen:
+   bge-m3 is far ahead on M but costs 5.4 segments/s to embed (about 6 h per 115k segments on 2 threads, about 52 h
+   per 1M, extrapolated) and needs an ANN index. multilingual-e5-small is cheap (61 segments/s, 176 MB for 115k
+   segments, 26 ms/query brute force at 115k) and gains about 1.5 points S@10 in hybrid with BM25 on F, which is
+   inside the confidence interval. Evaluate bge-m3 on F-size data before committing. RRF alone should not be
+   assumed to help the strongest model.
+3. **Treat a CPU cross-encoder reranker as optional.** The mmarco model helped on F (+3.7 points S@10 over the
+   hybrid) but not on M; bge-reranker-v2-m3 is too slow on CPU for interactive use (about 12 s per query).
+4. **Add components this benchmark shows are missing**, each to be built and evaluated separately:
+   a transliteration-to-Hebrew layer; a query-rewrite step for context follow-ups (prepending the prior turn is
+   a measured but partial fix); commentary-aware retrieval (verse to Rashi/Ramban group) using stored ref
+   structure; and a **separate abstention gate**, since raw scores do not separate answerable from unanswerable.
+5. **Do not interpret retrieval rank as authority.** Ranking of authorities needs evidence plus rabbinic review
+   and is out of scope here.
+6. **Before using any number as relevance truth, obtain learned review of the gold** (priority: the 40
+   commentary-derived queries, multi-source, and the queries every system fails). Until then the benchmark is a
+   regression and comparison tool, not an accuracy claim.
+
+## 12. Reproduction
+
+Everything is under `bench/retrieval/` (run from the repo root; scripts requiring torch use the isolated venv,
+not the project environment).
+
+```
+uv run python bench/retrieval/generate_queries.py          # queries.jsonl (validates gold; aborts on problems)
+uv run python bench/retrieval/build_subset.py              # var/bench_retrieval/subset.jsonl + manifest
+uv run python bench/retrieval/build_subset_fts.py          # subset FTS indexes for bm25_or / bm25_or_plus
+uv run python bench/retrieval/build_mini_subset.py         # corpus M ids
+uv run python bench/retrieval/run_lexical.py --tag F       # and --tag M
+<venv> python bench/retrieval/embed_subset.py --model <hf-id> --tag F|M --max-len 128
+<venv> python bench/retrieval/run_dense.py --model <hf-id> --tag F|M
+uv run python bench/retrieval/fuse_eval.py candidates --tag F|M --system <hybrid-id> --depth 30
+<venv> python bench/retrieval/run_rerank.py --model <hf-id> --tag F|M
+uv run python bench/retrieval/fuse_eval.py report          # results/retrieval_bench_v1.json, failures_v1.json
+uv run python bench/retrieval/render_tables.py --tag F     # the tables in this document
+uv run python bench/retrieval/render_failures.py           # results/failures_v1.md
+```
+
+Exact flags per script are in each script's `--help`; the commands above are the sequence used, not a one-click
+pipeline. The isolated venv was created outside the repository (torch 2.15.0+cpu from the PyTorch CPU wheel index,
+sentence-transformers, transformers 5.27.1, numpy) with `HF_HOME` pointing at a scratch cache.
