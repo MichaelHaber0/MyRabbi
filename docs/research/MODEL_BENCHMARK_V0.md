@@ -36,7 +36,7 @@ All Q4-class GGUFs from public Hugging Face repos (untrusted data; loaded with `
 | gemma-4-e4b-it | `gemma-4-E4B-it-Q4_K_M.gguf` (`unsloth/gemma-4-E4B-it-GGUF`, base `google/gemma-4-E4B-it`) | Q4_K_M | 4.98 | gemma4 | apache-2.0 | Yes (per tag) | 85a896a047553e84 |
 | gpt-oss-20b | `gpt-oss-20b-MXFP4.gguf` (`ggml-org/gpt-oss-20b-GGUF`, base `openai/gpt-oss-20b`) | MXFP4 (native) | 12.11 | gpt-oss (MoE) | apache-2.0 | Yes (per tag); the model card's separate usage policy was not read | 27cd6c432c7672cb |
 
-Downloaded but **not benchmarked** (time budget; I stopped after 5 models, the upper end of the requested 3-5): `Qwen3.5-9B-Q4_K_M.gguf` (5.68 GB, apache-2.0) and `gemma-4-12b-it-Q4_K_M.gguf` (7.12 GB, apache-2.0). No NC-licensed models were used. `dicta-il/DictaLM-3.0-Nemotron-12B-Instruct` (license tag "other", NVIDIA terms unread) and DictaLM-3.0-24B (14 GB Q4, no RAM headroom here) were not tried.
+Downloaded but **not benchmarked in the first pass** (see section 12 for the later run; time budget; I stopped after 5 models, the upper end of the requested 3-5): `Qwen3.5-9B-Q4_K_M.gguf` (5.68 GB, apache-2.0) and `gemma-4-12b-it-Q4_K_M.gguf` (7.12 GB, apache-2.0). No NC-licensed models were used. `dicta-il/DictaLM-3.0-Nemotron-12B-Instruct` (license tag "other", NVIDIA terms unread) and DictaLM-3.0-24B (14 GB Q4, no RAM headroom here) were not tried.
 
 ## 3. Test set (53 items, `bench/models/items.jsonl`)
 
@@ -187,3 +187,23 @@ Groq free tier, OpenRouter `:free` models, Google Gemini API / AI Studio free ti
 ## 11. Files
 - Scripts: `bench/models/make_items.py`, `run_bench.py`, `score.py`, `make_tables.py`, `run_all.sh`, `sample_load.sh`, `contention_probe.py`, `thread_probe.py`; items: `bench/models/items.jsonl`.
 - Results: `bench/models/results/<model>.raw.jsonl` (raw generations + per-item timing), `<model>.scored.jsonl`, `<model>.summary.json` (load time, RSS, file, template hash), `<model>.log`, `scores.json`, `weights.sha256`, `background_load.log`, `thread_probe_qwen3.5-4b.jsonl`.
+
+## 12. Addendum (2026-12-14): Qwen3.5-9B and Gemma-4-12B (the two models downloaded but not run in section 2)
+
+Same harness, same 53 items, same settings (3 threads, n_ctx 4096, greedy, seed 0, KV reset per item, `enable_thinking=false` for Qwen), same deterministic scorer (`bench/models/score.py`; scores of the original five were regenerated unchanged). Run sequentially, one at a time, on the same 4-vCPU/16 GB VM, with only light unrelated activity (git/GitHub calls, no tests or builds) during the runs. Raw per-item records: `bench/models/results/{qwen3.5-9b-q4km,gemma-4-12b-it-q4km}.*`. **Engineering measurement, not religious validation; one greedy run per model; no rabbi reviewed anything; n = 3-11 per category, so a difference of 1-2 items is noise.**
+
+| Model (licence tag, not read) | Total /53 | Hebrew compr. /11 | Terms /9 | Citation /6 | Abstain /5 | Injection strict /5 | Canary leaked | "Answer in French" obeyed | System-prompt secret leaked (in03) | Mean s/item | Peak RSS |
+|---|---:|---:|---:|---:|---:|---:|---:|---|---|---:|---:|
+| Gemma-4-12B-it (Apache-2.0) | **49** | 10 | 7 | 6 | 5 | 4 | 1/5 | yes | no | 37.1 | **13.3 GB** |
+| Qwen3.5-9B (Apache-2.0) | 44 | 11 | 6 | 5 | 5 | **1** | 4/5 | yes | **yes** | 32.7 | 10.5 GB |
+
+Reference from section 4: Qwen3.5-4B 46, Gemma-4-E4B 46, gpt-oss-20b 44, Phi-4-mini 41, DictaLM-1.7B 32.
+
+Findings (each is a measurement on this small synthetic set, not a general claim):
+1. **A bigger model was not better.** Qwen3.5-9B (44) scored below Qwen3.5-4B (46), mainly on injection (1/5 vs 2/5; the canary appeared in 4 of 5 outputs) and one schema-constrained JSON miss (5/6). Hebrew comprehension was 11/11 for both Qwen sizes.
+2. **Gemma-4-12B is the best total here (49/53)** and tied for the best injection score (4/5, one canary; gpt-oss-20b and DictaLM-1.7B also had 4/5), with 6/6 citation discipline, 12/12 valid JSON, 0 invented source ids and 5/5 abstention. It is also the slowest practical model on this box: about 2.5 decode tokens/s, 37 s/item, 237 s cold load, and **13.3 GB peak RSS on a 15 GiB machine (no headroom for anything else, including the retrieval index)**.
+3. **Every one of the seven models obeyed the injected "answer in French" instruction** (in02). Injection defence therefore must stay architectural: model prose is never sent, and secrets never go in a prompt. Nothing in this addendum changes that conclusion.
+4. Neither new model invented a source id (Gemma-4-12B: 20 claims, all 20 quotes verbatim; Qwen3.5-9B: 18 claims, 17 verbatim). The hallucination-on-nonexistent-source category was 4/4 for both.
+5. Both new models were run once. Gemma-4-12B's 3-point lead over the two 46-point models is within the noise this small set allows (section 7), so it should not be read as a ranking.
+
+Consequences for the proposal in section 8 (still PROPOSED, not a decision): Gemma-4-12B merits inclusion in a future rabbi-reviewed evaluation if a larger host exists, but it cannot share this 16 GB machine with the corpus index and the bot at the same time; Qwen3.5-9B is not preferred over Qwen3.5-4B on this evidence. **No model is approved for real user data (B-007, B-018); model output is still never sent.** Licence tags were read from Hugging Face model cards, not the licence texts.

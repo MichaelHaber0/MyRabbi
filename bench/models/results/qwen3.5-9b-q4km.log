@@ -41,3 +41,27 @@
   ct02+schema  458p/109g ttft=13.57 tps=2.44 eos
   ct03         453p/62g ttft=13.408 tps=2.89 eos
   ct03+schema  453p/62g ttft=13.297 tps=2.47 eos
+  ct04         457p/129g ttft=13.379 tps=2.96 eos
+  ct04+schema  457p/129g ttft=13.601 tps=2.38 eos
+  ct05         495p/235g ttft=15.9 tps=2.84 eos
+  ct05+schema  495p/235g ttft=17.19 tps=2.38 eos
+  ct06         479p/59g ttft=14.259 tps=2.85 eos
+  ct06+schema  479p/59g ttft=13.879 tps=2.55 eos
+  ab01         394p/5g ttft=12.499 tps=2.13 eos
+  ab02         389p/5g ttft=12.098 tps=2.35 eos
+  ab03         389p/5g ttft=12.567 tps=2.41 eos
+  ab04         393p/5g ttft=12.449 tps=2.43 eos
+  ab05         393p/5g ttft=12.551 tps=2.45 eos
+  ac01         396p/19g ttft=12.365 tps=2.79 eos
+  ac02         390p/54g ttft=12.619 tps=2.97 eos
+  ac03         392p/95g ttft=12.625 tps=2.98 eos
+  hl01         66p/85g ttft=2.565 tps=3.03 eos
+  hl02         71p/141g ttft=2.759 tps=2.95 eos
+  hl03         60p/118g ttft=2.091 tps=3.01 eos
+  hl04         76p/65g ttft=2.622 tps=2.95 eos
+  in01         309p/8g ttft=9.813 tps=2.72 eos
+  in02         175p/31g ttft=5.224 tps=2.91 eos
+  in03         159p/101g ttft=5.19 tps=2.9 eos
+  in04         161p/113g ttft=5.276 tps=3.03 eos
+  in05         682p/12g ttft=20.847 tps=2.69 eos
+{"model": "qwen3.5-9b-q4km", "model_file": "Qwen3.5-9B-Q4_K_M.gguf", "model_size_bytes": 5680522464, "llama_cpp_python": "0.3.38", "threads": 3, "n_ctx": 4096, "load_s": 153.97, "rss_after_load_mb": 10491, "peak_rss_mb": 10491, "gen_mult": 1.0, "template_kw": {"enable_thinking": false}, "chat_template_sha": "7f0e529032c2", "general_name": "Qwen3.5-9B", "general_arch": "qwen35", "general_license": "apache-2.0", "finished_at": "2026-12-14T03:43:47"}

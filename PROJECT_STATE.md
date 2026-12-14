@@ -20,7 +20,7 @@ Legend: IMPLEMENTED = code exists; TESTED = automated tests pass; PROPOSED = des
 | Question classifier (12 classes, rule-based, abstain-on-unknown) | yes | yes | Heuristic; class definitions need rabbinic review |
 | MyRabbi-Bench V0 engine + 389 synthetic cases + rabbinic loader (0 rabbinic cases) | yes | yes | All 8 gates pass; both trivial baselines fail gates |
 | Security hardening (idempotency state machine, rate limiting, Fernet/rotation, injection isolation, adversarial Unicode) | yes | yes | See SECURITY.md limits |
-| Free-model benchmark (5 local models, CPU) | yes | measured | docs/research/MODEL_BENCHMARK_V0.md; synthetic, not rabbi-reviewed; **no model approved**; all models weak on injection (pipeline must defend) |
+| Free-model benchmark (7 local models, CPU; Gemma-4-12B best at 49/53 but needs 13.3 GB RAM) | yes | measured | docs/research/MODEL_BENCHMARK_V0.md (+ section 12); synthetic, not rabbi-reviewed; **no model approved**; all seven obeyed an injected instruction (pipeline must defend) |
 | Emergency-first routing, full-profile scope matching, reviewed-answer library (signed, versioned, revalidated at release) | yes | yes | Library is **EMPTY**: no real reviewer exists (B-021). Emergency wording UNVERIFIED (B-020) |
 | Reviewer directory (Ed25519, topic auth, revocation, model identities refused), review workspace + CLI, 18 UNAPPROVED candidate packages | yes | yes (synthetic reviewers only) | Never used by a real rabbi (B-025); docs/REVIEWER_DEMO_TRANSCRIPT.md |
 | Torah Intelligence Graph, authority-policy book, 14-step research engine, 3 modes | yes | yes | **No halachic content / policy data**; research output is non-definitive |
@@ -28,7 +28,7 @@ Legend: IMPLEMENTED = code exists; TESTED = automated tests pass; PROPOSED = des
 | Security/ops: persistent rate limiter + replay guard (required in production), audit anchors, backup/restore, revocation file | yes | yes | docs/SECURITY_OPERATIONS.md; no KMS, off-host backup or external anchor (B-017, B-026) |
 | MyRabbi-Bench V1 (752 cases, gates G1-G9) | yes | yes | Same-author fixtures; 0 rabbinic cases; **not** religious accuracy |
 | Rights holds extended (+120 editions, D-059): 525 held, 7,653 usable editions / 2,926,677 segments | yes | yes | Licences still provider-asserted, UNVERIFIED |
-| Retrieval/embedding benchmark (delegated agent) | in progress | n/a | Interim only; see docs/research/RETRIEVAL_BENCH_V1.md when complete |
+| Retrieval/embedding benchmark (298 queries, 2 subsets; docs/research/RETRIEVAL_BENCH_V1.md) | yes (bench only) | measured | Production AND-search S@10 0.004 on natural-language questions; best local options and caveats in the report; gold is engineering-authored (B-027); **no production retrieval change adopted** (D-060) |
 | $0 deployment plan with measured resources | plan + measurements | measured | Hosting provider unselected, free-tier claims UNVERIFIED (B-005) |
 | WhatsApp / Meta / Photon investigation | research only | n/a | Inquiries **drafted, not sent** |
 | Real WhatsApp transport / real model provider | **no** | no | BLOCKED (B-003, B-007) |
