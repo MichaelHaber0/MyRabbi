@@ -527,3 +527,17 @@ def test_committed_candidates_hold_no_source_text_or_answer_fields() -> None:
     for f in folder.glob("*.json"):
         keys = set(json.loads(f.read_text(encoding="utf-8")))
         assert keys.isdisjoint({"answer", "answer_text", "ruling", "text"}), f.name
+
+
+def test_revoked_section_of_the_enrolment_file_disables_the_key(tmp_path: Path) -> None:
+    f = tmp_path / "reviewers.json"
+    key = ReviewerKey.generate()
+    _enrol_file(f, key, synthetic=True, topics=["*"])
+    data = json.loads(f.read_text())
+    data["revoked"] = [{"id": RID, "reason": "laptop lost", "at": 1.0}]
+    f.write_text(json.dumps(data))
+    d = load_directory(f, production=False)
+    assert d.is_enrolled(RID) and d.is_revoked(RID)
+    assert not d.authorized_for(RID, "shabbat")
+    assert not d.verify(RID, b"x", key.sign(b"x"))
+    assert d.verify(RID, b"x", key.sign(b"x"), allow_revoked=True)  # history stays auditable

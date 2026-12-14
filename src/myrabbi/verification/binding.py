@@ -168,6 +168,7 @@ class ReplayGuard:
     """Persistent single-use nonces. In-memory when ``path`` is None (tests)."""
 
     def __init__(self, path: Path | None = None) -> None:
+        self.persistent = path is not None
         self._db = sqlite3.connect(str(path) if path else ":memory:")
         self._db.execute(
             "CREATE TABLE IF NOT EXISTS consumed (nonce TEXT PRIMARY KEY, at REAL NOT NULL)"

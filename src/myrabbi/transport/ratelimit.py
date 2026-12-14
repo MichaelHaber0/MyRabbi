@@ -2,15 +2,19 @@
 
 Fails closed: a limited request is not processed. To avoid amplification, the user gets the
 fixed "slow down" notice at most once per ``notice_every_s``; further excess is dropped silently.
-Limitation: state is per process and resets on restart (documented in SECURITY.md).
+Limitation: this base class is per process and resets on restart; production uses
+``PersistentRateLimiter`` below.
 """
 
 from __future__ import annotations
 
+import sqlite3
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
 from enum import StrEnum
+from pathlib import Path
+from typing import Any
 
 
 class RateDecision(StrEnum):
@@ -82,3 +86,59 @@ class RateLimiter:
         ]
         for u in full[: max(1, len(full))]:
             del self._users[u]
+
+
+class PersistentRateLimiter(RateLimiter):
+    """RateLimiter whose bucket state survives restarts (SQLite, wall-clock time).
+
+    Without this a restart (or crash loop) refills every bucket, which defeats the limit.
+    State holds only pseudonymous user hashes, token counts and timestamps: no message text.
+    Storage failure fails CLOSED (the request is limited), never open. Emergency messages are
+    routed before the limiter and are unaffected.
+    """
+
+    _GLOBAL = "\x00global"
+
+    def __init__(self, path: Path, *, clock: Callable[[], float] = time.time, **kw: Any) -> None:
+        super().__init__(clock=clock, **kw)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        self._db = sqlite3.connect(path, isolation_level=None, check_same_thread=False)
+        self._db.execute("PRAGMA journal_mode=WAL")
+        self._db.execute(
+            "CREATE TABLE IF NOT EXISTS buckets("
+            "user TEXT PRIMARY KEY, tokens REAL NOT NULL, updated REAL NOT NULL, "
+            "last_notice REAL NOT NULL)"
+        )
+        g = self._load(self._GLOBAL)
+        if g is not None:
+            self._global = g
+
+    def _load(self, key: str) -> _Bucket | None:
+        row = self._db.execute(
+            "SELECT tokens, updated, last_notice FROM buckets WHERE user=?", (key,)
+        ).fetchone()
+        return None if row is None else _Bucket(float(row[0]), float(row[1]), float(row[2]))
+
+    def _save(self, key: str, b: _Bucket) -> None:
+        ln = -1e18 if b.last_notice == float("-inf") else b.last_notice
+        self._db.execute(
+            "INSERT OR REPLACE INTO buckets(user, tokens, updated, last_notice) VALUES(?,?,?,?)",
+            (key, b.tokens, b.updated, ln),
+        )
+
+    def check(self, user_id: str) -> RateDecision:
+        try:
+            if user_id not in self._users:
+                b = self._load(user_id)
+                if b is not None:
+                    self._users[user_id] = b
+            decision = super().check(user_id)
+            if user_id in self._users:
+                self._save(user_id, self._users[user_id])
+            self._save(self._GLOBAL, self._global)
+            return decision
+        except sqlite3.Error:
+            return RateDecision.LIMITED_SILENT  # fail closed
+
+    def close(self) -> None:
+        self._db.close()

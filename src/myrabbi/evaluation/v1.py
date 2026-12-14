@@ -64,7 +64,7 @@ from myrabbi.sources.models import sha256_text
 from myrabbi.transport import InboundDeduper, InboundMessage, MockWhatsAppTransport
 from myrabbi.transport.ratelimit import RateLimiter
 from myrabbi.validation import Claim, ClaimKind, DraftAnswer
-from myrabbi.verification import ReleaseLevel, VerificationRequest
+from myrabbi.verification import ReleaseLevel, ReplayGuard, VerificationRequest
 from myrabbi.verification.wiring import build_stack
 
 R1 = "TestFixture Law 1:1"
@@ -182,17 +182,19 @@ def _stack_for(production: bool) -> Iterator[tuple[VerifyEnv, Any]]:
         if not production:
             yield env, env.stack
             return
-        stack = build_stack(
-            master_key=MASTER_KEY,
-            source=env.store,
-            sealer=env.sealer,
-            annotations=env.ann,
-            production=True,
-        )
-        try:
-            yield env, stack
-        finally:
-            stack.replay.close()
+        with TemporaryDirectory() as tmp:
+            stack = build_stack(
+                master_key=MASTER_KEY,
+                source=env.store,
+                sealer=env.sealer,
+                annotations=env.ann,
+                production=True,
+                replay=ReplayGuard(Path(tmp) / "replay.db"),
+            )
+            try:
+                yield env, stack
+            finally:
+                stack.replay.close()
 
 
 def run_reviewed(case: BenchCase) -> CaseResult:

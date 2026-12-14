@@ -37,7 +37,9 @@ class ReviewWorkspaceError(FailClosedError):
 
 def load_directory(path: Path, *, production: bool) -> ReviewerDirectory:
     """Load enrolled PUBLIC keys. File format: {"reviewers":[{id, public_key_b64, topics[],
-    synthetic, can_revoke}]}. Editing this file is a trusted-configuration (operator) action."""
+    synthetic, can_revoke}], "revoked":[{"id": "...", "reason": "...", "at": <epoch seconds>}]}.
+    Editing this file is a trusted-configuration (operator) action. A revoked key stays listed
+    so that its history remains readable, but it can never again verify or authorise."""
     d = ReviewerDirectory(production=production)
     data = json.loads(path.read_text(encoding="utf-8"))
     for r in data.get("reviewers", []):
@@ -48,6 +50,8 @@ def load_directory(path: Path, *, production: bool) -> ReviewerDirectory:
             synthetic=bool(r.get("synthetic", False)),
             can_revoke=bool(r.get("can_revoke", True)),
         )
+    for rv in data.get("revoked", []):
+        d.revoke_key(rv["id"], reason=str(rv.get("reason", "revoked")), at=rv.get("at"))
     return d
 
 

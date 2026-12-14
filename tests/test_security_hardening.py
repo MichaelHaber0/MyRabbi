@@ -5,6 +5,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 from pathlib import Path
+from typing import Any
 
 import pytest
 
@@ -360,3 +361,103 @@ def test_delimiter_spoofing_in_text_ref_or_edition_cannot_close_the_block_early(
     )
     block = untrusted_block(h)
     assert block.count("<<<END>>>") == 1 and block.count("<<<UNTRUSTED_SOURCE") == 1
+
+
+# ---- persistent rate limiting (Phase 2 section 17) ------------------------------------------
+
+
+def test_persistent_limiter_state_survives_restart(tmp_path: Path) -> None:
+    from myrabbi.transport.ratelimit import PersistentRateLimiter
+
+    now = [1000.0]
+    kw: dict[str, Any] = {
+        "per_user_burst": 2,
+        "per_user_per_minute": 1.0,
+        "clock": lambda: now[0],
+    }
+    a = PersistentRateLimiter(tmp_path / "rl.db", **kw)
+    assert a.check("u1") is RateDecision.ALLOW
+    assert a.check("u1") is RateDecision.ALLOW
+    assert a.check("u1") is not RateDecision.ALLOW
+    a.close()
+    b = PersistentRateLimiter(tmp_path / "rl.db", **kw)  # "restart": must NOT refill
+    try:
+        assert b.check("u1") is not RateDecision.ALLOW
+        assert b.check("u2") is RateDecision.ALLOW  # other users unaffected
+        now[0] += 120.0  # time passing still refills
+        assert b.check("u1") is RateDecision.ALLOW
+    finally:
+        b.close()
+
+
+def test_persistent_limiter_global_bucket_survives_restart(tmp_path: Path) -> None:
+    from myrabbi.transport.ratelimit import PersistentRateLimiter
+
+    kw: dict[str, Any] = {"global_burst": 1, "global_per_minute": 1.0, "clock": lambda: 5.0}
+    a = PersistentRateLimiter(tmp_path / "rl.db", **kw)
+    assert a.check("u1") is RateDecision.ALLOW
+    a.close()
+    b = PersistentRateLimiter(tmp_path / "rl.db", **kw)
+    try:
+        assert b.check("u2") is not RateDecision.ALLOW
+    finally:
+        b.close()
+
+
+def test_persistent_limiter_fails_closed_when_storage_breaks(tmp_path: Path) -> None:
+    from myrabbi.transport.ratelimit import PersistentRateLimiter
+
+    rl = PersistentRateLimiter(tmp_path / "rl.db")
+    rl._db.close()  # simulate a broken/locked database
+    assert rl.check("u1") is RateDecision.LIMITED_SILENT
+
+
+def test_persistent_limiter_stores_no_message_text(tmp_path: Path) -> None:
+    import sqlite3
+
+    from myrabbi.transport.ratelimit import PersistentRateLimiter
+
+    rl = PersistentRateLimiter(tmp_path / "rl.db")
+    rl.check("hashed-user-abc")
+    rl.close()
+    db = sqlite3.connect(tmp_path / "rl.db")
+    try:
+        cols = [r[1] for r in db.execute("PRAGMA table_info(buckets)")]
+    finally:
+        db.close()
+    assert cols == ["user", "tokens", "updated", "last_notice"]
+
+
+def test_audit_anchor_detects_truncation_and_rewritten_history(tmp_path: Path) -> None:
+    from myrabbi.audit import AuditEvent, AuditLog
+    from myrabbi.errors import AuditIntegrityError
+
+    log = AuditLog(tmp_path / "a.jsonl")
+    for i in range(5):
+        log.append(AuditEvent(kind="k", outcome="ok", detail={"i": i}))
+    anchor = log.anchor()
+    assert log.verify_anchor(anchor) == 5
+    log.append(AuditEvent(kind="k", outcome="ok"))  # growth after the anchor is fine
+    assert log.verify_anchor(anchor) == 6
+    lines = (tmp_path / "a.jsonl").read_text().splitlines()
+    (tmp_path / "a.jsonl").write_text("\n".join(lines[:3]) + "\n")  # chain still valid, tail cut
+    assert log.verify() == 3
+    with pytest.raises(AuditIntegrityError, match="shorter"):
+        log.verify_anchor(anchor)
+
+
+def test_audit_anchor_detects_history_rebuilt_from_scratch(tmp_path: Path) -> None:
+    from myrabbi.audit import AuditEvent, AuditLog
+    from myrabbi.errors import AuditIntegrityError
+
+    log = AuditLog(tmp_path / "a.jsonl")
+    for i in range(3):
+        log.append(AuditEvent(kind="k", outcome="ok", detail={"i": i}))
+    anchor = log.anchor()
+    (tmp_path / "a.jsonl").unlink()
+    forged = AuditLog(tmp_path / "a.jsonl")  # a fully valid but different chain
+    for i in range(4):
+        forged.append(AuditEvent(kind="k", outcome="ok", detail={"i": 100 + i}))
+    assert forged.verify() == 4
+    with pytest.raises(AuditIntegrityError, match="differs"):
+        forged.verify_anchor(anchor)

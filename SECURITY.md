@@ -35,14 +35,25 @@ Adversaries: prompt-injecting users, a hallucinating/misaligned model, other use
 | Rights risk in corpus | Per-edition licence policy; provider labels treated as UNVERIFIED; conflicting-evidence editions quarantined as RIGHTS_HOLD and excluded from retrieval/quoting |
 | Logging of questions | Raw question text is not logged; audit stores reason codes + hashed ids only |
 
+## Phase 2 controls (IMPLEMENTED and tested; runbook in docs/SECURITY_OPERATIONS.md)
+| Risk | Control |
+|---|---|
+| Restart forgets replay nonces / rate-limit state | `PersistentRateLimiter` (SQLite, fails closed); `build_stack(production=True)` refuses a missing/in-memory `ReplayGuard` (D-058) |
+| Model posing as a rabbi | `is_model_identity`: model/bot ids can never be enrolled or verify as reviewers (D-057, found by Bench V1) |
+| Compromised/retired reviewer key | Revocation (CLI + `revoked` section in `reviewers.json`); downstream approvals downgraded at read time; history stays verifiable |
+| Stale or altered reviewed answer | Re-validated at release time against the live store, scope, policy version, reviewer status (D-043) |
+| Audit truncation / rebuilt chain | `AuditLog.anchor()` + `verify_anchor()` (needs an external anchor to be meaningful) |
+| Data loss / bad restore | `myrabbi.ops` backup/restore: online backup API, sha256 manifest, secrets excluded, traversal-safe, audit chain re-verified |
+| Cross-user leakage in conversation layer | Bench V1 isolation scenarios against the real conversation layer |
+
 ## Known limits and residual risks (be honest)
 1. **Injection screening is heuristic** and will miss paraphrases. It is a first layer; the real defence is that nothing leaves except system-rendered, verified text.
 2. **The constitution pin is not tamper-proof against a malicious committer.** Enable branch protection + required review (B-002).
 3. **In-process secrets.** Python cannot make `OutboundMessage` construction private; the HMAC seal and key confinement are the control. Sealer, verifier keys and cipher keys live in one process; a compromised process can mint messages. Separate-process isolation is PROPOSED (B-017).
-4. **No key management.** No secret store, key ceremony or rotation schedule is provisioned; rotation exists in code only.
+4. **No key management.** No secret store, key ceremony or rotation schedule is provisioned; rotation exists in code only (procedures in docs/SECURITY_OPERATIONS.md are PROCEDURE, not automated).
 5. **Encryption covers profile storage only.** The library DB, audit log, dedupe DB and id mappings are unencrypted at rest; host disk encryption is a deployment concern.
-6. **Audit is tamper-EVIDENT, not tamper-proof.** The hash chain detects edits, but anyone with write access can rewrite the whole chain unless the head hash is anchored externally (not done).
-7. **Rate limiter, replay guard and dedupe are process-local / single-host SQLite.** Multi-process deployment needs shared state (B-019).
+6. **Audit is tamper-EVIDENT, not tamper-proof.** The hash chain detects edits and `anchor()`/`verify_anchor()` detect truncation or a rebuilt chain, but only if the anchor is stored where the log writer cannot write. No external anchor location is provisioned.
+7. **Rate limiter, replay guard and dedupe are persistent but single-host SQLite** (they now survive restarts; they do not coordinate across processes). Multi-process deployment needs shared state (B-019).
 8. **The transport provider sees raw phone numbers and message content** (Meta does for the official API). MyRabbi pseudonymises its own storage only. No transport exists yet.
 9. **Free inference providers may retain/train on prompts.** No provider is approved for real user data; none is wired up.
 10. **The GitHub repository is PUBLIC** (founder decision B-001). The 5 GB library DB is git-ignored and must never be pushed.

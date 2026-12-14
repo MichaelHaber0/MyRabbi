@@ -10,6 +10,7 @@ from __future__ import annotations
 from collections.abc import Iterator
 from dataclasses import dataclass
 from datetime import UTC, datetime
+from pathlib import Path
 
 import pytest
 
@@ -895,12 +896,47 @@ def test_tampered_or_unsigned_library_entries_are_refused(env: Env) -> None:
         env.stack.library.add(good.model_copy(update={"review_state": ReviewState.SOURCE_VERIFIED}))
 
 
+def test_production_refuses_a_missing_or_in_memory_replay_guard(
+    store_factory: StoreFactory, sealer: Sealer, tmp_path: Path
+) -> None:
+    from myrabbi.verification import ReplayGuard
+
+    store = store_factory()
+    with pytest.raises(ValueError, match="replay"):
+        build_stack(master_key=MASTER_KEY, source=store, sealer=sealer, production=True)
+    mem = ReplayGuard()
+    try:
+        with pytest.raises(ValueError, match="replay"):
+            build_stack(
+                master_key=MASTER_KEY, source=store, sealer=sealer, production=True, replay=mem
+            )
+    finally:
+        mem.close()
+    ok = build_stack(
+        master_key=MASTER_KEY,
+        source=store,
+        sealer=sealer,
+        production=True,
+        replay=ReplayGuard(tmp_path / "replay.db"),
+    )
+    ok.replay.close()
+
+
 def test_synthetic_entries_and_reviewers_are_refused_in_production_mode(
     store_factory: StoreFactory,
     sealer: Sealer,
+    tmp_path: Path,
 ) -> None:
+    from myrabbi.verification import ReplayGuard
+
     store = store_factory()
-    s = build_stack(master_key=MASTER_KEY, source=store, sealer=sealer, production=True)
+    s = build_stack(
+        master_key=MASTER_KEY,
+        source=store,
+        sealer=sealer,
+        production=True,
+        replay=ReplayGuard(tmp_path / "replay.db"),
+    )
     try:
         with pytest.raises(ReviewerDirectoryError, match="production"):
             enroll(s.reviewers, "human/synthetic", synthetic=True)

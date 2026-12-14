@@ -111,6 +111,28 @@ class AuditLog:
             raise AuditIntegrityError(f"audit log unreadable/corrupt: {exc}") from exc
         return count
 
+    def anchor(self) -> dict[str, str | int]:
+        """A tiny head record (entry count + last hash). Store it OFF the machine (e.g. a private
+        repository or an email to the operator): a hash chain alone cannot reveal that the tail of
+        the log was deleted, but a previously anchored head can."""
+        count = self.verify()
+        return {"count": count, "head": self._last_hash(), "at": datetime.now(UTC).isoformat()}
+
+    def verify_anchor(self, anchor: Mapping[str, str | int]) -> int:
+        """Verify the chain AND that it still contains the anchored head at the anchored position
+        (detects truncation and rewriting of anchored history). Returns the entry count."""
+        want_count, want_head = int(anchor["count"]), str(anchor["head"])
+        hashes: list[str] = []
+        total = self.verify()
+        with self._path.open(encoding="utf-8") as fh:
+            hashes = [json.loads(line)["hash"] for line in fh if line.strip()]
+        if total < want_count:
+            raise AuditIntegrityError("audit log is shorter than its anchor (truncated?)")
+        head_at = hashes[want_count - 1] if want_count else GENESIS
+        if head_at != want_head:
+            raise AuditIntegrityError("audit log history differs from its anchor")
+        return total
+
     def events(self) -> list[dict[str, object]]:
         self.verify()
         with self._path.open(encoding="utf-8") as fh:

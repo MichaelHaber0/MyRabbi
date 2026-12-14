@@ -71,6 +71,10 @@ def build_stack(
         frozenset({Layer.OUTBOUND_AUTHORIZATION}),
         derive_key(master_key, AUTHORIZER_ID),
     )
+    if production and (replay is None or not replay.persistent):
+        # Fail closed: an in-memory guard forgets every nonce on restart, so a captured
+        # verification report could be replayed after a crash or redeploy.
+        raise ValueError("production requires a file-backed replay guard (ReplayGuard(path))")
     reviewers = ReviewerDirectory(production=production)
     library = ReviewedAnswerLibrary(reviewers, production=production)
     guard = replay or ReplayGuard()
