@@ -32,3 +32,6 @@ audit*.jsonl
 .DS_Store
 .idea/
 .vscode/
+
+# raw retrieval-benchmark run caches (regenerable; identifiers only, ~11 MB)
+bench/retrieval/runs/

@@ -1,0 +1,24 @@
+{
+ "target": 15000,
+ "segments": 15000,
+ "gold_segments": 1578,
+ "gold_plus_neighbours": 3077,
+ "random_filler": 11923,
+ "by_group": {
+  "bavli_en": 1156,
+  "chinukh_en": 290,
+  "chinukh_he": 297,
+  "mishnah_en": 506,
+  "mishnah_he": 536,
+  "mishneh_torah_en": 422,
+  "ramban_en": 349,
+  "ramban_he": 330,
+  "rashi_en": 1157,
+  "rashi_he": 1165,
+  "shulchan_arukh_en": 771,
+  "shulchan_arukh_he": 1455,
+  "tanakh_en": 3338,
+  "tanakh_he": 3228
+ },
+ "seed": 20261213
+}
