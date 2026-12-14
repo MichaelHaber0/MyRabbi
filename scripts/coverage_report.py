@@ -36,7 +36,12 @@ CHECKLIST: tuple[tuple[str, str, str], ...] = (
     ("Mishnah Berurah", "title", r"^Mishnah Berurah"),
     ("Arukh HaShulchan", "title", r"^Arukh HaShulchan"),
     ("Kaf HaChayim", "title", r"^Kaf HaChayim"),
-    ("Ben Ish Chai", "title", r"^Ben Ish Chai"),
+    # Sefaria spells the title "Ben Ish Hai"; the Hebrew edition ingested so far holds the
+    # introduction + drashot only (halachot are on RIGHTS_HOLD): see COVERAGE_EXPANSION_PHASE2.md.
+    ("Ben Ish Chai (any spelling; may be drashot only)", "title", r"^Ben Ish (Chai|Hai)"),
+    ("Shach (Siftei Kohen)", "title", r"^Siftei Kohen on Shulchan Arukh"),
+    ("Taz (Turei Zahav)", "title", r"^Turei Zahav on Shulchan Arukh"),
+    ("Rav Pealim (Responsa)", "title", r"Rav Pealim"),
     ("Responsa", "cat", r"^Responsa$"),
     ("Siddur / Liturgy", "cat", r"^Liturgy$"),
     ("Zohar / Kabbalah", "cat", r"^Kabbalah$"),

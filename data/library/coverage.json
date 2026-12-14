@@ -378,12 +378,84 @@
       "works": 2
     },
     {
-      "by_language": {},
-      "editions": 0,
-      "item": "Ben Ish Chai",
-      "licenses": {},
-      "status": "NONE IN LIBRARY",
-      "works": 0
+      "by_language": {
+        "en": {
+          "editions": 1,
+          "segments": 92
+        },
+        "he": {
+          "editions": 1,
+          "segments": 842
+        }
+      },
+      "editions": 2,
+      "item": "Ben Ish Chai (any spelling; may be drashot only)",
+      "licenses": {
+        "cc0": 1,
+        "public-domain": 1
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 1
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 2,
+          "segments": 166
+        },
+        "he": {
+          "editions": 2,
+          "segments": 12217
+        }
+      },
+      "editions": 4,
+      "item": "Shach (Siftei Kohen)",
+      "licenses": {
+        "cc0": 2,
+        "public-domain": 2
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 2
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 2,
+          "segments": 25
+        },
+        "he": {
+          "editions": 4,
+          "segments": 9591
+        }
+      },
+      "editions": 6,
+      "item": "Taz (Turei Zahav)",
+      "licenses": {
+        "cc0": 2,
+        "public-domain": 4
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 4
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 1,
+          "segments": 26
+        },
+        "he": {
+          "editions": 1,
+          "segments": 6401
+        }
+      },
+      "editions": 2,
+      "item": "Rav Pealim (Responsa)",
+      "licenses": {
+        "cc0": 1,
+        "public-domain": 1
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 1
     },
     {
       "by_language": {
