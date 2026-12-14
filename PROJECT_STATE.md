@@ -21,13 +21,22 @@ Legend: IMPLEMENTED = code exists; TESTED = automated tests pass; PROPOSED = des
 | MyRabbi-Bench V0 engine + 389 synthetic cases + rabbinic loader (0 rabbinic cases) | yes | yes | All 8 gates pass; both trivial baselines fail gates |
 | Security hardening (idempotency state machine, rate limiting, Fernet/rotation, injection isolation, adversarial Unicode) | yes | yes | See SECURITY.md limits |
 | Free-model benchmark (5 local models, CPU) | yes | measured | docs/research/MODEL_BENCHMARK_V0.md; synthetic, not rabbi-reviewed; **no model approved**; all models weak on injection (pipeline must defend) |
+| Emergency-first routing, full-profile scope matching, reviewed-answer library (signed, versioned, revalidated at release) | yes | yes | Library is **EMPTY**: no real reviewer exists (B-021). Emergency wording UNVERIFIED (B-020) |
+| Reviewer directory (Ed25519, topic auth, revocation, model identities refused), review workspace + CLI, 18 UNAPPROVED candidate packages | yes | yes (synthetic reviewers only) | Never used by a real rabbi (B-025); docs/REVIEWER_DEMO_TRANSCRIPT.md |
+| Torah Intelligence Graph, authority-policy book, 14-step research engine, 3 modes | yes | yes | **No halachic content / policy data**; research output is non-definitive |
+| Conversation layer: onboarding, consent, clarification, commands (mock WhatsApp only) | yes | yes | Wording DRAFT (B-022, B-023); docs/SAMPLE_CONVERSATIONS.md |
+| Security/ops: persistent rate limiter + replay guard (required in production), audit anchors, backup/restore, revocation file | yes | yes | docs/SECURITY_OPERATIONS.md; no KMS, off-host backup or external anchor (B-017, B-026) |
+| MyRabbi-Bench V1 (752 cases, gates G1-G9) | yes | yes | Same-author fixtures; 0 rabbinic cases; **not** religious accuracy |
+| Rights holds extended (+120 editions, D-059): 525 held, 7,653 usable editions / 2,926,677 segments | yes | yes | Licences still provider-asserted, UNVERIFIED |
+| Retrieval/embedding benchmark (delegated agent) | in progress | n/a | Interim only; see docs/research/RETRIEVAL_BENCH_V1.md when complete |
+| $0 deployment plan with measured resources | plan + measurements | measured | Hosting provider unselected, free-tier claims UNVERIFIED (B-005) |
 | WhatsApp / Meta / Photon investigation | research only | n/a | Inquiries **drafted, not sent** |
 | Real WhatsApp transport / real model provider | **no** | no | BLOCKED (B-003, B-007) |
 
 ## Test results (actual)
-* `uv run pytest -q`: **461 passed**, 0 failed, warnings treated as errors.
-* `mypy --strict`: clean (108 source files). `ruff check` clean on tracked code. `scan_secrets.py` clean. `verify_deps.py`: 22 third-party packages, 0 problems. `pip-audit` on exported lockfile: no known vulnerabilities (2026-12-13).
-* `scripts/run_bench.py`: 389/389 cases, gates G1-G8 PASS (docs/BENCH_V0_RESULTS.md). This is a regression suite we wrote ourselves; it is **not** evidence of religious accuracy.
+* `uv run pytest -q`: **697 passed** (Phase 2; was 461 at Phase 1), 0 failed, warnings treated as errors.
+* `mypy --strict`: clean (158 source files). `ruff check` clean on tracked code. `scan_secrets.py` clean. `verify_deps.py`: 22 third-party packages, 0 problems. `pip-audit` on exported lockfile: no known vulnerabilities (2026-12-13).
+* `scripts/run_bench.py` (Bench V1): 752/752 cases, gates G1-G9 PASS (docs/BENCH_V1_RESULTS.md; V0 = its first 389 cases). This is a regression suite we wrote ourselves; it is **not** evidence of religious accuracy.
 * Real-corpus retrieval mechanics (300 known-item phrase queries per language): Hebrew hit@1 0.85 / hit@10 0.97, English 0.69 / 0.92; p95 latency 13-26 ms. Known-item recall only.
 
 ## Not tested / not known
@@ -36,3 +45,4 @@ Retrieval relevance on real halachic questions; any rabbinically approved bench 
 ## Milestone log
 * 2026-12-13 Phase 0: foundation, constitution, enforcement skeleton, research, PoC corpus, handoff.
 * 2026-12-13 Phase 1: verification layers; library + ingest; Hebrew retrieval; authority/profile/classifier; Bench V0; coverage report; hardening; RIGHTS_HOLD quarantine; documentation and handoff (docs/HANDOFF_PHASE1.md).
+* 2026-12-14 Phase 2: emergency-first routing, scoped signed reviewed-answer library, graph, authority policy, research engine, conversation layer, review workspace + CLI, candidate packages, security/ops hardening, rights holds D-059, Bench V1 (752 cases), deployment plan, handoff (docs/HANDOFF_PHASE2.md). Religious-content approval BLOCKED.
