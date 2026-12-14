@@ -23,8 +23,8 @@
     "public-domain": 5805
   },
   "by_verification": {
-    "RIGHTS_HOLD": 405,
-    "UNVERIFIED": 7773
+    "RIGHTS_HOLD": 525,
+    "UNVERIFIED": 7653
   },
   "checklist": [
     {
@@ -155,18 +155,13 @@
     {
       "by_language": {
         "en": {
-          "editions": 96,
-          "segments": 23175
-        },
-        "he": {
-          "editions": 39,
-          "segments": 12246
+          "editions": 57,
+          "segments": 10932
         }
       },
-      "editions": 135,
+      "editions": 57,
       "item": "Jerusalem Talmud (base text)",
       "licenses": {
-        "cc-by": 78,
         "cc0": 18,
         "public-domain": 39
       },
@@ -543,7 +538,7 @@
     }
   ],
   "editions": 8178,
-  "rights_hold_editions": 405,
+  "rights_hold_editions": 525,
   "segments": 3128212,
   "segments_by_classification": {
     "commentary": 502945,
@@ -716,7 +711,7 @@
       "work": "Ben Yehoyada on Horayot"
     }
   ],
-  "usable_editions": 7773,
-  "usable_segments": 2956433,
+  "usable_editions": 7653,
+  "usable_segments": 2926677,
   "works": 5711
 }

@@ -4,7 +4,7 @@
 ```bash
 uv sync --frozen          # reproducible install from uv.lock
 make check                # ruff, mypy (strict), secret scan, dependency verification, pytest
-make bench                # MyRabbi-Bench V0 gates (scripts/run_bench.py)
+make bench                # MyRabbi-Bench V1 gates G1-G9 (scripts/run_bench.py; --v0 for V0 only)
 uv run pytest             # tests only (warnings are errors)
 ```
 
@@ -45,6 +45,24 @@ Supporting: `test_audit.py`, `test_secret_scan.py`, `test_poc_corpus.py`.
 It has two self-checks: an always-abstain and an always-deliver baseline must each FAIL at least one gate, and a
 deliberately broken authorizer must be caught. Passing it says nothing about religious correctness;
 rabbinically approved cases use a separate signed format (`bench/rabbinic/FORMAT.md`) and there are none yet.
+
+## Phase 2 coverage (697 tests passing at time of writing)
+| Area | Test file(s) |
+|---|---|
+| Reviewed-answer library, reviewer directory, model identities refused | `tests/test_reviewed_library.py` |
+| Scope matching / full-profile snapshot, authority policy, graph, research engine | `tests/test_authority_policy.py`, `tests/test_graph.py`, `tests/test_research.py` |
+| Emergency-first routing, conversation layer, onboarding, clarification | `tests/test_emergency.py`, `tests/test_conversation.py` |
+| Review workspace, reviewer CLI, candidate packages, key revocation file | `tests/test_review.py` |
+| Persistent rate limiter, audit anchors, production replay-guard requirement | `tests/test_security_hardening.py`, `tests/test_verification.py` |
+| Backup/restore (round trip, tamper, traversal, overwrite, secrets excluded) | `tests/test_ops_backup.py` |
+| Bench V1 engine and G9 | `tests/test_bench_v1.py`, `tests/test_bench.py` |
+| Rights-hold rules (modern works with unevidenced free labels), negative controls | `tests/test_rights_holds.py` |
+
+**Bench V1** (752 cases = 389 V0 + 363 Phase 2 scenarios over 15 regression categories) runs the REAL verifier,
+authorizer, reviewed library, directory, graph, policy book, message processor and conversation layer.
+Expected values come from design oracles written separately from the code, but by the same author as the code
+(same-author fixtures; no independent or hidden fixtures exist: BLOCKED). It found one real defect (model identities
+enrollable as reviewers, D-057). It is a regression suite, **not** a measure of religious accuracy.
 
 ## What is NOT tested (yet)
 * Any real WhatsApp transport or real model provider (none is implemented).

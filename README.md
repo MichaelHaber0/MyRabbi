@@ -5,11 +5,13 @@ assistant intended to operate exclusively through WhatsApp. Accuracy outranks sp
 and answer completion: **when MyRabbi cannot substantiate an answer from verified, licensed sources,
 it abstains.** It is a research tool, not a rabbi, and never issues rulings.
 
-> **Status: Phase 1 (knowledge infrastructure and religious accuracy) engineering complete on a draft PR, awaiting
-> architect review. Production deployment is NOT authorised; nothing is deployed, no messaging platform or AI model is
-> connected.** Today the system can only (a) quote whole stored segments of an exactly-requested reference,
-> system-rendered, and (b) abstain/escalate. It cannot answer interpretive or practical halachic questions, by design.
-> See PROJECT_STATE.md and docs/HANDOFF_PHASE1.md for exactly what is implemented, tested, proposed, unverified and blocked.
+> **Status: Phase 2 (religious intelligence, authority engine, personalised halacha) engineering complete on a draft PR,
+> awaiting architect review. Production deployment is NOT authorised; nothing is deployed, no messaging platform or AI model is
+> connected.** Today the system can (a) quote whole stored segments of an exactly-requested reference, system-rendered,
+> (b) produce a clearly labelled, non-definitive research dossier from the local library, (c) hold an offline onboarding /
+> clarification conversation (mock WhatsApp only), and (d) abstain/escalate. It cannot answer practical halachic questions:
+> the reviewed-answer library is **empty** because no real rabbi has reviewed anything (B-021), and none is fabricated.
+> See PROJECT_STATE.md and docs/HANDOFF_PHASE2.md for exactly what is implemented, tested, proposed, unverified and blocked.
 
 ## Principles (enforced in code, outside any generative model)
 * Every substantive claim needs an exactly-verified citation to a locally stored, license-permitted edition, and must pass 12 separate verification layers.
@@ -41,9 +43,12 @@ uv run python scripts/fetch_poc_corpus.py --verify   # re-fetch and report drift
 | SOURCE_POLICY.md / AUTHORITY_POLICY.md | Licensing rules, authority/minhag stance |
 | ROADMAP.md | Phased plan; CLAUDE.md = contributor/AI-engineer instructions |
 | docs/research/ | Sources, WhatsApp and free-model research (dated, cited, with unverified items flagged) |
-| docs/HANDOFF_PHASE0.md / docs/HANDOFF_PHASE1.md | Handoff reports for the chief architect |
+| docs/HANDOFF_PHASE0.md / HANDOFF_PHASE1.md / HANDOFF_PHASE2.md | Handoff reports for the chief architect |
+| docs/SAMPLE_CONVERSATIONS.md | Offline sample conversations (mock WhatsApp) |
+| docs/RABBI_REVIEWER_GUIDE.md | Plain-language guide for a reviewing rabbi (DRAFT, untested with a real rabbi) |
+| docs/SECURITY_OPERATIONS.md / docs/DEPLOYMENT_PLAN_ZERO_COST.md | Security runbook; $0 deployment plan with measured resources |
 | docs/VERIFICATION.md | The 12 verification layers and answer classes |
-| docs/COVERAGE.md / docs/BENCH_V0_RESULTS.md | Measured corpus coverage; bench results |
+| docs/COVERAGE.md / docs/BENCH_V0_RESULTS.md / docs/BENCH_V1_RESULTS.md | Measured corpus coverage; bench results |
 
 ## Attribution
 Proof-of-concept texts come via the public Sefaria API ("via Sefaria.org") and are limited to editions

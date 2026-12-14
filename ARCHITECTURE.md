@@ -12,13 +12,16 @@ reach a user directly. Every failure path ends in abstention (a fixed notice) or
 ## Message flow
 
 ```
-WhatsApp (mock only in Phase 0)
+WhatsApp (mock only; no real transport exists)
    |  InboundMessage (raw sender id exists in memory only)
    v
+[0 emergency routing]       -> pure function, runs FIRST, fixed localised notice IMPLEMENTED (Phase 2, D-039)
 [1 constitution re-verify]  -> hash mismatch => fail closed                    IMPLEMENTED
 [2 pseudonymise sender]     -> HMAC(pepper, number) -> UserContext              IMPLEMENTED
-[3 inbound idempotency + rate limit] CLAIMED/SENDING/DONE; token buckets         IMPLEMENTED
+[3 inbound idempotency + rate limit] CLAIMED/SENDING/DONE; persistent token buckets   IMPLEMENTED (D-058)
 [4 override/injection screen] -> flagged => fixed REFUSED notice, audited       IMPLEMENTED (heuristic layer)
+[4b conversation layer]     -> onboarding / clarification / commands: deterministic IMPLEMENTED (D-049)
+                               dialog sealed by OutboundAuthorizer.dialog(); or Reroute
 [5 classify question]       -> 12 classes; unknown => abstain                   IMPLEMENTED (rule heuristic)
 [6 retrieve sources]        -> licensed local library (FTS5, Hebrew-aware)      IMPLEMENTED (not yet called by a responder)
 [7 model routing + draft]   -> free-only allowlisted providers -> DraftAnswer   router IMPLEMENTED; drafting PROPOSED
@@ -38,7 +41,7 @@ responder to prove that valid cited answers pass and fabricated ones never do.
 | `constitution/` | Hash-pinned JSON constitution, loader, runtime-amend refusal, injection screening | IMPLEMENTED |
 | `ingestion/` | Religious text ingestion (PoC script only; no full corpus) | PoC (see SOURCE_POLICY.md) |
 | `sources/` | Source model (language, ref, edition, license, provenance), license classification/policy, SQLite store enforcing policy at write time | IMPLEMENTED |
-| `retrieval/` | FTS5 lexical retrieval, exact refs, context, commentary/contradiction edges, edition comparison | IMPLEMENTED (no embeddings) |
+| `retrieval/` | FTS5 lexical retrieval, exact refs, context, commentary/contradiction edges, edition comparison | IMPLEMENTED (no embeddings in production; evaluation in docs/research/RETRIEVAL_BENCH_V1.md) |
 | `authority/` | Authority graph (no ranking), review states, signed approval | IMPLEMENTED schema; deliberately EMPTY of halachic content |
 | `profiles/` | Declared-only profile, encrypted store, export/erase | IMPLEMENTED (not yet wired to WhatsApp commands) |
 | `minhag/` | Community-specific custom preservation | PROPOSED - needs rabbinic review of taxonomy |
@@ -56,7 +59,15 @@ responder to prove that valid cited answers pass and fabricated ones never do.
 | `audit/` | Tamper-evident hash-chained log, PII-averse | IMPLEMENTED |
 | `config.py` | Required env vars; `$0` budget enforced; secrets masked | IMPLEMENTED |
 | `pipeline/` | Orchestration; every failure -> notice or silence | IMPLEMENTED |
-| `evaluation/` | MyRabbi-Bench V0 engine (389 synthetic cases), gates, baselines, rabbinic format | IMPLEMENTED (engineering only; 0 rabbinic cases) |
+| `evaluation/` | MyRabbi-Bench V0+V1 engine (752 synthetic cases, gates G1-G9), baselines, rabbinic format | IMPLEMENTED (engineering only; 0 rabbinic cases) |
+| `emergency/` | Emergency detection (first step of `handle()`), fixed multilingual notice | IMPLEMENTED (wording UNVERIFIED, B-020) |
+| `reviewed/` | Ed25519 `ReviewerDirectory` (public keys, topic auth, revocation, model identities refused) + versioned append-only `ReviewedAnswerLibrary` (scope-aware) | IMPLEMENTED; **EMPTY of real entries** (B-021) |
+| `graph/` | Torah Intelligence Graph: text-level nodes/edges, structural vs. signed-approved edges | IMPLEMENTED; no halachic content |
+| `authority/policy.py`, `authority/scope.py` | Authority-policy book (names only, signed), `ProfileSnapshot`/`ScopeSpec`/`match_scope` | IMPLEMENTED; no policy data |
+| `research/` | 14-step research engine, modes, local-only optional model draft/critique, non-definitive dossier | IMPLEMENTED |
+| `conversation/` | Onboarding, consent, clarifying questions, commands, session memory, mock-WhatsApp demo | IMPLEMENTED (wording DRAFT, B-022/B-023) |
+| `review/` | Rabbinical review workspace, reviewer CLI, unapproved candidate packages (never in the message path) | IMPLEMENTED; unused by any real rabbi (B-025) |
+| `ops/` | Backup/restore (online backup, manifest, secrets excluded), see docs/SECURITY_OPERATIONS.md | IMPLEMENTED (D-058) |
 
 ## Key design decisions
 See DECISIONS.md (D-001 ...). Highlights: Python + uv + SQLite (no servers); structured
@@ -64,9 +75,9 @@ claims not free text; sealed outbound messages; at-most-once inbound; empty prov
 allowlist until evidence-backed approval.
 
 ## Storage
-SQLite files under `MYRABBI_DATA_DIR` (git-ignored): source store, user store, dedupe, plus
-the JSONL audit log. No external database, no paid infrastructure.
+SQLite files under `MYRABBI_DATA_DIR` (git-ignored): source store, user store, dedupe, replay guard, rate-limit buckets, reviewed library/decision logs, plus
+the JSONL audit log. Backup/restore: `scripts/backup.py`. No external database, no paid infrastructure.
 
 ## Not yet decided
-Hosting (where the process runs 24/7 at $0), real transport, real model providers,
-retrieval/embedding approach for Hebrew/Aramaic. See BLOCKERS.md and ROADMAP.md.
+Hosting (where the process runs 24/7 at $0; measured needs in docs/DEPLOYMENT_PLAN_ZERO_COST.md), real transport, real model providers,
+whether embeddings are adopted for Hebrew/Aramaic retrieval. See BLOCKERS.md and ROADMAP.md.

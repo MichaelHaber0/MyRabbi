@@ -85,14 +85,6 @@
       "retrieval_query": "ref:Mishnah Berakhot 4:1"
     },
     {
-      "ref": "Jerusalem Talmud Berakhot 3:3:5",
-      "version_title": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
-      "language": "en",
-      "license_label": "CC-BY",
-      "text_sha256": "1bc8de4a9cef2efb4aac3c0b5ff4e986888f9e9d008b9bd2041d037e53473555",
-      "retrieval_query": "prayer obligation daily"
-    },
-    {
       "ref": "Mishneh Torah, Prayer and the Priestly Blessing 1:2",
       "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
       "language": "en",
@@ -106,6 +98,14 @@
       "language": "en",
       "license_label": "CC0",
       "text_sha256": "acc0156d5e872b8ca4518f42d11fc6cc15b23fd89f06e1fe0d687bd74c71d8f8",
+      "retrieval_query": "prayer obligation daily"
+    },
+    {
+      "ref": "Mishneh Torah, Prayer and the Priestly Blessing 3:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "27be08cb04f0d24269c3aae5d97b7e2620cab3ae41299045421d8678e3c9a889",
       "retrieval_query": "prayer obligation daily"
     }
   ],

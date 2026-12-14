@@ -85,19 +85,19 @@
       "retrieval_query": "forbidden work Sabbath categories"
     },
     {
-      "ref": "Jerusalem Talmud Shevuot 2:1:12",
-      "version_title": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+      "ref": "Tur HaArokh, Exodus 35:3:1",
+      "version_title": "Tur on the Torah, trans. Eliyahu Munk",
       "language": "en",
       "license_label": "CC-BY",
-      "text_sha256": "1af2484d04bd39dc008929e94c2a2be33c2bab91ba62eb280f642421b7bcf418",
+      "text_sha256": "f67b44d2e99ae83c1fdcce3361e243c139210c65f5c7ae21af30fc2ef34b627a",
       "retrieval_query": "forbidden work Sabbath categories"
     },
     {
-      "ref": "Jerusalem Talmud Sanhedrin 7:11:2",
-      "version_title": "The Jerusalem Talmud, translation and commentary by Heinrich W. Guggenheimer. Berlin, De Gruyter, 1999-2015",
+      "ref": "Bartenura on Mishnah Keritot 3:10:3",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
       "language": "en",
       "license_label": "CC-BY",
-      "text_sha256": "f9a837b1a28e3e25d5c2e8a82e2ee7e0bdac0f740752104d0be79a49f0b1a222",
+      "text_sha256": "08cfca2ec2edd13536e7eb4344f631b55dbc54f7747398dbaa0e528877d53146",
       "retrieval_query": "forbidden work Sabbath categories"
     }
   ],

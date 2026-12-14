@@ -6,8 +6,11 @@ Phases are gated: ChatGPT (chief architect) approves each before the next begins
 ## Phase 1 - Knowledge infrastructure and religious accuracy (ENGINEERING COMPLETE, awaiting review)
 See docs/HANDOFF_PHASE1.md.
 
-## Phase 2 - Proposed (NOT STARTED)
-Ordering is by what unblocks accuracy, not features.
+## Phase 2 - Religious intelligence, authority engine, personalised halacha (ENGINEERING COMPLETE, awaiting review)
+See docs/HANDOFF_PHASE2.md. Religious-content approval is BLOCKED on real rabbinic reviewers (B-021).
+
+## Phase 3 - Proposed (NOT STARTED) - see docs/HANDOFF_PHASE2.md section 17
+(The list below is the original Phase 2 proposal; items already delivered are marked in the handoff.)
 1. **Founder/legal decisions first:** rights review of quoted editions (B-013), CC-BY-SA go/no-go (B-014), WhatsApp path and whether to send the drafted Meta/Photon inquiries (B-015), key-management approach (B-017).
 2. **Rabbinic review workflow:** recruit at least one reviewing rabbi; review the classifier's classes, escalation categories, constitution draft, and the first batch of authority-graph entries; produce the first signed MyRabbi-Bench rabbinic cases (target >= 100 across categories) and the first class-B reviewed answers.
 3. **Corpus gaps:** permissive Hebrew Bavli, Mishneh Torah, Mishnah Berurah (B-008); re-measure with `scripts/coverage_report.py`.
