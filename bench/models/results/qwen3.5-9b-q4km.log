@@ -37,3 +37,4 @@
   js06+schema  456p/215g ttft=13.78 tps=2.5 eos
   ct01         466p/150g ttft=13.751 tps=3.0 eos
   ct01+schema  466p/150g ttft=13.881 tps=2.47 eos
+  ct02         458p/109g ttft=13.471 tps=2.91 eos
