@@ -40,3 +40,4 @@
   ct02         458p/109g ttft=13.471 tps=2.91 eos
   ct02+schema  458p/109g ttft=13.57 tps=2.44 eos
   ct03         453p/62g ttft=13.408 tps=2.89 eos
+  ct03+schema  453p/62g ttft=13.297 tps=2.47 eos
