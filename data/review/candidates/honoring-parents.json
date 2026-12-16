@@ -86,14 +86,6 @@
     },
     {
       "ref": "Mishnah Peah 1:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "ee8529c765152703c7ee8c8bebbf536ab3705037822a8177f2b079c11039cdfc",
-      "retrieval_query": "ref:Mishnah Peah 1:1"
-    },
-    {
-      "ref": "Mishnah Peah 1:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

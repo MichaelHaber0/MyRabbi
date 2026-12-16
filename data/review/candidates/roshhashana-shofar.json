@@ -102,14 +102,6 @@
     },
     {
       "ref": "Mishnah Rosh Hashanah 3:7",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "c0adb17d9b79fe42ff2f6e61335581cba307ba38dd355a54a7692e7328721166",
-      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
-    },
-    {
-      "ref": "Mishnah Rosh Hashanah 3:7",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

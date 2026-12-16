@@ -70,14 +70,6 @@
     },
     {
       "ref": "Mishnah Shabbat 19:5",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "d4c7df41632482dadfe8ded0ce2ae0706d78bf22df20f95a88803776a70f92c9",
-      "retrieval_query": "ref:Mishnah Shabbat 19:5"
-    },
-    {
-      "ref": "Mishnah Shabbat 19:5",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

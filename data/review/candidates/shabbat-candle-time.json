@@ -78,14 +78,6 @@
     },
     {
       "ref": "Mishnah Shabbat 2:7",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "1707f11aaed9bf45db880f865ead6bc81548dd59c564cd7531288eb6c21bcdbc",
-      "retrieval_query": "ref:Mishnah Shabbat 2:7"
-    },
-    {
-      "ref": "Mishnah Shabbat 2:7",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

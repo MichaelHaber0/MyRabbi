@@ -70,14 +70,6 @@
     },
     {
       "ref": "Mishnah Menachot 4:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "43d0ca8b9051b14684d50b86242fa4ca52e96153c3eb0be8b35ebf98c2db5c37",
-      "retrieval_query": "ref:Mishnah Menachot 4:1"
-    },
-    {
-      "ref": "Mishnah Menachot 4:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

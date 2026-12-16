@@ -30,14 +30,6 @@
     },
     {
       "ref": "Mishnah Eruvin 1:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "98af89381541534f0e25b9873fa5ba6ea2159536663880e7a01560472ec4479b",
-      "retrieval_query": "ref:Mishnah Eruvin 1:1"
-    },
-    {
-      "ref": "Mishnah Eruvin 1:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

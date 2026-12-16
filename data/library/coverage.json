@@ -23,8 +23,8 @@
     "public-domain": 5805
   },
   "by_verification": {
-    "RIGHTS_HOLD": 525,
-    "UNVERIFIED": 7653
+    "RIGHTS_HOLD": 2009,
+    "UNVERIFIED": 6169
   },
   "checklist": [
     {
@@ -97,16 +97,16 @@
           "segments": 18521
         },
         "he": {
-          "editions": 125,
-          "segments": 8242
+          "editions": 64,
+          "segments": 4192
         }
       },
-      "editions": 428,
+      "editions": 367,
       "item": "Mishnah (base text)",
       "licenses": {
         "cc-by": 95,
         "cc0": 62,
-        "public-domain": 271
+        "public-domain": 210
       },
       "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
       "works": 63
@@ -538,7 +538,7 @@
     }
   ],
   "editions": 8178,
-  "rights_hold_editions": 525,
+  "rights_hold_editions": 2009,
   "segments": 3128212,
   "segments_by_classification": {
     "commentary": 502945,
@@ -711,7 +711,7 @@
       "work": "Ben Yehoyada on Horayot"
     }
   ],
-  "usable_editions": 7653,
-  "usable_segments": 2926677,
+  "usable_editions": 6169,
+  "usable_segments": 2872491,
   "works": 5711
 }

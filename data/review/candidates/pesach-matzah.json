@@ -78,14 +78,6 @@
     },
     {
       "ref": "Mishnah Pesachim 2:5",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "940c9aa1eb311d5e0531fbbdbb3a171efcba10d8dad5cd6a08bc6f7e4f3a161b",
-      "retrieval_query": "ref:Mishnah Pesachim 2:5"
-    },
-    {
-      "ref": "Mishnah Pesachim 2:5",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

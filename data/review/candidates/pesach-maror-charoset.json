@@ -38,14 +38,6 @@
     },
     {
       "ref": "Mishnah Pesachim 2:6",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "37aae1f2139f3ba98a0178e5c71b028ef6d9c5f3d2b4d677fda64c23d2253fc4",
-      "retrieval_query": "ref:Mishnah Pesachim 2:6"
-    },
-    {
-      "ref": "Mishnah Pesachim 2:6",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
@@ -98,14 +90,6 @@
       "language": "en",
       "license_label": "CC-BY",
       "text_sha256": "64f80f5da517fcbad792aac490434208a20962124408db394c8eca7d0377a644",
-      "retrieval_query": "ref:Mishnah Pesachim 10:3"
-    },
-    {
-      "ref": "Mishnah Pesachim 10:3",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "99245c1bd00bd7bd39ab83e3dfc0c29e90e614ce0105f9a91dce814bcaf322bb",
       "retrieval_query": "ref:Mishnah Pesachim 10:3"
     },
     {

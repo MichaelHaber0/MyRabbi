@@ -22,14 +22,6 @@
     },
     {
       "ref": "Mishnah Bava Metzia 2:7",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "ade93dbf19660ad1851e9ce6b06b2daed8a35555c66990bf85bb4edd3e4116d0",
-      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
-    },
-    {
-      "ref": "Mishnah Bava Metzia 2:7",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

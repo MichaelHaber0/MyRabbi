@@ -22,14 +22,6 @@
     },
     {
       "ref": "Mishnah Bava Metzia 2:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "41c006547d903c3924a5dea015ba19fa491974f40ef362f1db09b9f3650b3343",
-      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
-    },
-    {
-      "ref": "Mishnah Bava Metzia 2:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
@@ -74,14 +66,6 @@
       "language": "en",
       "license_label": "CC-BY",
       "text_sha256": "5a8a3dd40ec84298d6e36bb0056e009bc798a37ca0862d0b09429e108723b427",
-      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
-    },
-    {
-      "ref": "Mishnah Bava Metzia 2:5",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "eebbd15912d1861134451a53a8406a125a256323a3648a1f4a28b9fe5a8106cc",
       "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
     },
     {

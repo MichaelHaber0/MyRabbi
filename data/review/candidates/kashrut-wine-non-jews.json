@@ -46,14 +46,6 @@
     },
     {
       "ref": "Mishnah Avodah Zarah 2:3",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "7882b87152603fc72d4058fcab89265fa37a90f11745a00f50eda2626d5de9aa",
-      "retrieval_query": "ref:Mishnah Avodah Zarah 2:3"
-    },
-    {
-      "ref": "Mishnah Avodah Zarah 2:3",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
@@ -90,14 +82,6 @@
       "language": "en",
       "license_label": "CC-BY",
       "text_sha256": "b4e25bed7755ef4214a80edfae557781781c853dacc7248277d4582fd1fd9cfb",
-      "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
-    },
-    {
-      "ref": "Mishnah Avodah Zarah 2:4",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "6c335ccc258fcb6032f14ae7cd753464c4d32d481379a9a3f638bf1e075dfcff",
       "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
     },
     {

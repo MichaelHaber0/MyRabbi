@@ -38,14 +38,6 @@
     },
     {
       "ref": "Mishnah Rosh Hashanah 1:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "ec9e3058411b17952529174a1037d824faa5ef055a6152ac511a5126153efd93",
-      "retrieval_query": "ref:Mishnah Rosh Hashanah 1:1"
-    },
-    {
-      "ref": "Mishnah Rosh Hashanah 1:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

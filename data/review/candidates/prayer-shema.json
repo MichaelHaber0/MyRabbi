@@ -38,14 +38,6 @@
     },
     {
       "ref": "Mishnah Berakhot 1:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "3013647489a42262b622b6f2b957c98ae64cc0ed495b64ae85a17f0ca8f903f8",
-      "retrieval_query": "ref:Mishnah Berakhot 1:1"
-    },
-    {
-      "ref": "Mishnah Berakhot 1:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

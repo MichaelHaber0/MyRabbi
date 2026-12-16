@@ -38,14 +38,6 @@
     },
     {
       "ref": "Mishnah Yoma 8:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "e9b2dd2b0a7587cdf81cbfbd36dd48bdbee8f24787884d643b439dfe4438c290",
-      "retrieval_query": "ref:Mishnah Yoma 8:1"
-    },
-    {
-      "ref": "Mishnah Yoma 8:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

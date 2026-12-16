@@ -14,14 +14,6 @@
     },
     {
       "ref": "Mishnah Niddah 5:6",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "1272570763d66725db20d977331a91075b2df886fea94618227b95c3c78467de",
-      "retrieval_query": "ref:Mishnah Niddah 5:6"
-    },
-    {
-      "ref": "Mishnah Niddah 5:6",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
@@ -50,14 +42,6 @@
       "language": "en",
       "license_label": "CC-BY",
       "text_sha256": "fc6e7f89cd2fa9172f0876620942aa569be215727af80f4a9fb3c3b384a3b511",
-      "retrieval_query": "ref:Mishnah Niddah 6:11"
-    },
-    {
-      "ref": "Mishnah Niddah 6:11",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "2d6942d6e5586610e06e1de9b31756df570a1efec24864a85c6bbfa4ea500003",
       "retrieval_query": "ref:Mishnah Niddah 6:11"
     },
     {

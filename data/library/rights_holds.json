@@ -72,6 +72,25 @@
         "version_title"
       ],
       "evidence": "COVERAGE_EXPANSION_PHASE2 item 5: de Gruyter 1999-2015 edition/translation labelled CC-BY; Sefaria's announcement names no licence and a de Gruyter open-access Yerushalmi volume was found under CC BY-NC-ND 3.0 (LOW-MED conflict). Precautionary; the publisher's partnership with Sefaria is public, so a lawyer may well clear it."
+    },
+    {
+      "id": "fjms-friedberg",
+      "match": "fjms\\.genizah\\.org",
+      "fields": [
+        "publisher_or_source",
+        "source_url",
+        "version_title"
+      ],
+      "evidence": "LIBRARY_GAPS_PHASE3 D1 (retrieved 2026-12-16): the FJMS portal Terms of Use forbid commercial use and say transcription copyright belongs to its authors; Sefaria labels the Friedberg Edition Public Domain. Applicability of the portal terms to the exported text is UNVERIFIED; the provenance is not clean."
+    },
+    {
+      "id": "beeri-kaufmann",
+      "match": "MishnaCorrectedKaufman",
+      "fields": [
+        "publisher_or_source",
+        "source_url"
+      ],
+      "evidence": "LIBRARY_GAPS_PHASE3 D2 (retrieved 2026-12-16): archive.org metadata for MishnaCorrectedKaufman00WHOLE gives licenseurl CC BY-SA 3.0; Sefaria labels the edition Public Domain. The share-alike collection is blocked."
     }
   ]
 }

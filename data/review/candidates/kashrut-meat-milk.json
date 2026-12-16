@@ -22,14 +22,6 @@
     },
     {
       "ref": "Mishnah Chullin 8:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "3ed73a887c10322b5e196fa5ed766271098080b644a506205d699adce82912d7",
-      "retrieval_query": "ref:Mishnah Chullin 8:1"
-    },
-    {
-      "ref": "Mishnah Chullin 8:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

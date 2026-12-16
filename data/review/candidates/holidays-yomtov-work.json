@@ -46,14 +46,6 @@
     },
     {
       "ref": "Mishnah Beitzah 5:2",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "4f9ff34f1204cd2a7428c71e436b91313d8c798d3f220a2f7409f763cdeeac19",
-      "retrieval_query": "ref:Mishnah Beitzah 5:2"
-    },
-    {
-      "ref": "Mishnah Beitzah 5:2",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

@@ -62,14 +62,6 @@
     },
     {
       "ref": "Mishnah Challah 1:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "3caba705cabdf9a7aebb7fe27c317324d3b3e17b98b5d95b5f825c97842ad2f5",
-      "retrieval_query": "ref:Mishnah Challah 1:1"
-    },
-    {
-      "ref": "Mishnah Challah 1:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
@@ -114,14 +106,6 @@
       "language": "en",
       "license_label": "CC-BY",
       "text_sha256": "0f6b5f886d15e6984c91ea8c7c5d166119a3561c5f760928f72699e451d0f6ef",
-      "retrieval_query": "ref:Mishnah Challah 2:1"
-    },
-    {
-      "ref": "Mishnah Challah 2:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "7d5979a1b493dbb3072ba62115b6402c787e24b50e29595d6f70e9e60165d7b5",
       "retrieval_query": "ref:Mishnah Challah 2:1"
     },
     {

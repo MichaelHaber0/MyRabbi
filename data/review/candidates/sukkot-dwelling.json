@@ -86,14 +86,6 @@
     },
     {
       "ref": "Mishnah Sukkah 2:9",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "b88fd0bdf026c25831e1bbf56cf02970168366958cc9e5cca20d5640fd86bca8",
-      "retrieval_query": "ref:Mishnah Sukkah 2:9"
-    },
-    {
-      "ref": "Mishnah Sukkah 2:9",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

@@ -30,14 +30,6 @@
     },
     {
       "ref": "Mishnah Pesachim 10:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "168a82568b70a6c56444fdb43f38e72737596d5b32860cb9b492c6001cdff036",
-      "retrieval_query": "ref:Mishnah Pesachim 10:1"
-    },
-    {
-      "ref": "Mishnah Pesachim 10:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

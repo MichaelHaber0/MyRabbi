@@ -60,44 +60,44 @@ Anchors requested: 403; found in the corpus: 403; skipped (not found): 0.
 | Id | Topic / area | Question | Evidence | Anchors found |
 |---|---|---|---|---|
 | `chanukah-lights` | holidays / chanukah-purim | What is the mitzvah of lighting Chanukah lights and how many are lit each night? | 6 | 3/3 |
-| `purim-megillah` | holidays / chanukah-purim | What is the mitzvah of reading the Megillah, at night and by day? | 19 | 5/5 |
-| `blessings-bread` | blessings / food-blessings | What is the blessing over bread and what does it cover? | 12 | 2/2 |
-| `blessings-drinks` | blessings / food-blessings | Which blessing is said over water and other drinks that are not wine? | 14 | 4/4 |
-| `blessings-fruit` | blessings / food-blessings | Which blessing is said before eating fruit? | 12 | 2/2 |
-| `blessings-grace-after-meals` | blessings / food-blessings | What is the obligation of Grace after Meals and what are its main parts? | 18 | 6/6 |
-| `blessings-vegetables` | blessings / food-blessings | Which blessing is said before eating vegetables that grow from the ground, and what determines the choice? | 23 | 5/5 |
-| `blessings-wine` | blessings / food-blessings | Which blessing is said over wine or grape juice, and what do the sources say about its scope? | 24 | 6/6 |
-| `roshhashana-shofar` | holidays / high-holidays | What are the sources on the mitzvah of hearing the shofar on Rosh Hashanah? | 19 | 5/5 |
-| `yomkippur-five-afflictions` | holidays / high-holidays | What are the five afflictions (prohibitions) of Yom Kippur according to the sources (this question does not cover illness or other health circumstances)? | 19 | 4/4 |
-| `honoring-parents` | everyday-practice / interpersonal | What does honouring and revering parents include according to the sources? | 16 | 5/5 |
+| `purim-megillah` | holidays / chanukah-purim | What is the mitzvah of reading the Megillah, at night and by day? | 18 | 5/5 |
+| `blessings-bread` | blessings / food-blessings | What is the blessing over bread and what does it cover? | 11 | 2/2 |
+| `blessings-drinks` | blessings / food-blessings | Which blessing is said over water and other drinks that are not wine? | 13 | 4/4 |
+| `blessings-fruit` | blessings / food-blessings | Which blessing is said before eating fruit? | 11 | 2/2 |
+| `blessings-grace-after-meals` | blessings / food-blessings | What is the obligation of Grace after Meals and what are its main parts? | 17 | 6/6 |
+| `blessings-vegetables` | blessings / food-blessings | Which blessing is said before eating vegetables that grow from the ground, and what determines the choice? | 21 | 5/5 |
+| `blessings-wine` | blessings / food-blessings | Which blessing is said over wine or grape juice, and what do the sources say about its scope? | 22 | 6/6 |
+| `roshhashana-shofar` | holidays / high-holidays | What are the sources on the mitzvah of hearing the shofar on Rosh Hashanah? | 18 | 5/5 |
+| `yomkippur-five-afflictions` | holidays / high-holidays | What are the five afflictions (prohibitions) of Yom Kippur according to the sources (this question does not cover illness or other health circumstances)? | 18 | 4/4 |
+| `honoring-parents` | everyday-practice / interpersonal | What does honouring and revering parents include according to the sources? | 15 | 5/5 |
 | `lashon-hara-definition` | everyday-practice / interpersonal | What is lashon hara (derogatory speech) and which sources define it? | 16 | 3/3 |
-| `lost-object-return` | everyday-practice / interpersonal | What are the obligations when a lost object is found? | 20 | 5/5 |
+| `lost-object-return` | everyday-practice / interpersonal | What are the obligations when a lost object is found? | 18 | 5/5 |
 | `tzedakah-obligation` | everyday-practice / interpersonal | What do the sources say about the obligation of tzedakah and who is obligated? | 11 | 4/4 |
-| `kashrut-meat-milk` | kashrut / kashrut | What are the laws on mixing meat and milk? | 12 | 3/3 |
+| `kashrut-meat-milk` | kashrut / kashrut | What are the laws on mixing meat and milk? | 11 | 3/3 |
 | `kashrut-utensils-meat-dairy` | kashrut / kashrut | How do the sources treat separate utensils for meat and dairy? | 8 | 4/4 |
-| `everyday-eating-hands` | everyday-practice / morning-routine | What is the practice of washing hands before a meal? | 12 | 2/2 |
+| `everyday-eating-hands` | everyday-practice / morning-routine | What is the practice of washing hands before a meal? | 11 | 2/2 |
 | `everyday-hands-procedure` | everyday-practice / morning-routine | How is the ritual washing of the hands performed (vessel, water and manner)? | 12 | 5/5 |
 | `everyday-morning-hands` | everyday-practice / morning-routine | What is the practice of washing hands in the morning? | 8 | 2/2 |
 | `visiting-the-sick` | everyday-practice / mourning-family | What do the sources say about the mitzvah of visiting the sick (this question does not concern medical decisions)? | 9 | 2/2 |
-| `holidays-seder` | holidays / pesach | What are the main elements of the Passover seder? | 12 | 2/2 |
-| `pesach-chametz-prohibition` | holidays / pesach | What is the prohibition of chametz on Passover and which grains are included? | 15 | 4/4 |
-| `pesach-matzah` | holidays / pesach | What is the obligation to eat matzah at the Passover seder and in what amount? | 14 | 4/4 |
-| `pesach-search-for-chametz` | holidays / pesach | What is the search for chametz and when is it done? | 15 | 4/4 |
-| `prayer-minyan` | prayer / prayer | What is a minyan (prayer quorum) and which parts of the service require one? | 17 | 4/4 |
-| `prayer-obligation` | prayer / prayer | What are the obligations regarding daily prayer? | 13 | 2/2 |
-| `prayer-shema` | prayer / prayer | What is the obligation to recite the Shema and when does it apply? | 14 | 2/2 |
+| `holidays-seder` | holidays / pesach | What are the main elements of the Passover seder? | 11 | 2/2 |
+| `pesach-chametz-prohibition` | holidays / pesach | What is the prohibition of chametz on Passover and which grains are included? | 14 | 4/4 |
+| `pesach-matzah` | holidays / pesach | What is the obligation to eat matzah at the Passover seder and in what amount? | 13 | 4/4 |
+| `pesach-search-for-chametz` | holidays / pesach | What is the search for chametz and when is it done? | 14 | 4/4 |
+| `prayer-minyan` | prayer / prayer | What is a minyan (prayer quorum) and which parts of the service require one? | 16 | 4/4 |
+| `prayer-obligation` | prayer / prayer | What are the obligations regarding daily prayer? | 12 | 2/2 |
+| `prayer-shema` | prayer / prayer | What is the obligation to recite the Shema and when does it apply? | 13 | 2/2 |
 | `shabbat-candle-blessing` | shabbat / shabbat | What blessing is said when lighting Shabbat candles, and does it come before or after lighting? | 10 | 4/4 |
 | `shabbat-candles` | shabbat / shabbat | What is the practice of lighting candles before Shabbat? | 6 | 2/2 |
 | `shabbat-havdalah` | shabbat / shabbat | What is Havdalah and when is it recited? | 10 | 4/4 |
 | `shabbat-kiddush` | shabbat / shabbat | What is Kiddush and what is its source? | 8 | 4/4 |
 | `tefillin-times` | everyday-practice / tefillin-tzitzit-mezuzah | At what times of the day and week are tefillin worn? | 10 | 4/4 |
-| `tzitzit-obligation` | everyday-practice / tefillin-tzitzit-mezuzah | Which garments require tzitzit, and what do the sources say about the obligation? | 12 | 5/5 |
+| `tzitzit-obligation` | everyday-practice / tefillin-tzitzit-mezuzah | Which garments require tzitzit, and what do the sources say about the obligation? | 11 | 5/5 |
 
 ## P2 candidates
 
 | Id | Topic / area | Question | Evidence | Anchors found |
 |---|---|---|---|---|
-| `brit-milah-timing` | everyday-practice / brit-milah | What do the sources say about the timing of circumcision on the eighth day (this question does not cover health circumstances)? | 15 | 4/4 |
+| `brit-milah-timing` | everyday-practice / brit-milah | What do the sources say about the timing of circumcision on the eighth day (this question does not cover health circumstances)? | 14 | 4/4 |
 | `chanukah-blessings-timing` | holidays / chanukah-purim | What blessings are said at the Chanukah lighting and when are the lights lit? | 6 | 3/3 |
 | `chanukah-placement` | holidays / chanukah-purim | Where are the Chanukah lights placed according to the sources? | 6 | 3/3 |
 | `purim-matanot-laevyonim` | holidays / chanukah-purim | What do the sources say about gifts to the poor (matanot la'evyonim) on Purim? | 7 | 3/3 |
@@ -106,27 +106,27 @@ Anchors requested: 403; found in the corpus: 403; skipped (not found): 0.
 | `nine-days-customs` | holidays / fasts | What do the sources say about the customs of the Nine Days (meat, wine, laundry, building)? | 6 | 3/3 |
 | `three-weeks-customs` | holidays / fasts | What do the sources say about customs of the Three Weeks (music, haircuts, new clothing)? | 6 | 3/3 |
 | `tishabav-restrictions` | holidays / fasts | What are the practices and restrictions of Tisha B'Av according to the sources (this question does not cover illness or other health circumstances)? | 7 | 4/4 |
-| `blessings-after-snacks` | blessings / food-blessings | Which after-blessing is said after eating food that was not part of a bread meal? | 15 | 4/4 |
-| `blessings-general` | blessings / food-blessings | What is the basis for saying blessings before and after enjoyment? | 12 | 2/2 |
-| `blessings-grain-foods` | blessings / food-blessings | Which blessing is said over grain-based foods other than bread, and how are they distinguished from bread? | 15 | 5/5 |
+| `blessings-after-snacks` | blessings / food-blessings | Which after-blessing is said after eating food that was not part of a bread meal? | 14 | 4/4 |
+| `blessings-general` | blessings / food-blessings | What is the basis for saying blessings before and after enjoyment? | 11 | 2/2 |
+| `blessings-grain-foods` | blessings / food-blessings | Which blessing is said over grain-based foods other than bread, and how are they distinguished from bread? | 14 | 5/5 |
 | `blessings-new-fruit` | blessings / food-blessings | When is the blessing Shehecheyanu said on a fruit eaten for the first time in a season? | 6 | 4/4 |
-| `blessings-order-several-foods` | blessings / food-blessings | When several foods are eaten together, how is the order of blessings determined? | 13 | 4/4 |
-| `holidays-new-year` | holidays / high-holidays | What does the tradition say about the days of the year that mark a new year? | 10 | 1/1 |
+| `blessings-order-several-foods` | blessings / food-blessings | When several foods are eaten together, how is the order of blessings determined? | 12 | 4/4 |
+| `holidays-new-year` | holidays / high-holidays | What does the tradition say about the days of the year that mark a new year? | 9 | 1/1 |
 | `interpersonal-forgiveness` | everyday-practice / interpersonal | What do the sources say about asking forgiveness from a person one has wronged? | 13 | 3/3 |
 | `lashon-hara-exceptions` | everyday-practice / interpersonal | In what circumstances do the sources discuss exceptions to the prohibition of derogatory speech? | 20 | 4/4 |
-| `lost-object-signs` | everyday-practice / interpersonal | How do the sources describe identifying the owner of a lost object? | 11 | 4/4 |
+| `lost-object-signs` | everyday-practice / interpersonal | How do the sources describe identifying the owner of a lost object? | 10 | 4/4 |
 | `tzedakah-amount` | everyday-practice / interpersonal | What do the sources say about how much to give to tzedakah, including a tenth or a fifth of income? | 8 | 3/3 |
-| `kashrut-challah-separation` | kashrut / kashrut | What is the separation of challah from dough and when does it apply? | 20 | 5/5 |
+| `kashrut-challah-separation` | kashrut / kashrut | What is the separation of challah from dough and when does it apply? | 18 | 5/5 |
 | `kashrut-eggs-blood` | kashrut / kashrut | What do the sources say about eggs and blood spots? | 6 | 3/3 |
-| `kashrut-fish-signs` | kashrut / kashrut | What are the identifying signs of kosher fish according to the sources? | 10 | 2/2 |
+| `kashrut-fish-signs` | kashrut / kashrut | What are the identifying signs of kosher fish according to the sources? | 9 | 2/2 |
 | `kashrut-kashering` | kashrut / kashrut | What are the source principles for purging and kashering utensils? | 6 | 4/4 |
 | `kashrut-nullification` | kashrut / kashrut | What is the principle of nullification of a forbidden substance in a mixture? | 9 | 4/4 |
 | `kashrut-salting-meat` | kashrut / kashrut | What is the process of salting and soaking meat, and what is its purpose according to the sources? | 7 | 4/4 |
 | `kashrut-tevilat-keilim` | kashrut / kashrut | What is the immersion of newly acquired utensils and which utensils does it cover? | 5 | 3/3 |
 | `kashrut-vegetables-insects` | kashrut / kashrut | What do the sources say about checking vegetables, fruit and grain products for insects? | 6 | 4/4 |
 | `kashrut-waiting` | kashrut / kashrut | How long is waiting between meat and dairy? | 2 | 1/1 |
-| `kashrut-wine-non-jews` | kashrut / kashrut | What do the sources say about wine handled by non-Jews (stam yeinam)? | 18 | 4/4 |
-| `barmitzvah-age` | everyday-practice / life-cycle | At what age do the sources treat a boy as obligated in the commandments, and how is it described? | 14 | 4/4 |
+| `kashrut-wine-non-jews` | kashrut / kashrut | What do the sources say about wine handled by non-Jews (stam yeinam)? | 16 | 4/4 |
+| `barmitzvah-age` | everyday-practice / life-cycle | At what age do the sources treat a boy as obligated in the commandments, and how is it described? | 12 | 4/4 |
 | `morning-asher-yatzar` | everyday-practice / morning-routine | What is the blessing Asher Yatzar and in what circumstances is it said? | 7 | 2/2 |
 | `morning-blessings` | everyday-practice / morning-routine | What are the morning blessings (Birkot HaShachar) and when are they said? | 7 | 2/2 |
 | `morning-torah-blessing` | everyday-practice / morning-routine | What is the blessing recited before Torah study and when is it said? | 9 | 3/3 |
@@ -137,36 +137,36 @@ Anchors requested: 403; found in the corpus: 403; skipped (not found): 0.
 | `omer-count` | holidays / omer-shavuot | What is the counting of the Omer and how is it done? | 7 | 2/2 |
 | `omer-mourning-customs` | holidays / omer-shavuot | What customs of mourning during the Omer period are described in the sources? | 5 | 2/2 |
 | `shavuot-customs` | holidays / omer-shavuot | What do the sources say about the customs of Shavuot? | 7 | 2/2 |
-| `pesach-four-cups` | holidays / pesach | What are the four cups of wine at the seder and what do the sources say about them? | 16 | 4/4 |
-| `pesach-haggadah-telling` | holidays / pesach | What is the obligation to tell the story of the Exodus at the seder? | 12 | 3/3 |
+| `pesach-four-cups` | holidays / pesach | What are the four cups of wine at the seder and what do the sources say about them? | 15 | 4/4 |
+| `pesach-haggadah-telling` | holidays / pesach | What is the obligation to tell the story of the Exodus at the seder? | 11 | 3/3 |
 | `pesach-kashering-kitchen` | holidays / pesach | What are the sources on preparing kitchen utensils and surfaces for Passover? | 4 | 3/3 |
 | `pesach-kitniyot` | holidays / pesach | What do the sources say about legumes and similar foods (kitniyot) on Passover? | 4 | 2/2 |
-| `pesach-maror-charoset` | holidays / pesach | What do the sources say about the maror (bitter herbs) and charoset at the seder? | 22 | 4/4 |
+| `pesach-maror-charoset` | holidays / pesach | What do the sources say about the maror (bitter herbs) and charoset at the seder? | 20 | 4/4 |
 | `pesach-sale-of-chametz` | holidays / pesach | What do the sources say about selling or transferring ownership of chametz before Passover? | 5 | 3/3 |
-| `prayer-afternoon-evening` | prayer / prayer | What are the times of the afternoon and evening prayers? | 12 | 4/4 |
-| `prayer-amidah-structure` | prayer / prayer | What is the structure of the Amidah (Shemoneh Esrei) and what are its main sections? | 16 | 5/5 |
+| `prayer-afternoon-evening` | prayer / prayer | What are the times of the afternoon and evening prayers? | 11 | 4/4 |
+| `prayer-amidah-structure` | prayer / prayer | What is the structure of the Amidah (Shemoneh Esrei) and what are its main sections? | 15 | 5/5 |
 | `prayer-head-covering` | prayer / prayer | What do the sources say about covering the head during prayer and Torah study? | 8 | 3/3 |
 | `prayer-kaddish` | prayer / prayer | What is the Kaddish and in what parts of the service is it recited? | 7 | 2/2 |
-| `prayer-shema-morning` | prayer / prayer | By when may the morning Shema be recited? | 16 | 3/3 |
-| `prayer-times` | prayer / prayer | What are the times for the morning prayer? | 13 | 2/2 |
-| `prayer-torah-reading` | prayer / prayer | On which days is the Torah read in public and how many are called to the reading? | 14 | 4/4 |
+| `prayer-shema-morning` | prayer / prayer | By when may the morning Shema be recited? | 15 | 3/3 |
+| `prayer-times` | prayer / prayer | What are the times for the morning prayer? | 12 | 2/2 |
+| `prayer-torah-reading` | prayer / prayer | On which days is the Torah read in public and how many are called to the reading? | 13 | 4/4 |
 | `prayer-travelers` | prayer / prayer | What is the Wayfarer's Prayer (Tefilat HaDerech) and when is it said? | 5 | 2/2 |
-| `prayer-women` | prayer / prayer | What do the sources say about women's obligation in prayer? | 17 | 4/4 |
-| `shabbat-candle-time` | shabbat / shabbat | At what time are the Shabbat candles lit? | 15 | 4/4 |
-| `shabbat-carrying` | shabbat / shabbat | What are the source concepts behind the prohibition of carrying objects on Shabbat (domains and carrying out)? | 17 | 4/4 |
-| `shabbat-cooking-heating` | shabbat / shabbat | What are the source principles regarding cooking and keeping food warm on Shabbat? | 15 | 5/5 |
+| `prayer-women` | prayer / prayer | What do the sources say about women's obligation in prayer? | 16 | 4/4 |
+| `shabbat-candle-time` | shabbat / shabbat | At what time are the Shabbat candles lit? | 14 | 4/4 |
+| `shabbat-carrying` | shabbat / shabbat | What are the source concepts behind the prohibition of carrying objects on Shabbat (domains and carrying out)? | 16 | 4/4 |
+| `shabbat-cooking-heating` | shabbat / shabbat | What are the source principles regarding cooking and keeping food warm on Shabbat? | 14 | 5/5 |
 | `shabbat-ending-time` | shabbat / shabbat | How is the time at which Shabbat ends determined according to the sources? | 9 | 3/3 |
-| `shabbat-eruv` | shabbat / shabbat | What is an eruv and what sources discuss it? | 12 | 4/4 |
-| `shabbat-fire-electricity` | shabbat / shabbat | Which sources are cited in discussions of kindling and extinguishing fire on Shabbat, and in later discussions of electricity? | 9 | 2/2 |
+| `shabbat-eruv` | shabbat / shabbat | What is an eruv and what sources discuss it? | 11 | 4/4 |
+| `shabbat-fire-electricity` | shabbat / shabbat | Which sources are cited in discussions of kindling and extinguishing fire on Shabbat, and in later discussions of electricity? | 8 | 2/2 |
 | `shabbat-havdalah-elements` | shabbat / shabbat | What are the elements of Havdalah (wine, spices, candle) and what do the sources say about each? | 10 | 4/4 |
 | `shabbat-kiddush-wine-bread` | shabbat / shabbat | Over what, and in what place, is Kiddush recited, and what is used in place of wine? | 6 | 3/3 |
-| `shabbat-melachot` | shabbat / shabbat | What are the categories of work prohibited on Shabbat? | 12 | 2/2 |
+| `shabbat-melachot` | shabbat / shabbat | What are the categories of work prohibited on Shabbat? | 11 | 2/2 |
 | `shabbat-muktzeh` | shabbat / shabbat | What is muktzeh and which sources discuss handling certain items on Shabbat? | 7 | 3/3 |
 | `shabbat-preparation` | shabbat / shabbat | What preparations are made on the eve of Shabbat? | 6 | 2/2 |
 | `shabbat-three-meals` | shabbat / shabbat | What do the sources say about the three Shabbat meals? | 11 | 4/4 |
-| `sukkot-dwelling` | holidays / sukkot | What is the obligation to eat and dwell in the sukkah and who is exempt? | 17 | 5/5 |
-| `sukkot-four-species` | holidays / sukkot | What are the four species taken on Sukkot and what are their basic requirements? | 17 | 5/5 |
-| `sukkot-sukkah-requirements` | holidays / sukkot | What are the basic requirements for a sukkah? | 14 | 4/4 |
+| `sukkot-dwelling` | holidays / sukkot | What is the obligation to eat and dwell in the sukkah and who is exempt? | 16 | 5/5 |
+| `sukkot-four-species` | holidays / sukkot | What are the four species taken on Sukkot and what are their basic requirements? | 16 | 5/5 |
+| `sukkot-sukkah-requirements` | holidays / sukkot | What are the basic requirements for a sukkah? | 13 | 4/4 |
 | `mezuzah-affixing` | everyday-practice / tefillin-tzitzit-mezuzah | What do the sources say about the blessing and the manner of affixing a mezuzah? | 4 | 3/3 |
 | `mezuzah-obligation` | everyday-practice / tefillin-tzitzit-mezuzah | Which doorways require a mezuzah and what do the sources say about its placement? | 7 | 4/4 |
 | `tefillin-order` | everyday-practice / tefillin-tzitzit-mezuzah | What is the order of putting on arm and head tefillin and what blessings are said? | 9 | 4/4 |
@@ -179,16 +179,16 @@ Anchors requested: 403; found in the corpus: 403; skipped (not found): 0.
 | `brit-milah-participants` | everyday-practice / brit-milah | What do the sources say about who performs the circumcision and the roles of the participants? | 6 | 4/4 |
 | `conversion-immersion-court` | everyday-practice / conversion | What do the traditional sources say about the immersion and the court's role in conversion (this question is about the sources only and does not concern any individual)? | 7 | 3/3 |
 | `conversion-sources` | everyday-practice / conversion | Which traditional sources discuss the process of conversion to Judaism (this question is about the sources only and does not concern any individual)? | 7 | 4/4 |
-| `holidays-yomtov-work` | holidays / festivals | How does work on a festival differ from work on Shabbat? | 13 | 2/2 |
+| `holidays-yomtov-work` | holidays / festivals | How does work on a festival differ from work on Shabbat? | 12 | 2/2 |
 | `repentance-basics` | holidays / high-holidays | What do the sources say about repentance (teshuvah) and its components? | 18 | 3/3 |
 | `roshhashana-customs-foods` | holidays / high-holidays | What do the sources say about customary foods and symbolic practices on Rosh Hashanah? | 6 | 2/2 |
 | `bal-tashchit` | everyday-practice / interpersonal | What do the sources say about avoiding needless destruction (bal tashchit)? | 7 | 2/2 |
 | `interpersonal-honest-business` | everyday-practice / interpersonal | What do the sources say about honesty in weights, measures and trade? | 2 | 2/2 |
 | `kashrut-bishul-akum` | kashrut / kashrut | What is the rabbinic prohibition of food cooked by a non-Jew (bishul akum)? | 6 | 2/2 |
 | `kashrut-blood` | kashrut / kashrut | What is the prohibition on eating blood and how is meat treated? | 4 | 1/1 |
-| `kashrut-milk-cheese-supervision` | kashrut / kashrut | What do the sources say about milk and cheese produced without Jewish supervision? | 8 | 2/2 |
+| `kashrut-milk-cheese-supervision` | kashrut / kashrut | What do the sources say about milk and cheese produced without Jewish supervision? | 7 | 2/2 |
 | `kashrut-pat-akum` | kashrut / kashrut | What is the rabbinic prohibition of bread baked by a non-Jew (pat akum)? | 6 | 2/2 |
-| `batmitzvah-age` | everyday-practice / life-cycle | At what age do the sources treat a girl as obligated in the commandments, and how is it described? | 14 | 4/4 |
+| `batmitzvah-age` | everyday-practice / life-cycle | At what age do the sources treat a girl as obligated in the commandments, and how is it described? | 12 | 4/4 |
 | `everyday-rising` | everyday-practice / morning-routine | How does the tradition describe the start of the day? | 4 | 1/1 |
 | `shabbat-honor-delight` | shabbat / shabbat | What do the sources say about honouring and delighting in Shabbat? | 8 | 4/4 |
 

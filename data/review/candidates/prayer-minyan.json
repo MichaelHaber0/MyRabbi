@@ -78,14 +78,6 @@
     },
     {
       "ref": "Mishnah Megillah 4:3",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "a33b05a0ddedddf580284d7d7f10d0bb8038d0547a82eea741d86b2fc2cc2e91",
-      "retrieval_query": "ref:Mishnah Megillah 4:3"
-    },
-    {
-      "ref": "Mishnah Megillah 4:3",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",

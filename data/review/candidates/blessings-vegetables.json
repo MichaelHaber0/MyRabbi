@@ -78,14 +78,6 @@
     },
     {
       "ref": "Mishnah Berakhot 6:1",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "6a751f4b490eda672a3caa3ad9facd88ca9750cd2bae7ffac19f2e074a362bd8",
-      "retrieval_query": "ref:Mishnah Berakhot 6:1"
-    },
-    {
-      "ref": "Mishnah Berakhot 6:1",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
@@ -130,14 +122,6 @@
       "language": "en",
       "license_label": "CC-BY",
       "text_sha256": "d0596416d085809d6c1c18af97d96b6569c1ddf47eea37a0b0b6c993c29bee55",
-      "retrieval_query": "ref:Mishnah Berakhot 6:3"
-    },
-    {
-      "ref": "Mishnah Berakhot 6:3",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "d6989e0306bce0ef2e39deff4cd866d5ac685c422834bd968477dbb8877d3ad9",
       "retrieval_query": "ref:Mishnah Berakhot 6:3"
     },
     {

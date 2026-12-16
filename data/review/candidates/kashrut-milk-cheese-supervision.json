@@ -30,14 +30,6 @@
     },
     {
       "ref": "Mishnah Avodah Zarah 2:5",
-      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
-      "language": "he",
-      "license_label": "PD",
-      "text_sha256": "52e34623a915960f046f1c43b79075f89c2e15220a9095c29ad02d22ac5878fa",
-      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
-    },
-    {
-      "ref": "Mishnah Avodah Zarah 2:5",
       "version_title": "Mishnah, ed. Romm, Vilna 1913",
       "language": "he",
       "license_label": "Public Domain",
