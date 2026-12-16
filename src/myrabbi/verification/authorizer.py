@@ -20,15 +20,23 @@ from __future__ import annotations
 
 import re
 import time
-from collections.abc import Callable, Sequence
+from collections.abc import Callable, Iterable, Sequence
 from enum import StrEnum
 
 from pydantic import BaseModel, ConfigDict
 
-from myrabbi.citations import Citation
 from myrabbi.classification.classes import HUMAN_ONLY, QuestionClass
 from myrabbi.reviewed import LookupOutcome, LookupStatus, ReviewedAnswer, ReviewedAnswerLibrary
 from myrabbi.validation.answer import has_authority_claim
+from myrabbi.validation.dialog import (
+    DIALOG_ALLOWED,
+    TEMPLATES,
+    DialogCategory,
+    DialogError,
+    DialogReply,
+    Slot,
+    render,
+)
 from myrabbi.validation.outbound import DISCLAIMER, NoticeKind, OutboundMessage, Sealer
 from myrabbi.verification.binding import (
     ReplayGuard,
@@ -122,6 +130,7 @@ class OutboundAuthorizer:
         self._library = library
         self._handle = handle
         self._clock = clock
+        self._prompts: frozenset[str] = frozenset()
 
     def notice(self, kind: NoticeKind) -> OutboundMessage:
         return self._sealer.notice(kind)
@@ -129,27 +138,48 @@ class OutboundAuthorizer:
     def emergency_notice(self, lang: str) -> OutboundMessage:
         return self._sealer.emergency_notice(lang)
 
-    def dialog(self, text: str, quotes: Sequence[Citation] = ()) -> OutboundMessage:
-        """Seal system-rendered conversation text. It must not claim rabbinic authority, must be
-        bounded, and may contain a source quotation ONLY if that quotation is a verified span
-        (exists, exact edition, quotable licence) and appears verbatim in the text. Anything
-        in curly quotes that is not a verified quote is refused."""
-        if not text.strip() or len(text) > 3500:
-            raise VerificationBindingError("dialog text empty or too long")
-        if has_authority_claim(text):
-            raise VerificationBindingError("dialog text claims rabbinic authority")
-        allowed: list[str] = []
-        for c in quotes:
+    def register_prompts(self, prompts: Iterable[str]) -> None:
+        """Register clarifying questions the conversation may ask (code-defined fact needs,
+        later rabbi-reviewed). A PROMPT slot is refused unless it is exactly one of these."""
+        self._prompts = self._prompts | frozenset(prompts)
+
+    def dialog(self, reply: DialogReply) -> OutboundMessage:
+        """Seal a TYPED conversation reply (Phase 3). The text is rendered HERE from the trusted
+        template registry; the caller supplies only a template id, bounded slot values and the
+        quotations to verify. There is no way to submit free text, and the categories that carry
+        religious substance (explanations, reviewed answers, emergency notices) cannot be sealed
+        through this method at all.
+        """
+        if not isinstance(reply, DialogReply):
+            raise VerificationBindingError("dialog accepts only a typed DialogReply")
+        tmpl = TEMPLATES.get(reply.template)
+        if tmpl is None:
+            raise VerificationBindingError(f"unknown dialog template {reply.template!r}")
+        if tmpl.category not in DIALOG_ALLOWED:
+            raise VerificationBindingError(
+                f"dialog category {tmpl.category.value!r} cannot be sealed through dialog()"
+            )
+        wants_quote = any(k is Slot.QUOTE for k in tmpl.slots.values())
+        if wants_quote != (tmpl.category is DialogCategory.QUOTATION):
+            raise VerificationBindingError("only quotation templates may carry a quote")
+        if wants_quote and len(reply.quotes) != 1:
+            raise VerificationBindingError("a quotation template needs exactly one verified quote")
+        if not wants_quote and reply.quotes:
+            raise VerificationBindingError("this template cannot carry a quotation")
+        quote: str | None = None
+        for c in reply.quotes:
             res = resolve(self._source, c)
             if res.span is None:
                 raise VerificationBindingError(f"dialog quote failed verification: {res.failure}")
-            allowed.append(c.quote)
-        for q in re.findall(r"“([^”]*)”", text):
-            if q not in allowed:
-                raise VerificationBindingError("dialog contains an unverified quotation")
-        for q in allowed:
-            if q not in text:
-                raise VerificationBindingError("verified quote not present in dialog text")
+            quote = c.quote
+        try:
+            text = render(reply.template, reply.params, quote=quote, trusted_prompts=self._prompts)
+        except DialogError as exc:
+            raise VerificationBindingError(f"dialog reply rejected: {exc}") from exc
+        if not text.strip() or len(text) > 3500:
+            raise VerificationBindingError("dialog text empty or too long")
+        if has_authority_claim(re.sub(r"“[^”]*”", "", text)):
+            raise VerificationBindingError("dialog text claims rabbinic authority")
         return self._sealer.dialog(text)
 
     # ---- decision ---------------------------------------------------------------
@@ -194,12 +224,14 @@ class OutboundAuthorizer:
         report: VerificationReport,
         advisories: Sequence[SignedVerdict],
     ) -> ReleaseDecision:
-        if req.draft.kind == "abstain":
-            return self._deny(ReleaseLevel.ABSTAIN, "C", (), ("DRAFT_ABSTAINED",))
+        # An emergency outranks EVERYTHING, including an abstaining draft (Phase 3): the model's
+        # decision to abstain must never turn emergency guidance into a generic abstention.
         if req.question_class is QuestionClass.MEDICAL_EMERGENCY:
             return self._deny(
                 ReleaseLevel.EMERGENCY, "C", (), ("QUESTION_CLASS:medical-emergency",)
             )
+        if req.draft.kind == "abstain":
+            return self._deny(ReleaseLevel.ABSTAIN, "C", (), ("DRAFT_ABSTAINED",))
         if req.question_class in HUMAN_ONLY:
             return self._deny(
                 ReleaseLevel.ESCALATE, "C", (), (f"QUESTION_CLASS:{req.question_class.value}",)

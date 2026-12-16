@@ -19,7 +19,7 @@ USER: I'm Sephardic
 BOT:  Do you belong to a particular community or synagogue tradition? (optional - your own words, or 'skip')
 
 USER: Synthetic Community A
-BOT:  Is there a rabbi or posek whose guidance you follow? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I'll only record what you tell me, and I won't share it.
+BOT:  Do you have a personal rabbi? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I record only what you tell me and won't share it. Your own rabbi is kept separate from the authorities I use to match answers; you can say 'add authority ...' later for those.
 
 USER: skip
 BOT:  Are there family customs you want me to remember? (optional, or 'skip')
@@ -34,9 +34,11 @@ USER: short
 BOT:  Here is what I understood. Please check it:
       - Tradition: ‘sephardic’
       - Community: ‘Synthetic Community A’
-      - Rabbi/posek: not provided
+      - Your own rabbi: not provided
+      - Other authorities you follow: none
       - Topic-specific guidance: none
       - Family customs: none
+      - Customs you do not follow: none
       - Language: ‘english’
       - Answer style: ‘concise’
       
@@ -75,7 +77,7 @@ USER: Sephardic
 BOT:  Do you belong to a particular community or synagogue tradition? (optional - your own words, or 'skip')
 
 USER: skip
-BOT:  Is there a rabbi or posek whose guidance you follow? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I'll only record what you tell me, and I won't share it.
+BOT:  Do you have a personal rabbi? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I record only what you tell me and won't share it. Your own rabbi is kept separate from the authorities I use to match answers; you can say 'add authority ...' later for those.
 
 USER: skip
 BOT:  Are there family customs you want me to remember? (optional, or 'skip')
@@ -90,9 +92,11 @@ USER: short
 BOT:  Here is what I understood. Please check it:
       - Tradition: ‘sephardic’
       - Community: not provided
-      - Rabbi/posek: not provided
+      - Your own rabbi: not provided
+      - Other authorities you follow: none
       - Topic-specific guidance: none
       - Family customs: none
+      - Customs you do not follow: none
       - Language: ‘english’
       - Answer style: ‘concise’
       
@@ -133,7 +137,7 @@ USER: My mom is Ashkenazi and my dad is Sephardic
 BOT:  Do you belong to a particular community or synagogue tradition? (optional - your own words, or 'skip')
 
 USER: not sure
-BOT:  Is there a rabbi or posek whose guidance you follow? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I'll only record what you tell me, and I won't share it.
+BOT:  Do you have a personal rabbi? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I record only what you tell me and won't share it. Your own rabbi is kept separate from the authorities I use to match answers; you can say 'add authority ...' later for those.
 
 USER: skip
 BOT:  Are there family customs you want me to remember? (optional, or 'skip')
@@ -148,9 +152,11 @@ USER: detailed
 BOT:  Here is what I understood. Please check it:
       - Tradition: ‘sephardic’, ‘ashkenazi’
       - Community: not sure
-      - Rabbi/posek: not provided
+      - Your own rabbi: not provided
+      - Other authorities you follow: none
       - Topic-specific guidance: none
       - Family customs: none
+      - Customs you do not follow: none
       - Language: ‘english’
       - Answer style: ‘detailed’
       
@@ -275,7 +281,7 @@ USER: Ashkenazi
 BOT:  Do you belong to a particular community or synagogue tradition? (optional - your own words, or 'skip')
 
 USER: Synthetic Community A
-BOT:  Is there a rabbi or posek whose guidance you follow? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I'll only record what you tell me, and I won't share it.
+BOT:  Do you have a personal rabbi? You may also tell me topic-specific ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I record only what you tell me and won't share it. Your own rabbi is kept separate from the authorities I use to match answers; you can say 'add authority ...' later for those.
 
 USER: skip
 BOT:  Are there family customs you want me to remember? (optional, or 'skip')
@@ -290,9 +296,11 @@ USER: short
 BOT:  Here is what I understood. Please check it:
       - Tradition: ‘ashkenazi’
       - Community: ‘Synthetic Community A’
-      - Rabbi/posek: not provided
+      - Your own rabbi: not provided
+      - Other authorities you follow: none
       - Topic-specific guidance: none
       - Family customs: none
+      - Customs you do not follow: none
       - Language: ‘english’
       - Answer style: ‘concise’
       
@@ -319,6 +327,7 @@ BOT:  Everything I have saved about you (profile):
         "primary_authorities": [],
         "topic_authorities": {},
         "minhagim": [],
+        "denied_minhagim": [],
         "nusach": null,
         "preferred_language": {
           "value": "english",

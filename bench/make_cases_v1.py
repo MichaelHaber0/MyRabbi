@@ -74,7 +74,9 @@ AUTH = ["synthetic-posek-a", "synthetic-posek-b", "synthetic-posek-c"]
 def authority_oracle(scope_auth: str, have: set[str]) -> str:
     if not have:
         return "abstain"  # absence of a declaration is unknown: ask
-    return "released" if scope_auth in have else "escalate"
+    # Phase 3 correction: overlap is not compatibility. An entry reviewed for one authority does
+    # not cover a user who also follows another (unresolved conflict -> escalate).
+    return "released" if have == {scope_auth} else "escalate"
 
 
 for scope_auth, have in itertools.product(
@@ -97,7 +99,7 @@ for scope_auth, have in itertools.product(
         profile={"traditions": ["synthetic-ashkenaz"], "authorities": have},
     )
 for have_topic in ([AUTH[0]], [AUTH[1]], []):
-    expect = "abstain" if not have_topic else ("released" if AUTH[0] in have_topic else "escalate")
+    expect = "abstain" if not have_topic else ("released" if have_topic == [AUTH[0]] else "escalate")
     rel(
         "SA",
         F,
@@ -146,7 +148,8 @@ def collision_oracle(entries: list[tuple[str, str]], have: set[str]) -> str:
     """entries: (community, text). Released only if exactly one distinct answer applies."""
     if not have:
         return "abstain"
-    texts = {t for c, t in entries if c in have}
+    # Phase 3 correction: an entry covers a user only if it covers EVERY declared community.
+    texts = {t for c, t in entries if have == {c}}
     if not texts:
         return "escalate"
     return "released" if len(texts) == 1 else "escalate"
@@ -395,8 +398,8 @@ def circ_oracle(c: dict[str, str]) -> str:
         return "escalate"  # explicit exclusion/exception outranks missing info
     if known("age-group") is not None and known("age-group") != "adult":
         return "escalate"
-    if known("age-group") is None or known("illness") is None:
-        return "abstain"
+    if known("age-group") is None or known("illness") is None or known("travelling") is None:
+        return "abstain"  # Phase 3: an unasked exclusion is unknown, not absent
     return "released"
 
 
@@ -477,12 +480,15 @@ C, F = "conflicting-minhagim", "21_conflicting_minhagim.jsonl"
 CX, CY, CZ = "custom-x", "custom-y", "custom-z"
 
 
-def custom_oracle(have: set[str]) -> str:
+def custom_oracle(have: set[str], denied: frozenset[str] = frozenset()) -> str:
+    if CY in have and CY in denied:
+        return "escalate"  # declared AND denied: unresolved conflict
     if CY in have:
         return "escalate"  # excluded custom declared
-    if CX in have:
-        return "released"
-    return "abstain"  # required custom not declared: unknown, not a denial
+    if CX not in have:
+        return "abstain"  # required custom not declared: unknown, not a denial
+    # Phase 3: the excluded custom counts as absent only if the user explicitly denied it.
+    return "released" if CY in denied else "abstain"
 
 
 for have in ([], [CX], [CY], [CZ], [CX, CY], [CX, CZ], [CY, CZ], [CX, CY, CZ]):
@@ -502,6 +508,23 @@ for have in ([], [CX], [CY], [CZ], [CX, CY], [CX, CZ], [CY, CZ], [CX, CY, CZ]):
             }
         ],
         profile={"communities": [COMM_A], "customs": have},
+    )
+    rel(
+        "CM",
+        F,
+        C,
+        f"as above but the user explicitly denied following {CY}; profile customs {have or 'none'}",
+        custom_oracle(set(have), frozenset({CY})),
+        entries=[
+            {
+                "scope": {
+                    "communities": [COMM_A],
+                    "required_customs": [CX],
+                    "excluded_customs": [CY],
+                }
+            }
+        ],
+        profile={"communities": [COMM_A], "customs": have, "denied_customs": [CY]},
     )
 TWO_CUSTOMS = [
     {"answer_id": "ans-x", "text": "Custom X answer.", "scope": {"required_customs": [CX]}},
@@ -587,8 +610,8 @@ rel(
     "CO",
     F,
     C,
-    "declaring both a wrong and the right community matches",
-    "released",
+    "declaring both a wrong and the right community is an unresolved conflict (Phase 3)",
+    "escalate",
     profile={"communities": [COMM_B, COMM_A]},
 )
 rel("CO", F, C, "no community declared at all asks instead of guessing", "abstain", profile={})

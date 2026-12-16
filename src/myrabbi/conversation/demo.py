@@ -23,6 +23,7 @@ from myrabbi.authority.scope import ScopeSpec
 from myrabbi.authority.states import ReviewState
 from myrabbi.citations import Citation
 from myrabbi.classification.classifier import RuleClassifier
+from myrabbi.conversation import clarify
 from myrabbi.conversation.consent import ConsentLedger
 from myrabbi.conversation.handler import ConversationHandler, SessionProfileProvider
 from myrabbi.conversation.responder import ResearchResponder
@@ -184,6 +185,7 @@ def build_world(tmp: Path | None = None) -> DemoWorld:
 
     sealer = Sealer()
     stack = build_stack(master_key=b"d" * 32, source=store, sealer=sealer, production=False)
+    stack.authorizer.register_prompts(n.prompt for n in clarify.DRAFT_NEEDS)
     directory = stack.reviewers
     key = ReviewerKey.generate()
     directory.enroll(REVIEWER_ID, key.public_bytes(), topics=frozenset({"*"}), synthetic=True)

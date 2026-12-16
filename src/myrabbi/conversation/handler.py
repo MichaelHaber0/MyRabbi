@@ -16,6 +16,7 @@ from myrabbi.graph import TorahGraph
 from myrabbi.pipeline.processor import Classifier
 from myrabbi.privacy.ids import UserContext
 from myrabbi.privacy.store import UserDataStore
+from myrabbi.profiles import edit
 from myrabbi.profiles.model import Declared, DeclStatus, Profile
 from myrabbi.profiles.store import ProfileStore
 from myrabbi.retrieval.engine import Retriever
@@ -29,19 +30,6 @@ _PRACTICAL = frozenset(
     }
 )
 _GREETINGS = ("hi", "hello", "hey", "start", "shalom", "שלום", "menu", "help", "/start")
-
-HELP = (
-    "I can help you research Torah sources. Try:\n"
-    "- ask a question, or give a reference (e.g. a verse or page)\n"
-    "- 'show source' / 'original Hebrew' / 'explain source'\n"
-    "- 'what does my tradition say' / 'show different opinions'\n"
-    "- 'quiz me on today's learning'\n"
-    "- 'prepare this question for my rabbi'\n"
-    "- 'change preferences' / 'show my profile' / 'export my data'\n"
-    "- 'delete my information' / 'withdraw consent'\n"
-    "I am not a rabbi and I don't give rulings. For a practical decision, ask your rabbi."
-)
-NO_LAST = "Ask me a question or give me a reference first, then I can do that."
 
 
 def _n(t: str) -> str:
@@ -74,12 +62,16 @@ class ConversationHandler:
             had = s.step or s.awaiting
             s.step = s.awaiting = None
             s.pending.clear()
-            return DialogReply("Okay, cancelled. Nothing was saved." if had else HELP)
+            return DialogReply("admin.cancelled" if had else "admin.help")
         if s.awaiting == "delete":
             return self._confirm_delete(ctx, s, text)
         g = self._global_command(ctx, s, n)
         if g is not None:
             return g
+        if not (s.step or s.awaiting):
+            pc = self._profile_command(ctx, s, text)
+            if pc is not None:
+                return pc
         if s.step or s.awaiting in ("confirm", "which-field", "custom"):
             return self._onboard(ctx, s, text)
         if s.awaiting and s.awaiting.startswith("clarify:"):
@@ -94,38 +86,30 @@ class ConversationHandler:
         if n in _GREETINGS and self._profiles.load(ctx) is None:
             return self._start_onboarding(ctx, s)
         if n in _GREETINGS:
-            return DialogReply(HELP)
+            return DialogReply("admin.help")
         return self._question(ctx, s, text)
 
     # ---- global commands --------------------------------------------------------------------
 
     def _global_command(self, ctx: UserContext, s: Session, n: str) -> DialogReply | None:
         if n in ("help", "menu", "commands"):
-            return DialogReply(HELP)
+            return DialogReply("admin.help")
         if n in ("delete my information", "delete my data", "delete my information please"):
             s.awaiting = "delete"
-            return DialogReply(
-                "This will permanently delete your saved profile, your consent record and "
-                "this conversation's memory. Reply YES to delete, or anything else to keep them."
-            )
+            return DialogReply("admin.delete_confirm")
         if n in ("withdraw consent", "i withdraw consent"):
             self._consent.withdraw(ctx, PROFILE_STORAGE)
             self._data.erase_user(ctx)
             self._sessions.drop(ctx)
-            return DialogReply(
-                "Consent withdrawn. I deleted your saved profile and will not store new "
-                "details. You can still ask questions."
-            )
+            return DialogReply("admin.consent_withdrawn")
         if n in ("export my data", "export my information", "download my data"):
-            return DialogReply(
-                "Everything I have saved about you (profile):\n" + self._profiles.export(ctx)
-            )
+            return DialogReply("admin.export", {"data": self._profiles.export(ctx)})
         if n in ("show my profile", "my profile"):
             p = self._profiles.load(ctx)
+            if p is None:
+                return DialogReply("profile.none")
             return DialogReply(
-                onboarding.render_profile(p, confirm=False)
-                if p
-                else "I have no saved profile for you. Say 'change preferences' to set one up."
+                "profile.show", {"lines": onboarding.profile_lines(p, confirm=False)}
             )
         if n in (
             "change preferences",
@@ -136,16 +120,84 @@ class ConversationHandler:
             return self._start_onboarding(ctx, s, change=True)
         return None
 
+    # ---- explicit profile edits (add / remove / replace / clear) ----------------------------------
+
+    _CMD = (
+        (
+            re.compile(r"^(?:my rabbi is|set my rabbi to|change my rabbi to)\s+(?P<a>.+)$", re.I),
+            "rabbi-set",
+        ),
+        (re.compile(r"^(?:remove|clear|delete) my rabbi$", re.I), "rabbi-clear"),
+        (re.compile(r"^(?:add authority|i also follow)\s+(?P<a>.+)$", re.I), "auth-add"),
+        (re.compile(r"^remove authority\s+(?P<a>.+)$", re.I), "auth-remove"),
+        (re.compile(r"^replace authority\s+(?P<a>.+?)\s+with\s+(?P<b>.+)$", re.I), "auth-replace"),
+        (re.compile(r"^clear (?:my )?authorit(?:y|ies)$", re.I), "auth-clear"),
+        (
+            re.compile(r"^for\s+(?P<a>[a-z][a-z \-]{1,30}?),?\s+i follow\s+(?P<b>.+)$", re.I),
+            "topic-set",
+        ),
+        (re.compile(r"^remove (?:my )?authority for\s+(?P<a>.+)$", re.I), "topic-remove"),
+        (re.compile(r"^clear (?:my )?topic authorities$", re.I), "topic-clear"),
+        (re.compile(r"^add custom\s+(?P<a>.+)$", re.I), "custom-add"),
+        (
+            re.compile(r"^(?:i do not|i don't|we do not|we don't) follow\s+(?P<a>.+)$", re.I),
+            "custom-deny",
+        ),
+        (re.compile(r"^remove custom\s+(?P<a>.+)$", re.I), "custom-remove"),
+        (re.compile(r"^replace custom\s+(?P<a>.+?)\s+with\s+(?P<b>.+)$", re.I), "custom-replace"),
+        (re.compile(r"^clear (?:my )?customs$", re.I), "custom-clear"),
+    )
+
+    def _profile_command(self, ctx: UserContext, s: Session, text: str) -> DialogReply | None:
+        stripped = " ".join(text.split()).strip(" .!")
+        for pat, op in self._CMD:
+            m = pat.match(stripped)
+            if m is None:
+                continue
+            p = self._profiles.load(ctx) if self._consent.has(ctx, PROFILE_STORAGE) else None
+            if p is None:
+                return DialogReply("profile.edit_no_profile")
+            a, b = m.groupdict().get("a"), m.groupdict().get("b")
+            try:
+                new = self._apply_edit(p, op, a, b)
+            except edit.ProfileEditError as exc:
+                return DialogReply("profile.edit_refused", {"reason": str(exc)})
+            self._profiles.save(ctx, new)
+            s.pending.clear()
+            return DialogReply(
+                "profile.edit_done", {"lines": onboarding.profile_lines(new, confirm=False)}
+            )
+        return None
+
+    @staticmethod
+    def _apply_edit(p: Profile, op: str, a: str | None, b: str | None) -> Profile:
+        x, y = a or "", b or ""
+        table = {
+            "rabbi-set": lambda: edit.personal_rabbi_set(p, x),
+            "rabbi-clear": lambda: edit.personal_rabbi_clear(p),
+            "auth-add": lambda: edit.authority_add(p, x),
+            "auth-remove": lambda: edit.authority_remove(p, x),
+            "auth-replace": lambda: edit.authority_replace(p, x, y),
+            "auth-clear": lambda: edit.authority_clear(p),
+            "topic-set": lambda: edit.topic_authority_set(p, x, y),
+            "topic-remove": lambda: edit.topic_authority_remove(p, x),
+            "topic-clear": lambda: edit.topic_authorities_clear(p),
+            "custom-add": lambda: edit.custom_add(p, x),
+            "custom-deny": lambda: edit.custom_deny(p, x),
+            "custom-remove": lambda: edit.custom_remove(p, x),
+            "custom-replace": lambda: edit.custom_replace(p, x, y),
+            "custom-clear": lambda: edit.custom_clear(p),
+        }
+        return table[op]()
+
     def _confirm_delete(self, ctx: UserContext, s: Session, text: str) -> DialogReply:
         if onboarding.is_yes(text):
             self._data.erase_user(ctx)
             self._consent.erase(ctx)
             self._sessions.drop(ctx)
-            return DialogReply(
-                "Done. Your profile, consent record and conversation memory are deleted."
-            )
+            return DialogReply("admin.deleted")
         s.awaiting = None
-        return DialogReply("Okay, I kept everything as it was.")
+        return DialogReply("admin.kept")
 
     # ---- onboarding -------------------------------------------------------------------------
 
@@ -158,12 +210,11 @@ class ConversationHandler:
             s.pending["profile"] = existing
             s.awaiting = "which-field"
             return DialogReply(
-                onboarding.render_profile(existing, confirm=False)
-                + "\n\nWhich part would you like to change? (tradition, community, rabbi, "
-                "customs, language, style)"
+                "profile.which_part",
+                {"lines": onboarding.profile_lines(existing, confirm=False)},
             )
         s.step = "consent"
-        return DialogReply(onboarding.CONSENT_PROMPT)
+        return DialogReply("onboarding.consent")
 
     def _onboard(self, ctx: UserContext, s: Session, text: str) -> DialogReply:
         if s.awaiting == "confirm":
@@ -176,15 +227,12 @@ class ConversationHandler:
         if step == "consent":
             if onboarding.is_yes(text):
                 s.step = "tradition"
-                return DialogReply(onboarding.PROMPTS["tradition"])
+                return DialogReply("onboarding.step.tradition")
             s.step = None
-            return DialogReply(
-                "No problem. I won't save anything. You can still ask me questions, and say "
-                "'change preferences' whenever you like."
-            )
+            return DialogReply("onboarding.declined")
         if step not in onboarding.STEPS:
             s.step = None
-            return DialogReply(HELP)
+            return DialogReply("admin.help")
         return self._take_answer(ctx, s, step, text)
 
     def _take_answer(self, ctx: UserContext, s: Session, step: str, text: str) -> DialogReply:
@@ -193,12 +241,10 @@ class ConversationHandler:
             s.awaiting = "custom"
             s.pending["custom"] = (step, parsed.needs_confirm_custom)
             return DialogReply(
-                f"I didn't recognise that. Shall I record your wording exactly as: "
-                f"{onboarding._safe(parsed.needs_confirm_custom)} ? Reply YES to record it as written, "
-                "or NO to answer again."
+                "onboarding.custom_confirm", {"wording": parsed.needs_confirm_custom}
             )
         if step == "style" and not parsed.values and not parsed.skipped:
-            return DialogReply("Please say 'short' or 'detailed' (or 'skip').")
+            return DialogReply("onboarding.style_retry")
         self._store(s, step, parsed.values, extra)
         return self._advance(ctx, s)
 
@@ -243,7 +289,7 @@ class ConversationHandler:
         i = onboarding.STEPS.index(s.step or "tradition")
         if i + 1 < len(onboarding.STEPS):
             s.step = onboarding.STEPS[i + 1]
-            return DialogReply(onboarding.PROMPTS[s.step])
+            return DialogReply(f"onboarding.step.{s.step}")
         return self._show_confirmation(ctx, s)
 
     def _build_profile(self, ctx: UserContext, s: Session) -> Profile:
@@ -257,12 +303,9 @@ class ConversationHandler:
         if "community" in pend:
             upd["community"] = pend["community"]
         if "rabbi" in pend:
+            # REPLACES the personal rabbi. It is never copied into the general authorities
+            # (Phase 3): the old rabbi cannot linger anywhere and the new one cannot authorise.
             upd["personal_rabbi"] = pend["rabbi"]
-            ps = list(base.primary_authorities)
-            r = pend["rabbi"]
-            if isinstance(r, Declared) and r.status is DeclStatus.DECLARED and r not in ps:
-                ps.append(r)
-            upd["primary_authorities"] = tuple(ps)
         if "customs" in pend:
             upd["minhagim"] = pend["customs"]
         if "language" in pend:
@@ -279,7 +322,10 @@ class ConversationHandler:
         s.step = None
         s.awaiting = "confirm"
         s.pending["built"] = self._build_profile(ctx, s)
-        return DialogReply(onboarding.render_profile(s.pending["built"]))  # type: ignore[arg-type]
+        return DialogReply(
+            "profile.confirm",
+            {"lines": onboarding.profile_lines(s.pending["built"])},  # type: ignore[arg-type]
+        )
 
     def _confirm_profile(self, ctx: UserContext, s: Session, text: str) -> DialogReply:
         if onboarding.is_yes(text):
@@ -288,25 +334,18 @@ class ConversationHandler:
             self._profiles.save(ctx, p)
             s.awaiting = None
             s.pending.clear()
-            return DialogReply(
-                "Saved. I'll use this only to tailor what I show you. Say 'show my profile', "
-                "'change preferences', 'export my data' or 'delete my information' any time."
-            )
+            return DialogReply("profile.saved")
         s.awaiting = "which-field"
-        return DialogReply(
-            "Which part should I change? (tradition, community, rabbi, customs, language, style)"
-        )
+        return DialogReply("profile.which_field")
 
     def _pick_field(self, s: Session, text: str) -> DialogReply:
         f = next((v for k, v in onboarding.FIELD_ALIASES.items() if k in _n(text)), None)
         if f is None:
-            return DialogReply(
-                "Please name the part: tradition, community, rabbi, customs, language or style."
-            )
+            return DialogReply("profile.pick_retry")
         s.awaiting = None
         s.step = f if f in onboarding.STEPS else "tradition"
         s.pending["single"] = True
-        return DialogReply(onboarding.PROMPTS[s.step])
+        return DialogReply(f"onboarding.step.{s.step}")
 
     def _custom_answer(self, ctx: UserContext, s: Session, text: str) -> DialogReply:
         pend = s.pending.pop("custom")
@@ -317,7 +356,7 @@ class ConversationHandler:
             self._store(s, step, (d,), {})
             s.step = step
             return self._advance(ctx, s)
-        return DialogReply(onboarding.PROMPTS[step])
+        return DialogReply(f"onboarding.step.{step}")
 
     # ---- questions + clarification ------------------------------------------------------------
 
@@ -334,10 +373,7 @@ class ConversationHandler:
         if s.intent == "unknown" and s.last_topic is None:
             s.awaiting = "intent"
             s.pending["q"] = text
-            return DialogReply(
-                "Is this about a real situation you are facing now, or are you learning about "
-                "it in general? (real / learning)"
-            )
+            return DialogReply("clarify.intent")
         return self._plan_next(s, text)
 
     def _plan_next(self, s: Session, text: str) -> DialogReply | Reroute:
@@ -346,14 +382,10 @@ class ConversationHandler:
             s.awaiting = f"clarify:{plan.need.key}"
             s.pending["q"] = text
             s.asked.append(plan.need.key)
-            return DialogReply(plan.need.prompt)
+            return DialogReply("clarify.ask", {"prompt": plan.need.prompt})
         if plan.status is clarify.PlanStatus.HAND_TO_RABBI:
             s.awaiting = None
-            return DialogReply(
-                "I can't be sure about the details this depends on, and I won't guess. "
-                "A rabbi should answer this. Say 'prepare this question for my rabbi' and I'll "
-                "write up a short summary you can send."
-            )
+            return DialogReply("clarify.hand_to_rabbi")
         s.awaiting = None
         return Reroute(text)
 
@@ -382,32 +414,24 @@ class ConversationHandler:
     ) -> DialogReply | Reroute | None:
         if n in ("show source", "show the source", "source", "show context"):
             if not s.last_refs:
-                return DialogReply(NO_LAST)
+                return DialogReply("admin.no_last")
             s.keep_refs = True
             return Reroute(s.last_refs[0][0])
         if n in ("original hebrew", "show original hebrew", "show the original hebrew", "hebrew"):
             if not s.last_refs:
-                return DialogReply(NO_LAST)
+                return DialogReply("admin.no_last")
             s.prefer_hebrew = True
             s.keep_refs = True
             return Reroute(s.last_refs[0][0])
         if n in ("explain source", "explain the source", "explain", "explain this"):
-            return DialogReply(
-                "I can't explain what a source means: a made-up explanation could be wrong in "
-                "ways I can't check. I can show the source in full (say 'show source'), show the "
-                "original Hebrew, list catalogued commentaries ('commentaries'), show recorded "
-                "differing opinions, or prepare the question for your rabbi."
-            )
+            return DialogReply("admin.explain_source")
         if n in ("commentaries", "show commentaries", "commentary"):
             return self._commentaries(s)
         if n in ("what does my tradition say", "what does my tradition say?", "my tradition"):
             if s.last_question is None:
-                return DialogReply(NO_LAST)
+                return DialogReply("admin.no_last")
             if self._profiles.load(ctx) is None:
-                return DialogReply(
-                    "I don't have your tradition saved. Say 'change preferences' to tell me. "
-                    "Even then I only share what a rabbi has reviewed for your community."
-                )
+                return DialogReply("profile.none")
             return Reroute(s.last_question)
         if n in ("show different opinions", "different opinions", "show opinions"):
             return self._opinions(s)
@@ -419,21 +443,19 @@ class ConversationHandler:
 
     def _commentaries(self, s: Session) -> DialogReply:
         if not s.last_refs:
-            return DialogReply(NO_LAST)
+            return DialogReply("admin.no_last")
         out: list[str] = []
         for ref, _vt in s.last_refs[:4]:
             others = [o for o, k in self._r.related(ref) if k == "commentary"]
             if others:
                 out.append(f"{ref}: " + ", ".join(others[:6]))
         if not out:
-            return DialogReply(
-                "No commentary is catalogued for these texts in my library (that doesn't mean none exists)."
-            )
-        return DialogReply("Catalogued commentary (references only):\n" + "\n".join(out))
+            return DialogReply("catalog.no_commentary")
+        return DialogReply("catalog.commentary", {"lines": tuple(out)})
 
     def _opinions(self, s: Session) -> DialogReply:
         if not s.last_refs:
-            return DialogReply(NO_LAST)
+            return DialogReply("admin.no_last")
         lines: list[str] = []
         if self._graph is not None:
             for ref, _vt in s.last_refs[:4]:
@@ -443,14 +465,8 @@ class ConversationHandler:
                             f"- {ref} {kind.replace('_', ' ')} {other.removeprefix('ref:')} [{state}]"
                         )
         if not lines:
-            return DialogReply(
-                "I have no recorded differing opinions for these texts. That does NOT mean there "
-                "are none - my records are incomplete. A rabbi can tell you more."
-            )
-        return DialogReply(
-            "Recorded relationships (not verified rulings unless marked RABBINIC_APPROVED):\n"
-            + "\n".join(lines)
-        )
+            return DialogReply("catalog.no_opinions")
+        return DialogReply("catalog.relationships", {"lines": tuple(lines)})
 
     def _quiz(self, s: Session) -> DialogReply:
         opts: list[str] = []
@@ -463,18 +479,15 @@ class ConversationHandler:
             if ref not in opts:
                 opts.append(ref)
         if frag is None or len(opts) < 2:
-            return DialogReply(
-                "I need a question with at least two passages first. Ask me something, then say "
-                "'quiz me on today's learning'."
-            )
+            return DialogReply("admin.quiz_need_two")
         opts = opts[:3]
         order = sorted(opts, key=lambda o: hashlib.sha256((frag[2] + o).encode()).hexdigest())
         letter = "ABC"[order.index(frag[0])]
         s.awaiting, s.quiz_answer = "quiz", letter
-        body = "\n".join(f"{'ABC'[i]}) {o}" for i, o in enumerate(order))
+        body = tuple(f"{'ABC'[i]}) {o}" for i, o in enumerate(order))
         return DialogReply(
-            f"Quick check - which passage begins with: “{frag[2]}” ?\n{body}\nReply A, B or C. "
-            "(This only tests recall of what we looked at.)",
+            "quiz.question",
+            {"options": body},
             quotes=(Citation(ref=frag[0], version_title=frag[1], quote=frag[2]),),
         )
 
@@ -484,12 +497,12 @@ class ConversationHandler:
         right = s.quiz_answer
         s.quiz_answer = None
         if ans == right:
-            return DialogReply("Correct.")
-        return DialogReply(f"Not quite - the answer was {right}. Say 'show source' to re-read it.")
+            return DialogReply("admin.quiz_correct")
+        return DialogReply("admin.quiz_wrong", {"letter": right or "?"})
 
     def _rabbi_brief(self, ctx: UserContext, s: Session) -> DialogReply:
         if s.last_question is None:
-            return DialogReply(NO_LAST)
+            return DialogReply("admin.no_last")
         p = self._profiles.load(ctx) if self._consent.has(ctx, PROFILE_STORAGE) else None
         decl: list[str] = []
         if p is not None:
@@ -509,7 +522,7 @@ class ConversationHandler:
             f"Sources the research tool located (unverified relevance): {refs}",
             "Note: MyRabbi is a research tool. It gave no ruling.",
         ]
-        return DialogReply("\n".join(lines))
+        return DialogReply("admin.rabbi_brief", {"lines": tuple(lines)})
 
 
 class SessionProfileProvider:

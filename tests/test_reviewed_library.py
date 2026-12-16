@@ -178,10 +178,17 @@ def test_topic_specific_authority_overrides_the_general_one_for_that_topic(
 
 def test_wrong_community_and_excluded_custom_do_not_match() -> None:
     sp = scope(communities=frozenset({"synthetic-community-x"}), excluded_customs=frozenset({"c1"}))
-    p_ok = prof(communities=frozenset({"synthetic-community-x"}))
+    # Phase 3: an excluded custom is "absent" only if the user explicitly denied it; before, a
+    # custom nobody asked about counted as absent (see tests/test_phase3_scope.py).
+    p_ok = prof(communities=frozenset({"synthetic-community-x"}), denied_customs=frozenset({"c1"}))
     assert (
         match_scope(sp, p_ok, policy_version=PINS.authority_policy_version).status
         is ScopeStatus.MATCH
+    )
+    p_unasked = prof(communities=frozenset({"synthetic-community-x"}))
+    assert (
+        match_scope(sp, p_unasked, policy_version=PINS.authority_policy_version).status
+        is ScopeStatus.INSUFFICIENT_PROFILE
     )
     p_bad = prof(communities=frozenset({"synthetic-community-y"}))
     assert (

@@ -55,7 +55,10 @@ _NOTICE_TEXT: dict[NoticeKind, str] = {
         "Please wait a minute and try again."
     ),
     NoticeKind.ERROR: (
-        "Something went wrong on my side, so I'm not answering. Please try again later."
+        "Something went wrong on my side, so I'm not answering. Please try again later. "
+        "If this is an emergency or someone's life or health may be at risk, do not wait for "
+        "me: contact your local emergency services (US/Canada 911, EU 112, UK 999, Israel 101) "
+        "or a medical professional now."
     ),
 }
 

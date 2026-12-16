@@ -19,7 +19,7 @@ from typing import Protocol
 from myrabbi.audit import AuditEvent, AuditLog
 from myrabbi.classification.classes import QuestionClass
 from myrabbi.constitution import load_constitution, screen_user_text
-from myrabbi.emergency import EmergencyDetection, detect_emergency
+from myrabbi.emergency import EmergencyDetection, detect_emergency, guess_language
 from myrabbi.errors import FailClosedError
 from myrabbi.pipeline.replies import DialogReply, Reroute
 from myrabbi.privacy import UserContext, UserIdHasher
@@ -135,15 +135,18 @@ class MessageProcessor:
     def _notice(self, message_id: str, recipient: str, kind: NoticeKind) -> None:
         self._send(message_id, recipient, self._authorizer.notice(kind))
 
-    def _handle_emergency(self, inbound: InboundMessage, det: EmergencyDetection) -> Outcome:
+    def _handle_emergency(
+        self, inbound: InboundMessage, det: EmergencyDetection, *, claimed: bool = False
+    ) -> Outcome:
         """Send the fixed emergency notice. Every bookkeeping step is best-effort: no failure of
         the constitution, dedupe store, audit log, profile store, model or library may stop it."""
         sender, mid = inbound.sender_id, inbound.provider_message_id
-        try:
-            if not self._deduper.claim(mid):
-                return Outcome.DUPLICATE  # an earlier delivery of this message was handled
-        except Exception:  # noqa: S110 - dedupe is best-effort for emergencies
-            pass
+        if not claimed:
+            try:
+                if not self._deduper.claim(mid):
+                    return Outcome.DUPLICATE  # an earlier delivery of this message was handled
+            except Exception:  # noqa: S110 - dedupe is best-effort for emergencies
+                pass
         with contextlib.suppress(Exception):
             ctx = self._hasher.context_for(sender)
             self._audit.append(
@@ -163,14 +166,30 @@ class MessageProcessor:
             self._deduper.complete(mid)
         return Outcome.EMERGENCY
 
+    def _emergency_first(self, text: str) -> EmergencyDetection | None:
+        """Both lines of emergency defence run BEFORE dedupe, rate limiting, the injection screen,
+        the constitution load, any profile/model use or any storage (Phase 3). Each line is
+        exception-safe on its own: a crash in one never disables the other, and an exception in
+        both falls through to the generic path whose failure notice carries safety guidance."""
+        try:
+            det = detect_emergency(text)
+        except Exception:  # detector bug: the classifier line must still get its chance
+            det = None
+        if det is not None:
+            return det
+        try:
+            qclass, _refs = self._classifier.classify(text)
+        except Exception:  # model/classifier crash: the generic path will fail closed
+            return None
+        if qclass is QuestionClass.MEDICAL_EMERGENCY:
+            return EmergencyDetection(lang=guess_language(text), rule="second-line:classifier")
+        return None
+
     def handle(self, inbound: InboundMessage) -> Outcome:
         sender = inbound.sender_id
         mid = inbound.provider_message_id
         try:
-            try:
-                det = detect_emergency(inbound.text)
-            except Exception:  # detector bug: continue; classifier/authorizer are the 2nd line
-                det = None
+            det = self._emergency_first(inbound.text)
             if det is not None:
                 return self._handle_emergency(inbound, det)
             load_constitution()  # C12: re-verify the pinned constitution before acting
@@ -213,12 +232,19 @@ class MessageProcessor:
                 reply = self._conversation.handle(ctx, text)
                 if isinstance(reply, DialogReply):
                     self._audit.append(
-                        AuditEvent(kind="outbound", user_hash=ctx.user_id, outcome="dialog")
+                        AuditEvent(
+                            kind="outbound",
+                            user_hash=ctx.user_id,
+                            outcome="dialog",
+                            detail={"template": reply.template},
+                        )
                     )
-                    self._send(mid, sender, self._authorizer.dialog(reply.text, reply.quotes))
+                    self._send(mid, sender, self._authorizer.dialog(reply))
                     return Outcome.DIALOG
                 if isinstance(reply, Reroute):
                     text = reply.text  # system-generated text, re-enters the verified path
+                elif reply is not None:  # anything else (e.g. untyped text) is refused, fail closed
+                    raise FailClosedError("conversation returned an untyped reply")
 
             qclass, refs = self._classifier.classify(text)
             draft = self._responder.respond(ctx, text)
@@ -233,6 +259,13 @@ class MessageProcessor:
             )
             report = self._verifier.verify(request)
             decision = self._authorizer.authorize(request, report)
+            if decision.level is ReleaseLevel.EMERGENCY:
+                # third line: the authorizer itself decided it is an emergency
+                return self._handle_emergency(
+                    inbound,
+                    EmergencyDetection(lang=guess_language(text), rule="third-line:auth"),
+                    claimed=True,
+                )
             self._audit.append(
                 AuditEvent(
                     kind="outbound",

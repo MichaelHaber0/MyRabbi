@@ -47,9 +47,13 @@ class Profile(BaseModel):
     primary_authorities: tuple[Declared, ...] = ()
     topic_authorities: dict[str, Declared] = Field(default_factory=dict)
     minhagim: tuple[Declared, ...] = ()
+    denied_minhagim: tuple[Declared, ...] = ()  # customs the user said they do NOT follow
     nusach: Declared | None = None
     preferred_language: Declared | None = None
-    personal_rabbi: Declared | None = None  # sensitive; never sent to any model
+    # The user's OWN rabbi. Sensitive, never sent to any model, and deliberately NOT a general
+    # authority: it is never part of ``primary_authorities`` and never reaches the snapshot, so it
+    # cannot authorise a reviewed answer (Phase 3).
+    personal_rabbi: Declared | None = None
     relevant_location: Declared | None = None  # only if the user volunteers it
     learning_preferences: tuple[Declared, ...] = ()
     answer_style: Declared | None = None  # "concise" | "detailed" (presentation only)
@@ -82,6 +86,7 @@ class Profile(BaseModel):
                 topic: ids((d,)) for topic, d in self.topic_authorities.items() if ids((d,))
             },
             customs=ids(self.minhagim),
+            denied_customs=ids(self.denied_minhagim),
         )
 
     def with_update(self, **fields: Declared | tuple[Declared, ...] | None) -> Profile:

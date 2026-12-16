@@ -11,6 +11,7 @@ import re
 from dataclasses import dataclass
 
 from myrabbi.profiles.model import Declared, DeclStatus, Profile, slug
+from myrabbi.validation.dialog import STEP_PROMPTS
 
 _TRADITIONS: dict[str, tuple[str, ...]] = {
     "sephardic": ("sephardi", "sephardic", "sefaradi", "ספרדי", "ספרדית"),
@@ -135,37 +136,10 @@ def topic_preference(text: str) -> tuple[str, Declared] | None:
     return (topic, Declared(value=who)) if who and topic else None
 
 
-PROMPTS: dict[str, str] = {
-    "tradition": (
-        "Which tradition or background do you identify with? For example Sephardic, "
-        "Ashkenazi, Syrian, Moroccan, Iraqi, Yemenite, Chabad - or tell me in your own words. "
-        "If your family is mixed, name each one. You can also say 'not sure' or 'skip'."
-    ),
-    "community": (
-        "Do you belong to a particular community or synagogue tradition? (optional - your own "
-        "words, or 'skip')"
-    ),
-    "rabbi": (
-        "Is there a rabbi or posek whose guidance you follow? You may also tell me topic-specific "
-        "ones, like 'For Shabbat I follow ...'. (optional, or 'skip'). I'll only record what "
-        "you tell me, and I won't share it."
-    ),
-    "customs": ("Are there family customs you want me to remember? (optional, or 'skip')"),
-    "language": "Which language would you like me to use? (for example English or Hebrew)",
-    "style": "Would you like short answers or more detailed ones?",
-}
-
-CONSENT_PROMPT = (
-    "Welcome to MyRabbi - a research assistant for Torah sources, not a rabbi. To tailor what "
-    "I show you, I can save a few details you choose to tell me (tradition, community, "
-    "preferred rabbi, customs, language, answer style). They stay private to you, are stored "
-    "encrypted, are never used to guess your beliefs, and you can see, change, export or delete "
-    "them any time ('change preferences', 'delete my information').\n\n"
-    "May I save your profile? Reply YES to begin, or NO to continue without saving anything."
-)
+PROMPTS: dict[str, str] = STEP_PROMPTS  # canonical texts live in the trusted template registry
 
 
-def render_profile(p: Profile, *, confirm: bool = True) -> str:
+def profile_lines(p: Profile, *, confirm: bool = True) -> tuple[str, ...]:
     def v(d: Declared | None) -> str:
         if d is None:
             return "not provided"
@@ -178,9 +152,12 @@ def render_profile(p: Profile, *, confirm: bool = True) -> str:
         "Here is what I understood. Please check it:" if confirm else "Your saved profile:",
         f"- Tradition: {t}",
         f"- Community: {v(p.community)}",
-        f"- Rabbi/posek: {v(p.personal_rabbi)}",
+        f"- Your own rabbi: {v(p.personal_rabbi)}",
+        "- Other authorities you follow: "
+        + (", ".join(v(d) for d in p.primary_authorities) or "none"),
         f"- Topic-specific guidance: {topics}",
         "- Family customs: " + (", ".join(v(d) for d in p.minhagim) or "none"),
+        "- Customs you do not follow: " + (", ".join(v(d) for d in p.denied_minhagim) or "none"),
         f"- Language: {v(p.preferred_language)}",
         f"- Answer style: {v(p.answer_style)}",
     ]
@@ -190,7 +167,7 @@ def render_profile(p: Profile, *, confirm: bool = True) -> str:
             "I record only what you said; I don't assume anything else. Reply YES to save, or "
             "NO to change something.",
         ]
-    return "\n".join(lines)
+    return tuple(lines)
 
 
 def _safe(s: str) -> str:

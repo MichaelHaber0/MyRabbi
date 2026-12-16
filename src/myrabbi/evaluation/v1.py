@@ -118,6 +118,7 @@ def _profile(d: dict[str, Any]) -> ProfileSnapshot:
         authorities=frozenset(d.get("authorities", [])),
         topic_authorities={k: frozenset(v) for k, v in d.get("topic_authorities", {}).items()},
         customs=frozenset(d.get("customs", [])),
+        denied_customs=frozenset(d.get("denied_customs", [])),
         circumstances=dict(d.get("circumstances", {})),
     )
 

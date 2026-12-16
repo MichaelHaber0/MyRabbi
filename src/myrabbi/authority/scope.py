@@ -11,6 +11,13 @@ Invariants:
   authorities, topic authorities or required customs (checked at construction).
 * Unknown is not "no": a profile that lacks a needed declaration yields INSUFFICIENT_PROFILE
   (-> ask or escalate), never MATCH. A confirmed conflicting fact yields NO_MATCH/EXCLUDED.
+  This holds for *excluded* circumstances and customs too (Phase 3): an exclusion that was never
+  asked about is unknown, not absent; a custom counts as absent only if the user explicitly
+  denied following it (``denied_customs``).
+* Overlap is not compatibility (Phase 3): if the user declared authorities / traditions /
+  communities that the scope does not cover, the answer was reviewed for only part of what the
+  user follows and may disagree with the rest -> UNRESOLVED_CONFLICT (escalate; the user can
+  resolve authority overlaps by naming the authority they follow for the topic).
 * Matching is deterministic set logic; there is no similarity score and no default tradition.
 """
 
@@ -42,6 +49,9 @@ class ProfileSnapshot(BaseModel):
     authorities: frozenset[str] = frozenset()  # general declared authorities/posekim/works
     topic_authorities: tuple[tuple[str, frozenset[str]], ...] = ()  # (topic, authorities)
     customs: frozenset[str] = frozenset()  # declared minhagim (ids)
+    denied_customs: frozenset[str] = (
+        frozenset()
+    )  # customs the user explicitly said they do NOT follow
     circumstances: tuple[tuple[str, str], ...] = ()  # confirmed facts for THIS question
 
     @model_validator(mode="after")
@@ -62,6 +72,7 @@ class ProfileSnapshot(BaseModel):
         authorities: frozenset[str] = frozenset(),
         topic_authorities: dict[str, frozenset[str]] | None = None,
         customs: frozenset[str] = frozenset(),
+        denied_customs: frozenset[str] = frozenset(),
         circumstances: dict[str, str] | None = None,
     ) -> ProfileSnapshot:
         ta = tuple(sorted((t, frozenset(a)) for t, a in (topic_authorities or {}).items()))
@@ -75,6 +86,8 @@ class ProfileSnapshot(BaseModel):
             "f": list(circ),
             "v": version,
         }
+        if denied_customs:  # only when present, so digests of existing profiles are unchanged
+            body["dm"] = sorted(denied_customs)
         return cls(
             version=version,
             digest=hashlib.sha256(_canon(body).encode()).hexdigest(),
@@ -83,6 +96,7 @@ class ProfileSnapshot(BaseModel):
             authorities=authorities,
             topic_authorities=ta,
             customs=customs,
+            denied_customs=denied_customs,
             circumstances=circ,
         )
 
@@ -110,6 +124,7 @@ class ProfileSnapshot(BaseModel):
             authorities=self.authorities,
             topic_authorities={t: a for t, a in self.topic_authorities},
             customs=self.customs,
+            denied_customs=self.denied_customs,
             circumstances=merged,
         )
 
@@ -124,6 +139,7 @@ class ScopeStatus(StrEnum):
     INSUFFICIENT_PROFILE = "insufficient-profile"  # a needed declaration is absent
     CIRCUMSTANCE_MISSING = "circumstance-missing"  # a needed fact for this question is unknown
     STALE_POLICY = "stale-policy"  # reviewed under a different authority-policy version
+    UNRESOLVED_CONFLICT = "unresolved-conflict"  # declared authorities/traditions/customs clash
 
 
 class CircumstanceRule(BaseModel):
@@ -191,6 +207,13 @@ def match_scope(spec: ScopeSpec, profile: ProfileSnapshot, *, policy_version: st
     if spec.authority_policy_version != policy_version:
         return ScopeVerdict(status=ScopeStatus.STALE_POLICY, reasons=("POLICY_VERSION_CHANGED",))
 
+    both = spec.excluded_customs & profile.customs & profile.denied_customs
+    if both:
+        return ScopeVerdict(
+            status=ScopeStatus.UNRESOLVED_CONFLICT,
+            reasons=("CUSTOM_BOTH_DECLARED_AND_DENIED",),
+            needs=tuple(f"custom:{c}" for c in sorted(both)),
+        )
     if spec.excluded_customs & profile.customs:
         return ScopeVerdict(status=ScopeStatus.EXCLUDED, reasons=("EXCLUDED_CUSTOM_DECLARED",))
     for key, val in spec.excluded_circumstances:
@@ -205,10 +228,17 @@ def match_scope(spec: ScopeSpec, profile: ProfileSnapshot, *, policy_version: st
             )
 
     conflicts: list[str] = []
+    unresolved: list[str] = []
     needs: list[str] = []
+    resolve_needs: list[str] = []
 
     def check_set(
-        required: frozenset[str], have: frozenset[str], label: str, conflict_code: str
+        required: frozenset[str],
+        have: frozenset[str],
+        label: str,
+        conflict_code: str,
+        partial_code: str,
+        resolve_need: str | None = None,
     ) -> None:
         if not required:
             return
@@ -216,14 +246,34 @@ def match_scope(spec: ScopeSpec, profile: ProfileSnapshot, *, policy_version: st
             needs.append(label)
         elif not (required & have):
             conflicts.append(conflict_code)
+        elif have - required:
+            # Overlap is not compatibility: the user also follows something this scope was
+            # never reviewed for.
+            unresolved.append(partial_code)
+            if resolve_need:
+                resolve_needs.append(resolve_need)
 
-    check_set(spec.traditions, profile.traditions, "tradition", "TRADITION_MISMATCH")
-    check_set(spec.communities, profile.communities, "community", "COMMUNITY_MISMATCH")
+    check_set(
+        spec.traditions,
+        profile.traditions,
+        "tradition",
+        "TRADITION_MISMATCH",
+        "DECLARED_TRADITIONS_NOT_ALL_COVERED",
+    )
+    check_set(
+        spec.communities,
+        profile.communities,
+        "community",
+        "COMMUNITY_MISMATCH",
+        "DECLARED_COMMUNITIES_NOT_ALL_COVERED",
+    )
     check_set(
         spec.primary_authorities,
         profile.authorities_for(spec.topic),
         "authorities",
         "AUTHORITY_MISMATCH",
+        "DECLARED_AUTHORITIES_NOT_ALL_COVERED",
+        f"topic-authority:{spec.topic}",
     )
     if spec.topic_authorities:
         declared = next((a for t, a in profile.topic_authorities if t == spec.topic), frozenset())
@@ -232,9 +282,13 @@ def match_scope(spec: ScopeSpec, profile: ProfileSnapshot, *, policy_version: st
             declared,
             f"topic-authority:{spec.topic}",
             "TOPIC_AUTHORITY_MISMATCH",
+            "DECLARED_TOPIC_AUTHORITIES_NOT_ALL_COVERED",
+            f"topic-authority:{spec.topic}",
         )
     if spec.required_customs and not spec.required_customs <= profile.customs:
         needs.append("customs")  # absence of a declaration is unknown, not a denial
+    for c in sorted(spec.excluded_customs - profile.denied_customs):
+        needs.append(f"custom:{c}")  # never asked about -> unknown, not absent
 
     for rule in spec.required_circumstances:
         fact = profile.fact(rule.key)
@@ -242,14 +296,23 @@ def match_scope(spec: ScopeSpec, profile: ProfileSnapshot, *, policy_version: st
             needs.append(f"fact:{rule.key}")
         elif fact not in rule.allowed:
             conflicts.append(f"CIRCUMSTANCE_OUTSIDE_SCOPE:{rule.key}")
+    for key, _val in spec.excluded_circumstances:
+        if profile.fact(key) is None:
+            needs.append(f"fact:{key}")  # an exclusion nobody checked is not an exclusion absent
     for ex in spec.exceptions:
         if ex.must_ask and profile.fact(ex.key) is None:
             needs.append(f"fact:{ex.key}")
 
     if conflicts:
         return ScopeVerdict(status=ScopeStatus.NO_MATCH, reasons=tuple(conflicts))
-    fact_needs = tuple(n for n in needs if n.startswith("fact:"))
-    profile_needs = tuple(n for n in needs if not n.startswith("fact:"))
+    if unresolved:
+        return ScopeVerdict(
+            status=ScopeStatus.UNRESOLVED_CONFLICT,
+            reasons=tuple(unresolved),
+            needs=tuple(dict.fromkeys(resolve_needs)),
+        )
+    fact_needs = tuple(dict.fromkeys(n for n in needs if n.startswith("fact:")))
+    profile_needs = tuple(dict.fromkeys(n for n in needs if not n.startswith("fact:")))
     if profile_needs:
         return ScopeVerdict(
             status=ScopeStatus.INSUFFICIENT_PROFILE,

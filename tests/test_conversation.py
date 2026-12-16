@@ -379,15 +379,16 @@ def test_injection_in_an_onboarding_answer_is_refused_not_stored(w: DemoWorld) -
     )  # nothing saved yet; and the injection was never stored
 
 
-def test_dialog_sealer_refuses_unverified_quotes_and_authority_claims(w: DemoWorld) -> None:
+def test_dialog_sealer_accepts_only_typed_replies(w: DemoWorld) -> None:
+    """Phase 3: replaces the Phase 2 string-based check (see tests/test_phase3_dialog.py)."""
+    from myrabbi.validation.dialog import DialogReply
+
     auth = w.processor._authorizer
-    with pytest.raises(VerificationBindingError, match="unverified quotation"):
-        auth.dialog("Look: “made up text”")
-    with pytest.raises(VerificationBindingError, match="authority"):
-        auth.dialog("As your rabbi, I rule that this is fine")
     with pytest.raises(VerificationBindingError):
-        auth.dialog("")
-    assert auth.dialog("plain text without quotes").kind == "notice"
+        auth.dialog("As your rabbi, I rule that this is fine")  # type: ignore[arg-type]
+    with pytest.raises(VerificationBindingError):
+        auth.dialog("plain text without quotes")  # type: ignore[arg-type]
+    assert auth.dialog(DialogReply("admin.help")).kind == "notice"
 
 
 def test_no_user_text_or_profile_values_in_audit_log(w: DemoWorld) -> None:

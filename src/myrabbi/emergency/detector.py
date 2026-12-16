@@ -252,6 +252,25 @@ class EmergencyDetection:
     rule: str  # "strong:<lang>" or "weak" - never the user's text
 
 
+_SCRIPTS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("he", re.compile("[א-ת]")),
+    ("ar", re.compile("[؀-ۿ]")),
+    ("ru", re.compile("[Ѐ-ӿ]")),
+)
+
+
+def guess_language(text: str) -> str:
+    """Script-based language guess for choosing which fixed notice to send. Deterministic,
+    never raises; Latin-script text is "en" (the English text is included in every notice)."""
+    try:
+        for lang, pat in _SCRIPTS:
+            if pat.search(text):
+                return lang
+    except Exception:  # noqa: S110 - the notice language must never be a reason not to send it
+        pass
+    return "en"
+
+
 def detect_emergency(text: str) -> EmergencyDetection | None:
     """Return a detection or None. Never raises on odd input; callers still wrap defensively."""
     forms = _forms(text)
