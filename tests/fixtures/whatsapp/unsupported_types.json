@@ -1,0 +1,113 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "102290129340398",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550783881",
+              "phone_number_id": "106540352242922"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Synthetic User"
+                },
+                "wa_id": "16505551234"
+              }
+            ],
+            "messages": [
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_IMG",
+                "timestamp": "1749416383",
+                "type": "image",
+                "image": {
+                  "id": "media-1",
+                  "caption": "IMAGE CAPTION MUST NOT BE READ"
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_AUD",
+                "timestamp": "1749416383",
+                "type": "audio",
+                "audio": {
+                  "id": "media-2",
+                  "voice": true
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_LOC",
+                "timestamp": "1749416383",
+                "type": "location",
+                "location": {
+                  "latitude": 1.0,
+                  "longitude": 2.0,
+                  "name": "LOCATION NAME"
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_REA",
+                "timestamp": "1749416383",
+                "type": "reaction",
+                "reaction": {
+                  "message_id": "wamid.X",
+                  "emoji": "x"
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_BTN",
+                "timestamp": "1749416383",
+                "type": "button",
+                "button": {
+                  "text": "BUTTON TEXT MUST NOT BE READ",
+                  "payload": "p"
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_INT",
+                "timestamp": "1749416383",
+                "type": "interactive",
+                "interactive": {
+                  "type": "button_reply",
+                  "button_reply": {
+                    "id": "1",
+                    "title": "INTERACTIVE TITLE"
+                  }
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_SYS",
+                "timestamp": "1749416383",
+                "type": "system",
+                "system": {
+                  "body": "SYSTEM BODY",
+                  "type": "user_changed_number"
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_U_NEW",
+                "timestamp": "1749416383",
+                "type": "hologram",
+                "hologram": {
+                  "x": 1
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}
