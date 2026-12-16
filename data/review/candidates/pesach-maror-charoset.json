@@ -1,0 +1,181 @@
+{
+  "candidate_id": "pesach-maror-charoset",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about the maror (bitter herbs) and charoset at the seder?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "406e407c81efc1dbf31073ec9551ac0ebf0be0a085851175378a04d871300bb9",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "37b5e6fdc7fa28355144dcbbff890d66ee4dd330aa5378cfe4c6201f4745fc4e",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "dd9bba2998f2d4ede3390de039056187e51b8c2bc0e5a640e8fc7c2aaa4d25a9",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "6c0151bc97efabfa0b2786c996ff188d88452f27e487534a3c0aad3ebf52db51",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d785313e9a49a95f4feec75ccc6b8397f9d6908c397ccde9db9a48fca84290dd",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "aa212a94a931ee50923548ac61e28cc0481a2a061ef84310606f7cf0c1b5ecb0",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "67ebf605b3b521d284b401a4b52921ea356fe286c3b7516eb5000ce59f551334",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:6",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "df03776a1c3f979c3f3da209fe89e86c57c4e2e561aa4572e659071023c85716",
+      "retrieval_query": "ref:Mishnah Pesachim 2:6"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "4ea76c833c1c9c2c0f700e3653593c262c1bd020ae642462f466cbf56f751c4d",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "eb5728e2a67662032df2538c7017c2adf41dffa13a52eb45fbc0e7f34c9b6dc6",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "64f80f5da517fcbad792aac490434208a20962124408db394c8eca7d0377a644",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f75bd3bfc52d44731df64ef0fb01628c4f48c373c501cd7e5fb09a56d3443b28",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "38ae612534f6ab1e1440aed0f98aaa7b66dfd34c253987c4adc9d506b1fe4d8c",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "dde8bccd63f20643a56386578a77bb61d07849ad0a3533cb9272e3284da6eb87",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:3",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b5e9a2b1cdc66c9db7e3f559f00b7383d55309e248ecdc0ce04fa92e4ecbb726",
+      "retrieval_query": "ref:Mishnah Pesachim 10:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 473:4",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a6af047b377a9cd605fbc141fb2dcec6eaee0e6f5a39f5f54d943a96638baedf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 473:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 473:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b88260bca8a76ff18489484ddb5fa590eabd2403b90ea17fe9a7e4009c0e8fdd",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 473:4"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 7:12",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "6e46d7b9f60403ee1dbf119f24c04a6025320d4839b39531e08f1d1c81fbd076",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 7:12"
+    },
+    {
+      "ref": "Ben Ish Hai, Halachot 1st Year, Tzav 32:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "687d414cfdc8972eeb47a913ea8c7d0bd61da27db31e09ca1bdbb30139f2e9e6",
+      "retrieval_query": "bitter herbs maror charoset seder"
+    },
+    {
+      "ref": "Naftali Seva Ratzon on Pesach Haggadah, Magid, We Were Slaves in Egypt 2:1",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "05c5090e1ca471c42180836306cde561b3262e36cd1a9e19373f1ad021ee1b60",
+      "retrieval_query": "bitter herbs maror charoset seder"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the vegetable used",
+    "specify this circumstance: the amount",
+    "specify this circumstance: the community's recipe and order"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

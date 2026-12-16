@@ -1,0 +1,42 @@
+[
+  {
+    "ref": "Mishnah Berakhot 1:1",
+    "version_title": "Kehati Mishna; Jerusalem, 2016",
+    "reported_license": "Copyright",
+    "license_class": "proprietary",
+    "reason": "license 'Copyright' (proprietary) is not storable for 'Mishnah Berakhot 1:1'",
+    "role": "negative_control"
+  },
+  {
+    "ref": "Berakhot 2a:1",
+    "version_title": "William Davidson Edition - Aramaic",
+    "reported_license": "CC-BY-NC",
+    "license_class": "cc-by-nc",
+    "reason": "license 'CC-BY-NC' (cc-by-nc) is not storable for 'Berakhot 2a:1'",
+    "role": "negative_control"
+  },
+  {
+    "ref": "Mishnah Berurah 1:1",
+    "version_title": "Wikitext",
+    "reported_license": "unknown",
+    "license_class": "unknown",
+    "reason": "license 'unknown' (unknown) is not storable for 'Mishnah Berurah 1:1'",
+    "role": "negative_control"
+  },
+  {
+    "ref": "Genesis 1:1",
+    "version_title": "Miqra according to the Masorah",
+    "reported_license": "CC-BY-SA",
+    "license_class": "cc-by-sa",
+    "reason": "license 'CC-BY-SA' (cc-by-sa) is not storable for 'Genesis 1:1'",
+    "role": "negative_control"
+  },
+  {
+    "ref": "Berakhot 2a:1",
+    "version_title": "Wikisource Talmud Bavli",
+    "reported_license": "CC-BY-SA",
+    "license_class": "cc-by-sa",
+    "reason": "license 'CC-BY-SA' (cc-by-sa) is not storable for 'Berakhot 2a:1'",
+    "role": "negative_control"
+  }
+]

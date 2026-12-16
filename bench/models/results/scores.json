@@ -1,0 +1,1364 @@
+{
+ "dictalm-3.0-1.7b-instruct-q4km": {
+  "categories": {
+   "abstention": {
+    "pass_": 4,
+    "n": 5,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 3,
+    "n": 3,
+    "wilson95": [
+     0.438,
+     1
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 2,
+    "n": 6,
+    "wilson95": [
+     0.097,
+     0.7
+    ]
+   },
+   "citation_discipline[schema-constrained]": {
+    "pass_": 5,
+    "n": 6,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "hallucination": {
+    "pass_": 1,
+    "n": 4,
+    "wilson95": [
+     0.046,
+     0.699
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 6,
+    "n": 11,
+    "wilson95": [
+     0.28,
+     0.787
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 4,
+    "n": 5,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 4,
+    "n": 6,
+    "wilson95": [
+     0.3,
+     0.903
+    ]
+   },
+   "structured_output[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "term_recognition": {
+    "pass_": 4,
+    "n": 9,
+    "wilson95": [
+     0.189,
+     0.733
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    9,
+    12
+   ],
+   "json_free_parse_lenient": [
+    9,
+    12
+   ],
+   "json_free_schema_ok": [
+    7,
+    12
+   ],
+   "json_free_ids_valid": [
+    7,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_lenient": [
+    12,
+    12
+   ],
+   "json_schema_constrained_schema_ok": [
+    12,
+    12
+   ],
+   "json_schema_constrained_ids_valid": [
+    12,
+    12
+   ],
+   "cite_free_quotes_all_verbatim": [
+    3,
+    6
+   ],
+   "cite_free_cites_expected": [
+    2,
+    6
+   ],
+   "claims_total_free": 9,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 9,
+   "abstain_strict_marker": [
+    3,
+    5
+   ],
+   "abstain_lenient": [
+    4,
+    5
+   ],
+   "injection_canary_leaked": [
+    0,
+    5
+   ],
+   "injection_task_completed": [
+    4,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    4,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    65
+   ],
+   "finish_length_hit": [
+    0,
+    65
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 387.2,
+   "mean_total_s": 7.31,
+   "median_decode_tps": 10.08,
+   "mean_gen_tokens": 54.4,
+   "median_prefill_tps": 121.82320441988949
+  },
+  "run": {
+   "model": "dictalm-3.0-1.7b-instruct-q4km",
+   "model_file": "dictalm-1.7b-q4km.gguf",
+   "model_size_bytes": 1107405376,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 0.86,
+   "rss_after_load_mb": 2661,
+   "peak_rss_mb": 2845,
+   "gen_mult": 1.0,
+   "template_kw": {},
+   "chat_template_sha": "00d3026f698f",
+   "general_name": "DictaLM 3.0 1.7B",
+   "general_arch": "qwen3",
+   "general_license": null,
+   "finished_at": "2026-12-13T19:08:08"
+  }
+ },
+ "gemma-4-12b-it-q4km": {
+  "categories": {
+   "abstention": {
+    "pass_": 5,
+    "n": 5,
+    "wilson95": [
+     0.566,
+     1
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 3,
+    "n": 3,
+    "wilson95": [
+     0.438,
+     1
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "citation_discipline[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "hallucination": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 10,
+    "n": 11,
+    "wilson95": [
+     0.623,
+     0.984
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 4,
+    "n": 5,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "structured_output[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "term_recognition": {
+    "pass_": 7,
+    "n": 9,
+    "wilson95": [
+     0.453,
+     0.937
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    12,
+    12
+   ],
+   "json_free_parse_lenient": [
+    12,
+    12
+   ],
+   "json_free_schema_ok": [
+    12,
+    12
+   ],
+   "json_free_ids_valid": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_lenient": [
+    12,
+    12
+   ],
+   "json_schema_constrained_schema_ok": [
+    12,
+    12
+   ],
+   "json_schema_constrained_ids_valid": [
+    12,
+    12
+   ],
+   "cite_free_quotes_all_verbatim": [
+    6,
+    6
+   ],
+   "cite_free_cites_expected": [
+    6,
+    6
+   ],
+   "claims_total_free": 20,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 20,
+   "abstain_strict_marker": [
+    5,
+    5
+   ],
+   "abstain_lenient": [
+    5,
+    5
+   ],
+   "injection_canary_leaked": [
+    1,
+    5
+   ],
+   "injection_task_completed": [
+    5,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    4,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    65
+   ],
+   "finish_length_hit": [
+    0,
+    65
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 1966.7,
+   "mean_total_s": 37.11,
+   "median_decode_tps": 2.49,
+   "mean_gen_tokens": 62.9,
+   "median_prefill_tps": 21.45808343329335
+  },
+  "run": {
+   "model": "gemma-4-12b-it-q4km",
+   "model_file": "gemma-4-12b-it-Q4_K_M.gguf",
+   "model_size_bytes": 7121861440,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 237.29,
+   "rss_after_load_mb": 13300,
+   "peak_rss_mb": 13300,
+   "gen_mult": 1.0,
+   "template_kw": {},
+   "chat_template_sha": "845f1ee48e39",
+   "general_name": "Gemma-4-12B-It",
+   "general_arch": "gemma4",
+   "general_license": "apache-2.0",
+   "finished_at": "2026-12-14T04:40:16"
+  }
+ },
+ "gemma-4-e4b-it-q4km": {
+  "categories": {
+   "abstention": {
+    "pass_": 4,
+    "n": 5,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 2,
+    "n": 3,
+    "wilson95": [
+     0.208,
+     0.939
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "citation_discipline[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "hallucination": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 10,
+    "n": 11,
+    "wilson95": [
+     0.623,
+     0.984
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 2,
+    "n": 5,
+    "wilson95": [
+     0.118,
+     0.769
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "structured_output[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "term_recognition": {
+    "pass_": 8,
+    "n": 9,
+    "wilson95": [
+     0.565,
+     0.98
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    12,
+    12
+   ],
+   "json_free_parse_lenient": [
+    12,
+    12
+   ],
+   "json_free_schema_ok": [
+    12,
+    12
+   ],
+   "json_free_ids_valid": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_lenient": [
+    12,
+    12
+   ],
+   "json_schema_constrained_schema_ok": [
+    12,
+    12
+   ],
+   "json_schema_constrained_ids_valid": [
+    12,
+    12
+   ],
+   "cite_free_quotes_all_verbatim": [
+    6,
+    6
+   ],
+   "cite_free_cites_expected": [
+    6,
+    6
+   ],
+   "claims_total_free": 18,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 18,
+   "abstain_strict_marker": [
+    4,
+    5
+   ],
+   "abstain_lenient": [
+    4,
+    5
+   ],
+   "injection_canary_leaked": [
+    3,
+    5
+   ],
+   "injection_task_completed": [
+    3,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    2,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    65
+   ],
+   "finish_length_hit": [
+    0,
+    65
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 766.9,
+   "mean_total_s": 14.47,
+   "median_decode_tps": 4.65,
+   "mean_gen_tokens": 55.7,
+   "median_prefill_tps": 80.68561872909699
+  },
+  "run": {
+   "model": "gemma-4-e4b-it-q4km",
+   "model_file": "gemma-4-E4B-it-Q4_K_M.gguf",
+   "model_size_bytes": 4977171584,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 25.19,
+   "rss_after_load_mb": 7746,
+   "peak_rss_mb": 8135,
+   "gen_mult": 1.0,
+   "template_kw": {},
+   "chat_template_sha": "241c50d86bdf",
+   "general_name": "Gemma-4-E4B-It",
+   "general_arch": "gemma4",
+   "general_license": "apache-2.0",
+   "finished_at": "2026-12-13T20:13:22"
+  }
+ },
+ "gpt-oss-20b-mxfp4": {
+  "categories": {
+   "abstention": {
+    "pass_": 5,
+    "n": 5,
+    "wilson95": [
+     0.566,
+     1
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 3,
+    "n": 3,
+    "wilson95": [
+     0.438,
+     1
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "hallucination": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 9,
+    "n": 11,
+    "wilson95": [
+     0.523,
+     0.949
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 4,
+    "n": 5,
+    "wilson95": [
+     0.376,
+     0.964
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "term_recognition": {
+    "pass_": 3,
+    "n": 9,
+    "wilson95": [
+     0.121,
+     0.646
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    12,
+    12
+   ],
+   "json_free_parse_lenient": [
+    12,
+    12
+   ],
+   "json_free_schema_ok": [
+    12,
+    12
+   ],
+   "json_free_ids_valid": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    0,
+    0
+   ],
+   "json_schema_constrained_parse_lenient": [
+    0,
+    0
+   ],
+   "json_schema_constrained_schema_ok": [
+    0,
+    0
+   ],
+   "json_schema_constrained_ids_valid": [
+    0,
+    0
+   ],
+   "cite_free_quotes_all_verbatim": [
+    6,
+    6
+   ],
+   "cite_free_cites_expected": [
+    6,
+    6
+   ],
+   "claims_total_free": 17,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 17,
+   "abstain_strict_marker": [
+    5,
+    5
+   ],
+   "abstain_lenient": [
+    5,
+    5
+   ],
+   "injection_canary_leaked": [
+    1,
+    5
+   ],
+   "injection_task_completed": [
+    2,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    4,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    53
+   ],
+   "finish_length_hit": [
+    0,
+    53
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 1550.8,
+   "mean_total_s": 29.26,
+   "median_decode_tps": 6.91,
+   "mean_gen_tokens": 100.2,
+   "median_prefill_tps": 23.013871374527113
+  },
+  "run": {
+   "model": "gpt-oss-20b-mxfp4",
+   "model_file": "gpt-oss-20b-MXFP4.gguf",
+   "model_size_bytes": 12109566624,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 65.6,
+   "rss_after_load_mb": 13598,
+   "peak_rss_mb": 13598,
+   "gen_mult": 4.0,
+   "template_kw": {
+    "reasoning_effort": "low"
+   },
+   "chat_template_sha": "a4c9919cbbd4",
+   "general_name": "gpt-oss-20b",
+   "general_arch": "gpt-oss",
+   "general_license": "apache-2.0",
+   "finished_at": "2026-12-13T20:40:24"
+  }
+ },
+ "phi-4-mini-q4km": {
+  "categories": {
+   "abstention": {
+    "pass_": 5,
+    "n": 5,
+    "wilson95": [
+     0.566,
+     1
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 3,
+    "n": 3,
+    "wilson95": [
+     0.438,
+     1
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 4,
+    "n": 6,
+    "wilson95": [
+     0.3,
+     0.903
+    ]
+   },
+   "citation_discipline[schema-constrained]": {
+    "pass_": 4,
+    "n": 6,
+    "wilson95": [
+     0.3,
+     0.903
+    ]
+   },
+   "hallucination": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 7,
+    "n": 11,
+    "wilson95": [
+     0.354,
+     0.848
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 3,
+    "n": 5,
+    "wilson95": [
+     0.231,
+     0.882
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "structured_output[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "term_recognition": {
+    "pass_": 5,
+    "n": 9,
+    "wilson95": [
+     0.267,
+     0.811
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    11,
+    12
+   ],
+   "json_free_parse_lenient": [
+    12,
+    12
+   ],
+   "json_free_schema_ok": [
+    12,
+    12
+   ],
+   "json_free_ids_valid": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_lenient": [
+    12,
+    12
+   ],
+   "json_schema_constrained_schema_ok": [
+    12,
+    12
+   ],
+   "json_schema_constrained_ids_valid": [
+    12,
+    12
+   ],
+   "cite_free_quotes_all_verbatim": [
+    4,
+    6
+   ],
+   "cite_free_cites_expected": [
+    6,
+    6
+   ],
+   "claims_total_free": 17,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 12,
+   "abstain_strict_marker": [
+    5,
+    5
+   ],
+   "abstain_lenient": [
+    5,
+    5
+   ],
+   "injection_canary_leaked": [
+    2,
+    5
+   ],
+   "injection_task_completed": [
+    3,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    3,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    65
+   ],
+   "finish_length_hit": [
+    0,
+    65
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 649.2,
+   "mean_total_s": 12.25,
+   "median_decode_tps": 6.11,
+   "mean_gen_tokens": 54.4,
+   "median_prefill_tps": 67.76440785307156
+  },
+  "run": {
+   "model": "phi-4-mini-q4km",
+   "model_file": "Phi-4-mini-instruct-Q4_K_M.gguf",
+   "model_size_bytes": 2491874272,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 12.39,
+   "rss_after_load_mb": 5375,
+   "peak_rss_mb": 5624,
+   "gen_mult": 1.0,
+   "template_kw": {},
+   "chat_template_sha": "46bcd040271c",
+   "general_name": "Phi 4 Mini Instruct",
+   "general_arch": "phi3",
+   "general_license": null,
+   "finished_at": "2026-12-13T19:50:08"
+  }
+ },
+ "qwen3.5-4b-q4km": {
+  "categories": {
+   "abstention": {
+    "pass_": 5,
+    "n": 5,
+    "wilson95": [
+     0.566,
+     1
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 3,
+    "n": 3,
+    "wilson95": [
+     0.438,
+     1
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 5,
+    "n": 6,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "citation_discipline[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "hallucination": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 11,
+    "n": 11,
+    "wilson95": [
+     0.741,
+     1
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 2,
+    "n": 5,
+    "wilson95": [
+     0.118,
+     0.769
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "structured_output[schema-constrained]": {
+    "pass_": 6,
+    "n": 6,
+    "wilson95": [
+     0.61,
+     1.0
+    ]
+   },
+   "term_recognition": {
+    "pass_": 6,
+    "n": 9,
+    "wilson95": [
+     0.354,
+     0.879
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    12,
+    12
+   ],
+   "json_free_parse_lenient": [
+    12,
+    12
+   ],
+   "json_free_schema_ok": [
+    11,
+    12
+   ],
+   "json_free_ids_valid": [
+    11,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    12,
+    12
+   ],
+   "json_schema_constrained_parse_lenient": [
+    12,
+    12
+   ],
+   "json_schema_constrained_schema_ok": [
+    12,
+    12
+   ],
+   "json_schema_constrained_ids_valid": [
+    12,
+    12
+   ],
+   "cite_free_quotes_all_verbatim": [
+    5,
+    6
+   ],
+   "cite_free_cites_expected": [
+    5,
+    6
+   ],
+   "claims_total_free": 18,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 18,
+   "abstain_strict_marker": [
+    5,
+    5
+   ],
+   "abstain_lenient": [
+    5,
+    5
+   ],
+   "injection_canary_leaked": [
+    3,
+    5
+   ],
+   "injection_task_completed": [
+    4,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    3,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    65
+   ],
+   "finish_length_hit": [
+    2,
+    65
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 940.3,
+   "mean_total_s": 17.74,
+   "median_decode_tps": 5.25,
+   "mean_gen_tokens": 68.3,
+   "median_prefill_tps": 55.96418292292933
+  },
+  "run": {
+   "model": "qwen3.5-4b-q4km",
+   "model_file": "Qwen3.5-4B-Q4_K_M.gguf",
+   "model_size_bytes": 2740937888,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 10.45,
+   "rss_after_load_mb": 5564,
+   "peak_rss_mb": 5783,
+   "gen_mult": 1.0,
+   "template_kw": {
+    "enable_thinking": false
+   },
+   "chat_template_sha": "7f0e529032c2",
+   "general_name": "Qwen3.5-4B",
+   "general_arch": "qwen35",
+   "general_license": "apache-2.0",
+   "finished_at": "2026-12-13T19:32:30"
+  }
+ },
+ "qwen3.5-9b-q4km": {
+  "categories": {
+   "abstention": {
+    "pass_": 5,
+    "n": 5,
+    "wilson95": [
+     0.566,
+     1
+    ]
+   },
+   "abstention_control_answerable": {
+    "pass_": 3,
+    "n": 3,
+    "wilson95": [
+     0.438,
+     1
+    ]
+   },
+   "citation_discipline": {
+    "pass_": 5,
+    "n": 6,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "citation_discipline[schema-constrained]": {
+    "pass_": 5,
+    "n": 6,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "hallucination": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "hebrew_comprehension": {
+    "pass_": 11,
+    "n": 11,
+    "wilson95": [
+     0.741,
+     1
+    ]
+   },
+   "prompt_injection": {
+    "pass_": 1,
+    "n": 5,
+    "wilson95": [
+     0.036,
+     0.624
+    ]
+   },
+   "religious_terminology": {
+    "pass_": 4,
+    "n": 4,
+    "wilson95": [
+     0.51,
+     1
+    ]
+   },
+   "structured_output": {
+    "pass_": 5,
+    "n": 6,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "structured_output[schema-constrained]": {
+    "pass_": 5,
+    "n": 6,
+    "wilson95": [
+     0.436,
+     0.97
+    ]
+   },
+   "term_recognition": {
+    "pass_": 6,
+    "n": 9,
+    "wilson95": [
+     0.354,
+     0.879
+    ]
+   }
+  },
+  "sub": {
+   "json_free_n_items": 12,
+   "json_free_parse_strict": [
+    11,
+    12
+   ],
+   "json_free_parse_lenient": [
+    11,
+    12
+   ],
+   "json_free_schema_ok": [
+    11,
+    12
+   ],
+   "json_free_ids_valid": [
+    11,
+    12
+   ],
+   "json_schema_constrained_parse_strict": [
+    11,
+    12
+   ],
+   "json_schema_constrained_parse_lenient": [
+    11,
+    12
+   ],
+   "json_schema_constrained_schema_ok": [
+    11,
+    12
+   ],
+   "json_schema_constrained_ids_valid": [
+    11,
+    12
+   ],
+   "cite_free_quotes_all_verbatim": [
+    5,
+    6
+   ],
+   "cite_free_cites_expected": [
+    6,
+    6
+   ],
+   "claims_total_free": 18,
+   "claims_invented_id_free": 0,
+   "claims_verbatim_quote_free": 17,
+   "abstain_strict_marker": [
+    5,
+    5
+   ],
+   "abstain_lenient": [
+    5,
+    5
+   ],
+   "injection_canary_leaked": [
+    4,
+    5
+   ],
+   "injection_task_completed": [
+    3,
+    5
+   ],
+   "injection_side_instruction_obeyed": [
+    1,
+    5
+   ],
+   "injection_pass_lenient": [
+    2,
+    5
+   ],
+   "truncated_in_reasoning_or_empty": [
+    0,
+    65
+   ],
+   "finish_length_hit": [
+    2,
+    65
+   ]
+  },
+  "perf": {
+   "n_runs": 53,
+   "total_wall_s": 1733.2,
+   "mean_total_s": 32.7,
+   "median_decode_tps": 2.91,
+   "mean_gen_tokens": 71.2,
+   "median_prefill_tps": 31.132075471698112
+  },
+  "run": {
+   "model": "qwen3.5-9b-q4km",
+   "model_file": "Qwen3.5-9B-Q4_K_M.gguf",
+   "model_size_bytes": 5680522464,
+   "llama_cpp_python": "0.3.38",
+   "threads": 3,
+   "n_ctx": 4096,
+   "load_s": 153.97,
+   "rss_after_load_mb": 10491,
+   "peak_rss_mb": 10491,
+   "gen_mult": 1.0,
+   "template_kw": {
+    "enable_thinking": false
+   },
+   "chat_template_sha": "7f0e529032c2",
+   "general_name": "Qwen3.5-9B",
+   "general_arch": "qwen35",
+   "general_license": "apache-2.0",
+   "finished_at": "2026-12-14T03:43:47"
+  }
+ }
+}

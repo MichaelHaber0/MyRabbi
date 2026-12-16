@@ -1,0 +1,77 @@
+{
+  "candidate_id": "mezuzah-obligation",
+  "topic": "everyday-practice",
+  "canonical_question": "Which doorways require a mezuzah and what do the sources say about its placement?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 285:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "163c001028fef86474436f1c94d5114a8253dac0f4ccf40f9c30ec0eb1397418",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 285:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 285:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f35adb3b67ae07dddef207003c659f91b8d640ae854c51ce90e180239d7e0c1c",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 285:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 286:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0e23c2f93cec2deb7631e6ff8b6ed6137b35bf52ffdbd81516c7e5ec3d9dd7a3",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 286:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 286:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "68495d25bdcd096194ece1213f58d0b2096e912b10d205aef257c850c6254687",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 286:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 287:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0e7467962ac8f372bae8b3d62a625fc884658767fbb1d6d8c9281f6dc5dcea0a",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 287:1"
+    },
+    {
+      "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 6:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "59cac08496dbc8d16dc8226f65b3a950a186184412380ecc68315b24ece88df3",
+      "retrieval_query": "ref:Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 6:1"
+    },
+    {
+      "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 6:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "09a8f3c643d9c72f113892871a926e97f1a724e164fc3fd36f6008420da7ccae",
+      "retrieval_query": "ref:Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 6:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the room and doorway",
+    "specify this circumstance: the building and who occupies it",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

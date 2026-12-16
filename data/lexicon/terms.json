@@ -1,0 +1,2189 @@
+{
+ "_meta": {
+  "purpose": "Recall-only equivalence groups: spelling variants, English/Hebrew/Aramaic renderings of the same technical term, standard abbreviations. A group says 'these strings usually denote the same thing in a search query'; it carries no halachic, textual or authority meaning and is never shown to a user as a claim.",
+  "provenance": "engineering-authored, NOT rabbinically reviewed; each group is a plain terminology mapping (UNVERIFIED beyond reviewer familiarity)",
+  "version": 1
+ },
+ "groups": [
+  {
+   "id": "halacha",
+   "terms": [
+    "halacha",
+    "halakha",
+    "halakhah",
+    "halachah",
+    "halachic",
+    "halakhic",
+    "jewish law",
+    "הלכה",
+    "הלכות",
+    "hilchot",
+    "hilkhot",
+    "hilchos",
+    "laws of"
+   ]
+  },
+  {
+   "id": "gemara",
+   "terms": [
+    "gemara",
+    "guemara",
+    "gemarah",
+    "gemora",
+    "gemorah",
+    "גמרא",
+    "talmud",
+    "תלמוד",
+    "bavli",
+    "בבלי"
+   ]
+  },
+  {
+   "id": "mishnah",
+   "terms": [
+    "mishnah",
+    "mishna",
+    "mishnayot",
+    "mishnayos",
+    "משנה",
+    "משניות"
+   ]
+  },
+  {
+   "id": "shabbat",
+   "terms": [
+    "shabbat",
+    "shabbos",
+    "shabbes",
+    "shabbath",
+    "sabbath",
+    "שבת",
+    "שבתות",
+    "shabbatot"
+   ]
+  },
+  {
+   "id": "melacha",
+   "terms": [
+    "melacha",
+    "melachah",
+    "melakhah",
+    "melakha",
+    "melachot",
+    "melakhot",
+    "מלאכה",
+    "מלאכות",
+    "forbidden labor",
+    "forbidden work",
+    "labor on shabbat"
+   ]
+  },
+  {
+   "id": "kashrut",
+   "terms": [
+    "kashrut",
+    "kashruth",
+    "kosher",
+    "kasher",
+    "כשר",
+    "כשרות",
+    "כשרים"
+   ]
+  },
+  {
+   "id": "treif",
+   "terms": [
+    "treif",
+    "treifa",
+    "tereifah",
+    "terefah",
+    "טריפה",
+    "טרפה",
+    "non-kosher",
+    "unkosher"
+   ]
+  },
+  {
+   "id": "meat-milk",
+   "terms": [
+    "basar bechalav",
+    "basar b'chalav",
+    "בשר בחלב",
+    "meat and milk",
+    "milk and meat",
+    "meat with milk",
+    "fleishig milchig"
+   ]
+  },
+  {
+   "id": "brachot",
+   "terms": [
+    "brachot",
+    "berachot",
+    "berachos",
+    "brachos",
+    "berakhot",
+    "berakhos",
+    "blessings",
+    "blessing",
+    "ברכות",
+    "ברכה",
+    "bracha",
+    "beracha",
+    "berakha",
+    "berachah"
+   ]
+  },
+  {
+   "id": "tefillin",
+   "terms": [
+    "tefillin",
+    "tefilin",
+    "tfillin",
+    "tefillen",
+    "phylacteries",
+    "phylactery",
+    "תפילין"
+   ]
+  },
+  {
+   "id": "tzitzit",
+   "terms": [
+    "tzitzit",
+    "tzitzis",
+    "tsitsit",
+    "zizit",
+    "fringes",
+    "ציצית",
+    "tallit",
+    "talit",
+    "tallis",
+    "טלית"
+   ]
+  },
+  {
+   "id": "mezuzah",
+   "terms": [
+    "mezuzah",
+    "mezuza",
+    "mezuzot",
+    "mezuzos",
+    "מזוזה",
+    "מזוזות"
+   ]
+  },
+  {
+   "id": "kiddush",
+   "terms": [
+    "kiddush",
+    "kidush",
+    "kidduch",
+    "קידוש",
+    "sanctification of the day"
+   ]
+  },
+  {
+   "id": "havdalah",
+   "terms": [
+    "havdalah",
+    "havdala",
+    "havdoloh",
+    "הבדלה",
+    "separation blessing"
+   ]
+  },
+  {
+   "id": "pesach",
+   "terms": [
+    "pesach",
+    "pesah",
+    "passover",
+    "פסח",
+    "pesachim",
+    "פסחים"
+   ]
+  },
+  {
+   "id": "chametz",
+   "terms": [
+    "chametz",
+    "hametz",
+    "chometz",
+    "chamets",
+    "leavened",
+    "leaven",
+    "חמץ"
+   ]
+  },
+  {
+   "id": "matzah",
+   "terms": [
+    "matzah",
+    "matza",
+    "matzo",
+    "matzoh",
+    "matzot",
+    "matzos",
+    "unleavened bread",
+    "מצה",
+    "מצות"
+   ]
+  },
+  {
+   "id": "seder",
+   "terms": [
+    "seder",
+    "סדר",
+    "haggadah",
+    "haggada",
+    "הגדה",
+    "passover night"
+   ]
+  },
+  {
+   "id": "sukkot",
+   "terms": [
+    "sukkot",
+    "succot",
+    "sukkos",
+    "succos",
+    "feast of tabernacles",
+    "tabernacles",
+    "סוכות"
+   ]
+  },
+  {
+   "id": "sukkah",
+   "terms": [
+    "sukkah",
+    "succah",
+    "sukka",
+    "סוכה",
+    "booth"
+   ]
+  },
+  {
+   "id": "lulav",
+   "terms": [
+    "lulav",
+    "לולב",
+    "etrog",
+    "esrog",
+    "אתרוג",
+    "four species",
+    "arba minim",
+    "ארבעת המינים"
+   ]
+  },
+  {
+   "id": "shavuot",
+   "terms": [
+    "shavuot",
+    "shavuos",
+    "shabuoth",
+    "feast of weeks",
+    "weeks",
+    "שבועות",
+    "pentecost"
+   ]
+  },
+  {
+   "id": "rosh-hashanah",
+   "terms": [
+    "rosh hashanah",
+    "rosh hashana",
+    "rosh hashono",
+    "ראש השנה",
+    "jewish new year",
+    "new year"
+   ]
+  },
+  {
+   "id": "yom-kippur",
+   "terms": [
+    "yom kippur",
+    "yom hakippurim",
+    "יום כיפור",
+    "יום הכיפורים",
+    "day of atonement",
+    "atonement"
+   ]
+  },
+  {
+   "id": "shofar",
+   "terms": [
+    "shofar",
+    "shofar blowing",
+    "שופר",
+    "ram's horn",
+    "rams horn"
+   ]
+  },
+  {
+   "id": "chanukah",
+   "terms": [
+    "chanukah",
+    "hanukkah",
+    "hanukah",
+    "chanuka",
+    "chanukkah",
+    "חנוכה",
+    "festival of lights",
+    "maccabees"
+   ]
+  },
+  {
+   "id": "purim",
+   "terms": [
+    "purim",
+    "פורים",
+    "megillah",
+    "megilla",
+    "מגילה",
+    "esther"
+   ]
+  },
+  {
+   "id": "niddah",
+   "terms": [
+    "niddah",
+    "nidah",
+    "נדה",
+    "נידה",
+    "family purity",
+    "taharat hamishpacha",
+    "טהרת המשפחה",
+    "mikveh",
+    "mikvah",
+    "מקוה",
+    "מקווה"
+   ]
+  },
+  {
+   "id": "tefillah",
+   "terms": [
+    "tefillah",
+    "tefilah",
+    "tefila",
+    "tfillah",
+    "תפילה",
+    "תפלה",
+    "prayer",
+    "praying",
+    "pray",
+    "davening",
+    "daven",
+    "davenen"
+   ]
+  },
+  {
+   "id": "shema",
+   "terms": [
+    "shema",
+    "shma",
+    "sh'ma",
+    "שמע",
+    "krias shema",
+    "kriat shema",
+    "קריאת שמע",
+    "recitation of the shema"
+   ]
+  },
+  {
+   "id": "amidah",
+   "terms": [
+    "amidah",
+    "amida",
+    "shemoneh esrei",
+    "shmoneh esrei",
+    "shemona esrei",
+    "עמידה",
+    "שמונה עשרה",
+    "standing prayer",
+    "eighteen blessings"
+   ]
+  },
+  {
+   "id": "minyan",
+   "terms": [
+    "minyan",
+    "minyen",
+    "מנין",
+    "מניין",
+    "quorum",
+    "ten men",
+    "עשרה"
+   ]
+  },
+  {
+   "id": "birkat-hamazon",
+   "terms": [
+    "birkat hamazon",
+    "birkas hamazon",
+    "bentching",
+    "benching",
+    "grace after meals",
+    "ברכת המזון",
+    "bircat hamazon"
+   ]
+  },
+  {
+   "id": "netilat-yadayim",
+   "terms": [
+    "netilat yadayim",
+    "netilas yadayim",
+    "washing hands",
+    "hand washing",
+    "נטילת ידים"
+   ]
+  },
+  {
+   "id": "hamotzi",
+   "terms": [
+    "hamotzi",
+    "hamotzie",
+    "המוציא",
+    "blessing on bread",
+    "bread blessing"
+   ]
+  },
+  {
+   "id": "challah",
+   "terms": [
+    "challah",
+    "chala",
+    "hallah",
+    "חלה",
+    "separating challah",
+    "dough offering"
+   ]
+  },
+  {
+   "id": "tzedakah",
+   "terms": [
+    "tzedakah",
+    "tzedaka",
+    "zedakah",
+    "tsedaka",
+    "צדקה",
+    "charity",
+    "alms",
+    "giving to the poor",
+    "maaser kesafim",
+    "מעשר כספים"
+   ]
+  },
+  {
+   "id": "teshuvah",
+   "terms": [
+    "teshuvah",
+    "teshuva",
+    "tshuvah",
+    "תשובה",
+    "repentance",
+    "repent",
+    "penitence"
+   ]
+  },
+  {
+   "id": "lashon-hara",
+   "terms": [
+    "lashon hara",
+    "lashon hora",
+    "loshon hora",
+    "לשון הרע",
+    "gossip",
+    "slander",
+    "evil speech",
+    "rechilut",
+    "רכילות"
+   ]
+  },
+  {
+   "id": "kibbud-av",
+   "terms": [
+    "kibud av",
+    "kibbud av va'em",
+    "kibud av vaem",
+    "honor parents",
+    "honor your father",
+    "honoring parents",
+    "כיבוד אב ואם",
+    "כבד את אביך"
+   ]
+  },
+  {
+   "id": "bris",
+   "terms": [
+    "bris",
+    "brit",
+    "brit milah",
+    "bris milah",
+    "circumcision",
+    "ברית מילה",
+    "מילה"
+   ]
+  },
+  {
+   "id": "bar-mitzvah",
+   "terms": [
+    "bar mitzvah",
+    "bar mitzva",
+    "bat mitzvah",
+    "בר מצוה",
+    "בר מצווה",
+    "coming of age"
+   ]
+  },
+  {
+   "id": "kiddushin",
+   "terms": [
+    "kiddushin",
+    "marriage",
+    "wedding",
+    "betrothal",
+    "קידושין",
+    "nisuin",
+    "נישואין"
+   ]
+  },
+  {
+   "id": "aveilut",
+   "terms": [
+    "aveilut",
+    "avelut",
+    "mourning",
+    "mourner",
+    "אבילות",
+    "אבל",
+    "shiva",
+    "shivah",
+    "שבעה",
+    "kaddish",
+    "kadish",
+    "קדיש",
+    "yahrzeit",
+    "yartzeit",
+    "יארצייט"
+   ]
+  },
+  {
+   "id": "shemitta",
+   "terms": [
+    "shemitta",
+    "shemita",
+    "shmita",
+    "sabbatical year",
+    "שמיטה",
+    "shemittah"
+   ]
+  },
+  {
+   "id": "terumah",
+   "terms": [
+    "terumah",
+    "truma",
+    "teruma",
+    "תרומה",
+    "ma'aser",
+    "maaser",
+    "tithe",
+    "tithes",
+    "מעשר",
+    "מעשרות",
+    "tithing"
+   ]
+  },
+  {
+   "id": "korbanot",
+   "terms": [
+    "korbanot",
+    "korbanos",
+    "korban",
+    "korbon",
+    "sacrifice",
+    "sacrifices",
+    "offering",
+    "offerings",
+    "קרבן",
+    "קרבנות"
+   ]
+  },
+  {
+   "id": "beit-hamikdash",
+   "terms": [
+    "beit hamikdash",
+    "bais hamikdash",
+    "beis hamikdash",
+    "holy temple",
+    "the temple",
+    "בית המקדש",
+    "temple"
+   ]
+  },
+  {
+   "id": "mitzvah",
+   "terms": [
+    "mitzvah",
+    "mitzva",
+    "mitzvot",
+    "mitzvos",
+    "commandment",
+    "commandments",
+    "מצוה",
+    "מצות",
+    "מצוות",
+    "commanded"
+   ]
+  },
+  {
+   "id": "aveira",
+   "terms": [
+    "aveirah",
+    "aveira",
+    "avera",
+    "aveiros",
+    "sin",
+    "sins",
+    "transgression",
+    "עבירה",
+    "עבירות"
+   ]
+  },
+  {
+   "id": "issur",
+   "terms": [
+    "issur",
+    "assur",
+    "forbidden",
+    "prohibited",
+    "prohibition",
+    "אסור",
+    "איסור",
+    "אסורים"
+   ]
+  },
+  {
+   "id": "mutar",
+   "terms": [
+    "mutar",
+    "permitted",
+    "allowed",
+    "permissible",
+    "מותר",
+    "היתר",
+    "heter"
+   ]
+  },
+  {
+   "id": "chayav",
+   "terms": [
+    "chayav",
+    "obligated",
+    "obligation",
+    "required",
+    "חייב",
+    "חיוב",
+    "must"
+   ]
+  },
+  {
+   "id": "patur",
+   "terms": [
+    "patur",
+    "exempt",
+    "exemption",
+    "פטור",
+    "פטורים"
+   ]
+  },
+  {
+   "id": "pikuach-nefesh",
+   "terms": [
+    "pikuach nefesh",
+    "saving a life",
+    "danger to life",
+    "פיקוח נפש",
+    "life-threatening"
+   ]
+  },
+  {
+   "id": "lifnei-iver",
+   "terms": [
+    "lifnei iver",
+    "lifney iver",
+    "לפני עור",
+    "stumbling block",
+    "before the blind"
+   ]
+  },
+  {
+   "id": "ribbit",
+   "terms": [
+    "ribbit",
+    "ribis",
+    "ribbis",
+    "interest",
+    "usury",
+    "ריבית",
+    "רבית"
+   ]
+  },
+  {
+   "id": "geneivah",
+   "terms": [
+    "geneivah",
+    "gezel",
+    "gezelah",
+    "theft",
+    "stealing",
+    "robbery",
+    "גניבה",
+    "גזל",
+    "גזילה"
+   ]
+  },
+  {
+   "id": "hashavat-aveidah",
+   "terms": [
+    "hashavat aveidah",
+    "lost object",
+    "lost property",
+    "returning lost",
+    "השבת אבידה",
+    "אבידה"
+   ]
+  },
+  {
+   "id": "dinim",
+   "terms": [
+    "din",
+    "dinim",
+    "דין",
+    "דינים",
+    "law",
+    "laws",
+    "ruling",
+    "rulings"
+   ]
+  },
+  {
+   "id": "psak",
+   "terms": [
+    "psak",
+    "pesak",
+    "psak halacha",
+    "פסק",
+    "פסק הלכה",
+    "פוסקים",
+    "poskim",
+    "posek",
+    "פוסק",
+    "halachic ruling"
+   ]
+  },
+  {
+   "id": "minhag",
+   "terms": [
+    "minhag",
+    "minhagim",
+    "minhog",
+    "custom",
+    "customs",
+    "מנהג",
+    "מנהגים",
+    "tradition",
+    "traditions"
+   ]
+  },
+  {
+   "id": "machloket",
+   "terms": [
+    "machloket",
+    "machlokes",
+    "mahloket",
+    "machlokot",
+    "dispute",
+    "disputes",
+    "disagreement",
+    "disagree",
+    "מחלוקת",
+    "מחלוקות",
+    "פלוגתא",
+    "plugta",
+    "pelugta",
+    "פלוגתות"
+   ]
+  },
+  {
+   "id": "beit-shammai",
+   "terms": [
+    "beit shammai",
+    "bais shammai",
+    "school of shammai",
+    "house of shammai",
+    "בית שמאי"
+   ]
+  },
+  {
+   "id": "beit-hillel",
+   "terms": [
+    "beit hillel",
+    "bais hillel",
+    "school of hillel",
+    "house of hillel",
+    "בית הלל"
+   ]
+  },
+  {
+   "id": "tanna",
+   "terms": [
+    "tanna",
+    "tana",
+    "tannaim",
+    "תנא",
+    "תנאים",
+    "tanna kamma",
+    "תנא קמא",
+    "tana kama",
+    "first opinion"
+   ]
+  },
+  {
+   "id": "amora",
+   "terms": [
+    "amora",
+    "amoraim",
+    "אמורא",
+    "אמוראים"
+   ]
+  },
+  {
+   "id": "ma-taama",
+   "terms": [
+    "ma taama",
+    "mai taama",
+    "מאי טעמא",
+    "what is the reason",
+    "what's the reason",
+    "what is the reasoning",
+    "reason for",
+    "reasoning",
+    "טעם",
+    "taam",
+    "ta'am"
+   ]
+  },
+  {
+   "id": "kal-vachomer",
+   "terms": [
+    "kal vachomer",
+    "kal v'chomer",
+    "קל וחומר",
+    "a fortiori",
+    "minor to major"
+   ]
+  },
+  {
+   "id": "gezera-shava",
+   "terms": [
+    "gezera shava",
+    "gezerah shavah",
+    "גזירה שוה",
+    "גזרה שוה",
+    "verbal analogy"
+   ]
+  },
+  {
+   "id": "chumash",
+   "terms": [
+    "chumash",
+    "humash",
+    "chumosh",
+    "חומש",
+    "pentateuch",
+    "five books of moses",
+    "torah",
+    "תורה",
+    "written torah",
+    "five books"
+   ]
+  },
+  {
+   "id": "tanakh",
+   "terms": [
+    "tanakh",
+    "tanach",
+    "tanak",
+    "תנך",
+    "תנ\"ך",
+    "hebrew bible",
+    "bible",
+    "scripture",
+    "scriptures"
+   ]
+  },
+  {
+   "id": "parasha",
+   "terms": [
+    "parasha",
+    "parashah",
+    "parsha",
+    "parshah",
+    "parashat",
+    "פרשה",
+    "פרשת",
+    "weekly portion",
+    "torah portion",
+    "weekly torah reading",
+    "sidra",
+    "sedra"
+   ]
+  },
+  {
+   "id": "haftarah",
+   "terms": [
+    "haftarah",
+    "haftara",
+    "haftorah",
+    "הפטרה"
+   ]
+  },
+  {
+   "id": "midrash",
+   "terms": [
+    "midrash",
+    "midrashim",
+    "מדרש",
+    "מדרשים",
+    "aggadah",
+    "aggada",
+    "agadah",
+    "agada",
+    "אגדה",
+    "aggadic"
+   ]
+  },
+  {
+   "id": "targum",
+   "terms": [
+    "targum",
+    "תרגום",
+    "onkelos",
+    "אונקלוס",
+    "aramaic translation"
+   ]
+  },
+  {
+   "id": "rashi",
+   "terms": [
+    "rashi",
+    "רשי",
+    "רש\"י",
+    "rabbi shlomo yitzchaki",
+    "rabbi solomon ben isaac",
+    "solomon ben isaac"
+   ]
+  },
+  {
+   "id": "ramban",
+   "terms": [
+    "ramban",
+    "רמבן",
+    "רמב\"ן",
+    "nachmanides",
+    "nahmanides",
+    "moses ben nahman",
+    "moshe ben nachman",
+    "nachmanidies"
+   ]
+  },
+  {
+   "id": "rambam",
+   "terms": [
+    "rambam",
+    "רמבם",
+    "רמב\"ם",
+    "maimonides",
+    "moses maimonides",
+    "moshe ben maimon",
+    "mishneh torah",
+    "משנה תורה",
+    "yad hachazaka",
+    "יד החזקה"
+   ]
+  },
+  {
+   "id": "ibn-ezra",
+   "terms": [
+    "ibn ezra",
+    "אבן עזרא",
+    "abraham ibn ezra",
+    "ראב\"ע",
+    "ibn ezrah"
+   ]
+  },
+  {
+   "id": "sforno",
+   "terms": [
+    "sforno",
+    "ספורנו",
+    "obadiah sforno",
+    "seforno"
+   ]
+  },
+  {
+   "id": "rashbam",
+   "terms": [
+    "rashbam",
+    "רשבם",
+    "רשב\"ם",
+    "samuel ben meir"
+   ]
+  },
+  {
+   "id": "ravad",
+   "terms": [
+    "ravad",
+    "raavad",
+    "ראב\"ד",
+    "הראב\"ד",
+    "hasagot haravad"
+   ]
+  },
+  {
+   "id": "tosafot",
+   "terms": [
+    "tosafot",
+    "tosfot",
+    "tosafos",
+    "tosfos",
+    "תוספות",
+    "tosaphot"
+   ]
+  },
+  {
+   "id": "shulchan-aruch",
+   "terms": [
+    "shulchan aruch",
+    "shulchan arukh",
+    "shulkhan arukh",
+    "shulhan arukh",
+    "shulchan oruch",
+    "שולחן ערוך",
+    "שו\"ע",
+    "code of jewish law",
+    "set table"
+   ]
+  },
+  {
+   "id": "orach-chaim",
+   "terms": [
+    "orach chaim",
+    "orach chayim",
+    "orach hayyim",
+    "orach chayyim",
+    "oc",
+    "o.c.",
+    "אורח חיים",
+    "או\"ח"
+   ]
+  },
+  {
+   "id": "yoreh-deah",
+   "terms": [
+    "yoreh deah",
+    "yoreh de'ah",
+    "yd",
+    "y.d.",
+    "יורה דעה",
+    "יו\"ד"
+   ]
+  },
+  {
+   "id": "even-haezer",
+   "terms": [
+    "even haezer",
+    "even ha'ezer",
+    "eh",
+    "e.h.",
+    "אבן העזר",
+    "אה\"ע"
+   ]
+  },
+  {
+   "id": "choshen-mishpat",
+   "terms": [
+    "choshen mishpat",
+    "hoshen mishpat",
+    "cm",
+    "c.m.",
+    "חושן משפט",
+    "חו\"מ"
+   ]
+  },
+  {
+   "id": "mishnah-berurah",
+   "terms": [
+    "mishnah berurah",
+    "mishna berura",
+    "mishnah brurah",
+    "משנה ברורה",
+    "מ\"ב",
+    "mb",
+    "chofetz chaim",
+    "chafetz chaim",
+    "חפץ חיים"
+   ]
+  },
+  {
+   "id": "rema",
+   "terms": [
+    "rema",
+    "הרמ\"א",
+    "רמ\"א",
+    "moses isserles",
+    "rabbi moshe isserles",
+    "isserles",
+    "mappah",
+    "mapah",
+    "המפה"
+   ]
+  },
+  {
+   "id": "beit-yosef",
+   "terms": [
+    "beit yosef",
+    "bet yosef",
+    "beis yosef",
+    "בית יוסף",
+    "rabbi yosef karo",
+    "joseph karo",
+    "joseph caro",
+    "mechaber",
+    "המחבר",
+    "maran"
+   ]
+  },
+  {
+   "id": "tur",
+   "terms": [
+    "tur",
+    "arba'ah turim",
+    "arbaah turim",
+    "arba turim",
+    "ארבעה טורים",
+    "טור",
+    "baal haturim",
+    "jacob ben asher"
+   ]
+  },
+  {
+   "id": "chinukh",
+   "terms": [
+    "chinuch",
+    "chinukh",
+    "sefer hachinuch",
+    "sefer hachinukh",
+    "ספר החינוך",
+    "חינוך",
+    "book of education"
+   ]
+  },
+  {
+   "id": "rif",
+   "terms": [
+    "rif",
+    "ריף",
+    "רי\"ף",
+    "alfasi",
+    "isaac alfasi",
+    "hilchot harif"
+   ]
+  },
+  {
+   "id": "rosh",
+   "terms": [
+    "הרא\"ש",
+    "רא\"ש",
+    "asher ben yechiel",
+    "rabbeinu asher",
+    "rabbeinu asher ben yechiel"
+   ]
+  },
+  {
+   "id": "rav-ovadia",
+   "terms": [
+    "rav ovadia yosef",
+    "ovadia yosef",
+    "הרב עובדיה יוסף",
+    "yalkut yosef",
+    "ילקוט יוסף",
+    "yabia omer",
+    "יביע אומר"
+   ]
+  },
+  {
+   "id": "ben-ish-chai",
+   "terms": [
+    "ben ish chai",
+    "ben ish hai",
+    "בן איש חי",
+    "rabbi yosef chaim",
+    "yosef chayim of baghdad"
+   ]
+  },
+  {
+   "id": "kaf-hachaim",
+   "terms": [
+    "kaf hachaim",
+    "kaf hachayim",
+    "כף החיים"
+   ]
+  },
+  {
+   "id": "sephardic",
+   "terms": [
+    "sephardic",
+    "sephardi",
+    "sefaradi",
+    "ספרדי",
+    "ספרדים",
+    "mizrachi",
+    "edot hamizrach",
+    "עדות המזרח"
+   ]
+  },
+  {
+   "id": "ashkenazic",
+   "terms": [
+    "ashkenazic",
+    "ashkenazi",
+    "ashkenaz",
+    "אשכנזי",
+    "אשכנזים"
+   ]
+  },
+  {
+   "id": "chassidic",
+   "terms": [
+    "chassidic",
+    "hasidic",
+    "chasidic",
+    "chassidut",
+    "hasidut",
+    "חסידות",
+    "חסידי",
+    "chasid",
+    "hasid"
+   ]
+  },
+  {
+   "id": "zohar",
+   "terms": [
+    "zohar",
+    "zohar hakadosh",
+    "זוהר",
+    "kabbalah",
+    "kabbala",
+    "קבלה",
+    "mystical",
+    "mysticism"
+   ]
+  },
+  {
+   "id": "siddur",
+   "terms": [
+    "siddur",
+    "sidur",
+    "סידור",
+    "prayer book",
+    "prayerbook"
+   ]
+  },
+  {
+   "id": "mussar",
+   "terms": [
+    "mussar",
+    "musar",
+    "מוסר",
+    "ethics",
+    "moral",
+    "character traits",
+    "middot",
+    "מדות",
+    "מידות"
+   ]
+  },
+  {
+   "id": "bereshit",
+   "terms": [
+    "bereshit",
+    "bereishit",
+    "bereshis",
+    "bereishis",
+    "genesis",
+    "בראשית"
+   ]
+  },
+  {
+   "id": "shemot",
+   "terms": [
+    "shemot",
+    "shemos",
+    "exodus",
+    "שמות"
+   ]
+  },
+  {
+   "id": "vayikra",
+   "terms": [
+    "vayikra",
+    "leviticus",
+    "ויקרא"
+   ]
+  },
+  {
+   "id": "bamidbar",
+   "terms": [
+    "bamidbar",
+    "numbers",
+    "במדבר"
+   ]
+  },
+  {
+   "id": "devarim",
+   "terms": [
+    "devarim",
+    "devorim",
+    "deuteronomy",
+    "דברים"
+   ]
+  },
+  {
+   "id": "tehillim",
+   "terms": [
+    "tehillim",
+    "tehilim",
+    "psalms",
+    "psalm",
+    "תהילים",
+    "תהלים"
+   ]
+  },
+  {
+   "id": "mishlei",
+   "terms": [
+    "mishlei",
+    "mishley",
+    "proverbs",
+    "משלי"
+   ]
+  },
+  {
+   "id": "iyov",
+   "terms": [
+    "iyov",
+    "job",
+    "איוב"
+   ]
+  },
+  {
+   "id": "shir-hashirim",
+   "terms": [
+    "shir hashirim",
+    "song of songs",
+    "song of solomon",
+    "שיר השירים"
+   ]
+  },
+  {
+   "id": "kohelet",
+   "terms": [
+    "kohelet",
+    "koheles",
+    "ecclesiastes",
+    "קהלת"
+   ]
+  },
+  {
+   "id": "yeshayahu",
+   "terms": [
+    "yeshayahu",
+    "yeshaya",
+    "isaiah",
+    "ישעיהו",
+    "ישעיה"
+   ]
+  },
+  {
+   "id": "yirmiyahu",
+   "terms": [
+    "yirmiyahu",
+    "yirmiyah",
+    "jeremiah",
+    "ירמיהו",
+    "ירמיה"
+   ]
+  },
+  {
+   "id": "yechezkel",
+   "terms": [
+    "yechezkel",
+    "yehezkel",
+    "ezekiel",
+    "יחזקאל"
+   ]
+  },
+  {
+   "id": "daniel",
+   "terms": [
+    "daniel",
+    "דניאל"
+   ]
+  },
+  {
+   "id": "avot",
+   "terms": [
+    "avot",
+    "pirkei avot",
+    "pirkei avos",
+    "avos",
+    "ethics of the fathers",
+    "ethics of our fathers",
+    "פרקי אבות",
+    "אבות"
+   ]
+  },
+  {
+   "id": "moshe",
+   "terms": [
+    "moshe",
+    "moses",
+    "משה",
+    "moshe rabbeinu",
+    "משה רבנו"
+   ]
+  },
+  {
+   "id": "avraham",
+   "terms": [
+    "avraham",
+    "abraham",
+    "avram",
+    "abram",
+    "אברהם",
+    "אברם"
+   ]
+  },
+  {
+   "id": "yitzchak",
+   "terms": [
+    "yitzchak",
+    "yitzhak",
+    "isaac",
+    "יצחק"
+   ]
+  },
+  {
+   "id": "yaakov",
+   "terms": [
+    "yaakov",
+    "yaacov",
+    "jacob",
+    "יעקב"
+   ]
+  },
+  {
+   "id": "yosef",
+   "terms": [
+    "yosef",
+    "yoseph",
+    "joseph",
+    "יוסף"
+   ]
+  },
+  {
+   "id": "aharon",
+   "terms": [
+    "aharon",
+    "aaron",
+    "אהרן"
+   ]
+  },
+  {
+   "id": "yehoshua",
+   "terms": [
+    "yehoshua",
+    "joshua",
+    "יהושע"
+   ]
+  },
+  {
+   "id": "david",
+   "terms": [
+    "david",
+    "dovid",
+    "דוד",
+    "king david"
+   ]
+  },
+  {
+   "id": "shlomo",
+   "terms": [
+    "shlomo",
+    "solomon",
+    "שלמה",
+    "king solomon"
+   ]
+  },
+  {
+   "id": "eliyahu",
+   "terms": [
+    "eliyahu",
+    "eliyahu hanavi",
+    "elijah",
+    "אליהו",
+    "elijah the prophet"
+   ]
+  },
+  {
+   "id": "noach",
+   "terms": [
+    "noach",
+    "noah",
+    "נח",
+    "flood",
+    "mabul",
+    "מבול",
+    "ark",
+    "teivah",
+    "תיבה"
+   ]
+  },
+  {
+   "id": "hakadosh-baruch-hu",
+   "terms": [
+    "hashem",
+    "השם",
+    "god",
+    "the lord",
+    "adonai",
+    "יהוה",
+    "הקב\"ה",
+    "hakadosh baruch hu",
+    "hakb\"h",
+    "hakadosh boruch hu",
+    "the holy one",
+    "elokim",
+    "elohim",
+    "אלהים",
+    "אלוהים"
+   ]
+  },
+  {
+   "id": "olam-haba",
+   "terms": [
+    "olam haba",
+    "olam habah",
+    "world to come",
+    "העולם הבא",
+    "עולם הבא",
+    "afterlife",
+    "heaven"
+   ]
+  },
+  {
+   "id": "gehinom",
+   "terms": [
+    "gehinom",
+    "gehenna",
+    "gehinnom",
+    "גיהנם",
+    "גהינום",
+    "hell"
+   ]
+  },
+  {
+   "id": "mashiach",
+   "terms": [
+    "mashiach",
+    "moshiach",
+    "messiah",
+    "משיח",
+    "messianic",
+    "ge'ulah",
+    "geulah",
+    "redemption",
+    "גאולה"
+   ]
+  },
+  {
+   "id": "eretz-yisrael",
+   "terms": [
+    "eretz yisrael",
+    "land of israel",
+    "ארץ ישראל",
+    "holy land",
+    "promised land"
+   ]
+  },
+  {
+   "id": "yerushalayim",
+   "terms": [
+    "yerushalayim",
+    "jerusalem",
+    "ירושלים"
+   ]
+  },
+  {
+   "id": "shabbat-candles",
+   "terms": [
+    "hadlakat nerot",
+    "הדלקת נרות",
+    "candle lighting",
+    "lighting candles",
+    "shabbat candles",
+    "lighting shabbat candles"
+   ]
+  },
+  {
+   "id": "eruv",
+   "terms": [
+    "eruv",
+    "eiruv",
+    "erub",
+    "ערוב",
+    "עירוב",
+    "carrying on shabbat",
+    "reshut harabim",
+    "רשות הרבים"
+   ]
+  },
+  {
+   "id": "muktzeh",
+   "terms": [
+    "muktzeh",
+    "muktze",
+    "muktzah",
+    "מוקצה",
+    "set aside"
+   ]
+  },
+  {
+   "id": "bishul",
+   "terms": [
+    "bishul",
+    "cooking",
+    "בישול",
+    "cook",
+    "cooked",
+    "to cook",
+    "בשול"
+   ]
+  },
+  {
+   "id": "hav-light",
+   "terms": [
+    "fire",
+    "light a fire",
+    "kindling",
+    "הבערה",
+    "מבעיר",
+    "mav'ir",
+    "lighting a fire",
+    "turning on lights",
+    "electricity",
+    "חשמל"
+   ]
+  },
+  {
+   "id": "bedikat-chametz",
+   "terms": [
+    "bedikat chametz",
+    "bedikas chometz",
+    "search for chametz",
+    "בדיקת חמץ",
+    "bitul chametz",
+    "ביטול חמץ",
+    "biur chametz",
+    "ביעור חמץ"
+   ]
+  },
+  {
+   "id": "sefirat-haomer",
+   "terms": [
+    "sefirat haomer",
+    "sefiras haomer",
+    "counting the omer",
+    "omer",
+    "עומר",
+    "ספירת העומר",
+    "sefira",
+    "sefirah"
+   ]
+  },
+  {
+   "id": "tisha-bav",
+   "terms": [
+    "tisha b'av",
+    "tisha bav",
+    "tisha b'ov",
+    "תשעה באב",
+    "ninth of av",
+    "9th of av"
+   ]
+  },
+  {
+   "id": "fast-day",
+   "terms": [
+    "fast",
+    "fasting",
+    "fast day",
+    "ta'anit",
+    "taanit",
+    "taanis",
+    "תענית",
+    "צום",
+    "tzom"
+   ]
+  },
+  {
+   "id": "rosh-chodesh",
+   "terms": [
+    "rosh chodesh",
+    "ראש חודש",
+    "new moon",
+    "molad",
+    "מולד",
+    "kiddush levana",
+    "קידוש לבנה"
+   ]
+  },
+  {
+   "id": "daf-yomi",
+   "terms": [
+    "daf yomi",
+    "דף יומי",
+    "daily page",
+    "daily talmud page"
+   ]
+  },
+  {
+   "id": "chavruta",
+   "terms": [
+    "chavruta",
+    "chavrusa",
+    "havruta",
+    "חברותא",
+    "study partner",
+    "learning partner"
+   ]
+  },
+  {
+   "id": "yeshiva",
+   "terms": [
+    "yeshiva",
+    "yeshivah",
+    "ישיבה",
+    "beit midrash",
+    "bais medrash",
+    "בית מדרש",
+    "talmud torah",
+    "תלמוד תורה"
+   ]
+  },
+  {
+   "id": "talmud-torah",
+   "terms": [
+    "talmud torah",
+    "limud torah",
+    "learning torah",
+    "studying torah",
+    "study torah",
+    "תלמוד תורה",
+    "לימוד תורה"
+   ]
+  },
+  {
+   "id": "avodah-zarah",
+   "terms": [
+    "avodah zarah",
+    "avodah zara",
+    "idolatry",
+    "idol worship",
+    "idols",
+    "idol",
+    "עבודה זרה",
+    "avoda zara"
+   ]
+  },
+  {
+   "id": "gerim",
+   "terms": [
+    "ger",
+    "gerim",
+    "convert",
+    "converts",
+    "conversion",
+    "proselyte",
+    "גר",
+    "גרים",
+    "giyur",
+    "גיור"
+   ]
+  },
+  {
+   "id": "tumah",
+   "terms": [
+    "tumah",
+    "tuma",
+    "impurity",
+    "ritual impurity",
+    "ritually impure",
+    "טומאה",
+    "tahara",
+    "taharah",
+    "purity",
+    "טהרה",
+    "tamei",
+    "טמא",
+    "tahor",
+    "טהור"
+   ]
+  },
+  {
+   "id": "orlah",
+   "terms": [
+    "orlah",
+    "orla",
+    "ערלה",
+    "neta revai",
+    "revai",
+    "רבעי"
+   ]
+  },
+  {
+   "id": "kilayim",
+   "terms": [
+    "kilayim",
+    "kilaim",
+    "mixed species",
+    "mixing species",
+    "כלאים",
+    "shatnez",
+    "shaatnez",
+    "שעטנז"
+   ]
+  },
+  {
+   "id": "kohen",
+   "terms": [
+    "kohen",
+    "cohen",
+    "kohanim",
+    "כהן",
+    "כהנים",
+    "priest",
+    "priests",
+    "priestly"
+   ]
+  },
+  {
+   "id": "levi",
+   "terms": [
+    "levi",
+    "levite",
+    "levites",
+    "leviim",
+    "לוי",
+    "לויים"
+   ]
+  },
+  {
+   "id": "neder",
+   "terms": [
+    "neder",
+    "nedarim",
+    "vow",
+    "vows",
+    "נדר",
+    "נדרים",
+    "shevuah",
+    "shvuah",
+    "oath",
+    "oaths",
+    "שבועה"
+   ]
+  },
+  {
+   "id": "bal-tashchit",
+   "terms": [
+    "bal tashchit",
+    "bal tashchis",
+    "wasting",
+    "waste",
+    "destroying",
+    "בל תשחית",
+    "wanton destruction"
+   ]
+  },
+  {
+   "id": "tzaar-baalei-chaim",
+   "terms": [
+    "tzaar baalei chaim",
+    "tzar baalei chayim",
+    "cruelty to animals",
+    "animal suffering",
+    "צער בעלי חיים",
+    "animals"
+   ]
+  },
+  {
+   "id": "shechita",
+   "terms": [
+    "shechita",
+    "shechitah",
+    "shehita",
+    "ritual slaughter",
+    "kosher slaughter",
+    "slaughter",
+    "שחיטה",
+    "shochet",
+    "שוחט"
+   ]
+  },
+  {
+   "id": "sechar-shabbat",
+   "terms": [
+    "oneg shabbat",
+    "oneg",
+    "delight",
+    "עונג שבת",
+    "kavod shabbat",
+    "כבוד שבת"
+   ]
+  },
+  {
+   "id": "apikorus",
+   "terms": [
+    "apikoros",
+    "apikores",
+    "epikoros",
+    "אפיקורס",
+    "heretic",
+    "heresy",
+    "apostate",
+    "minim",
+    "מינים"
+   ]
+  },
+  {
+   "id": "emunah",
+   "terms": [
+    "emunah",
+    "emuna",
+    "faith",
+    "belief",
+    "believe",
+    "אמונה",
+    "bitachon",
+    "bitahon",
+    "בטחון",
+    "trust in god"
+   ]
+  },
+  {
+   "id": "ahavat-yisrael",
+   "terms": [
+    "ahavat yisrael",
+    "ahavas yisroel",
+    "love your neighbor",
+    "love thy neighbor",
+    "ואהבת לרעך כמוך",
+    "love of fellow",
+    "brotherly love"
+   ]
+  },
+  {
+   "id": "bikur-cholim",
+   "terms": [
+    "bikur cholim",
+    "bikkur cholim",
+    "visiting the sick",
+    "visit the sick",
+    "ביקור חולים",
+    "refuah",
+    "healing",
+    "רפואה",
+    "רפואת"
+   ]
+  },
+  {
+   "id": "hachnasat-orchim",
+   "terms": [
+    "hachnasat orchim",
+    "hachnasas orchim",
+    "hospitality",
+    "welcoming guests",
+    "הכנסת אורחים",
+    "guests",
+    "guest"
+   ]
+  },
+  {
+   "id": "tzniut",
+   "terms": [
+    "tzniut",
+    "tznius",
+    "tzeniut",
+    "modesty",
+    "modest",
+    "צניעות",
+    "tznuah",
+    "צנועה"
+   ]
+  },
+  {
+   "id": "yichud",
+   "terms": [
+    "yichud",
+    "yihud",
+    "seclusion",
+    "alone with",
+    "יחוד"
+   ]
+  },
+  {
+   "id": "shomer-negiah",
+   "terms": [
+    "shomer negiah",
+    "negiah",
+    "נגיעה",
+    "touching",
+    "physical contact"
+   ]
+  },
+  {
+   "id": "hilchot-deot",
+   "terms": [
+    "hilchot deot",
+    "hilkhot de'ot",
+    "הלכות דעות",
+    "daily conduct",
+    "personal conduct",
+    "health habits"
+   ]
+  },
+  {
+   "id": "shaatnez-wool-linen",
+   "terms": [
+    "wool and linen",
+    "linen and wool",
+    "wool linen"
+   ]
+  },
+  {
+   "id": "wine",
+   "terms": [
+    "wine",
+    "yayin",
+    "יין",
+    "stam yeinam",
+    "סתם יינם",
+    "gentile wine",
+    "grape juice",
+    "grape"
+   ]
+  },
+  {
+   "id": "bread",
+   "terms": [
+    "bread",
+    "lechem",
+    "לחם",
+    "pat",
+    "פת",
+    "pas yisrael",
+    "פת ישראל"
+   ]
+  },
+  {
+   "id": "water",
+   "terms": [
+    "water",
+    "mayim",
+    "מים",
+    "drink",
+    "drinks",
+    "drinking",
+    "שתיה",
+    "שתייה"
+   ]
+  },
+  {
+   "id": "meat",
+   "terms": [
+    "meat",
+    "basar",
+    "בשר",
+    "flesh",
+    "chicken",
+    "poultry",
+    "עוף"
+   ]
+  },
+  {
+   "id": "milk",
+   "terms": [
+    "milk",
+    "chalav",
+    "חלב",
+    "dairy",
+    "cheese",
+    "גבינה",
+    "gevinah",
+    "gevina"
+   ]
+  },
+  {
+   "id": "fish",
+   "terms": [
+    "fish",
+    "dag",
+    "dagim",
+    "דג",
+    "דגים",
+    "seafood",
+    "fins and scales",
+    "סנפיר וקשקשת"
+   ]
+  },
+  {
+   "id": "eggs-insects",
+   "terms": [
+    "insects",
+    "bugs",
+    "worms",
+    "שרצים",
+    "sheretz",
+    "sherazim",
+    "תולעים",
+    "locusts",
+    "chagavim",
+    "חגבים"
+   ]
+  },
+  {
+   "id": "get-divorce",
+   "terms": [
+    "gittin",
+    "גט",
+    "גירושין",
+    "divorce",
+    "bill of divorce",
+    "גיטין"
+   ]
+  }
+ ]
+}

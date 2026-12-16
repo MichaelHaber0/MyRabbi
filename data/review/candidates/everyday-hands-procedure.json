@@ -1,0 +1,117 @@
+{
+  "candidate_id": "everyday-hands-procedure",
+  "topic": "everyday-practice",
+  "canonical_question": "How is the ritual washing of the hands performed (vessel, water and manner)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 159:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a2fa5d2e82101feb2fc41bc4a44e3acdbeb778ac6e16f1b2686eaf5dea8586b7",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 159:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 159:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ab8bbad049b0ec585b34132d8afc318bd5cd07110eb57b17931b708661c2176f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 159:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 160:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "544004e61ade2b70c1d4508d1ce53f9076a435a2d9f425abcd3a6430784c96a0",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 160:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 160:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8174de4712ea4ac32d1be2e2f5a12a477441738f97dcdb00cee4ce7533f76545",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 160:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 161:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3baa4c709c8a5efce3afe142d18f962384631ce2fe818941d55039a790031e0f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 161:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 162:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "11918cdcc5087131f49f5fdff8ac7d1be6f67711dcdc9e1a1ade37c2c5033246",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 162:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 162:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "46ffa8b614630e91a4b51c3ecc23d765f4bd11dad4146fe8f885e12699374ab1",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 162:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 164:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "39891d4256561398091e036351a7f0cb1ef34a27eac3f3d63cf4cc09b8c5a965",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 164:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 164:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5317c2421634c95f3932a5fac9907da081f3825be5ee9b23b03b5dcf6012ac8a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 164:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 6:6",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "5e237725872f6ce175f02b96705c2226f794b43b1efc26475510c1fabd3e87c4",
+      "retrieval_query": "washing hands vessel water pouring"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 6:13",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "64c61e0d3768598ba6be25a219053a6bbcc4dcccc621d379be3cb5c28ab9d733",
+      "retrieval_query": "washing hands vessel water pouring"
+    },
+    {
+      "ref": "Mishnah Yadayim 1:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "233e8f29f4052b707eb9a6971f941b97fec6dd48497ec463da29b1df18e43ad5",
+      "retrieval_query": "washing hands vessel water pouring"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the vessel and the water used",
+    "specify this circumstance: the manner and number of pourings",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

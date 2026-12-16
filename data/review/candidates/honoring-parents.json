@@ -1,0 +1,141 @@
+{
+  "candidate_id": "honoring-parents",
+  "topic": "everyday-practice",
+  "canonical_question": "What does honouring and revering parents include according to the sources?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 240:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "1bef24b8412a1077b3b54ffe61c9b12c5bdb65f24f0d257e5fe552c8f856a479",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 240:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 240:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ad80276698442a4481d69e8707f3924b8221ae36a2935267b8235a381d2d6c16",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 240:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 240:2",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "1c137afec52b9aa41192335f48315074f7403c18ff0ff946a5a1a4fb52334643",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 240:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 240:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3614847fd4f8f31b49e507abd287886a31fe42ae4211852e822eecb5a9b530e7",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 240:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 240:3",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "24470d48a793a4088ccbcfd90d08cfac000d38c70e3a397e29b379541f32cc0c",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 240:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 240:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7a8253e7589a706965246e57fd786c7e582f3a0b202910618e08f40e746ef072",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 240:3"
+    },
+    {
+      "ref": "Mishneh Torah, Rebels 6:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "20be6d8e7d2edee0e1ca1c2e6e1bcc2b36fde0e3108abb38a80411e38a9ffd95",
+      "retrieval_query": "ref:Mishneh Torah, Rebels 6:1"
+    },
+    {
+      "ref": "Mishnah Peah 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "25e372d774df74459899a3dbd38f378cf223f12b526a62cbf9a3d1664dee755f",
+      "retrieval_query": "ref:Mishnah Peah 1:1"
+    },
+    {
+      "ref": "Mishnah Peah 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "636714094666fcac004bb78d32ddfd84340a4ca7bf59e40c4e9da8eaa6ab0fe0",
+      "retrieval_query": "ref:Mishnah Peah 1:1"
+    },
+    {
+      "ref": "Mishnah Peah 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d52b5a7954385981c9e5ebb73f470393dedcc42d0c133d622fb7d52819d77e85",
+      "retrieval_query": "ref:Mishnah Peah 1:1"
+    },
+    {
+      "ref": "Mishnah Peah 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "fc2201bf5006ebae02ff1691e342c7f14f3e6f41932a45f1b347e61da00bbad6",
+      "retrieval_query": "ref:Mishnah Peah 1:1"
+    },
+    {
+      "ref": "Mishnah Peah 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "608852b8a559f2a73186c81a6d50707949843f2b5c6ed1926bb38187562a2679",
+      "retrieval_query": "ref:Mishnah Peah 1:1"
+    },
+    {
+      "ref": "Ibn Ezra on Leviticus 19:3:1",
+      "version_title": "Ibn Ezra on the Pentateuch - trans. by Jay F. Shachter",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "021f44d465c3961b74f99151d179908229daebd5ce3fad667de9894f99967861",
+      "retrieval_query": "honor revere parents"
+    },
+    {
+      "ref": "Nineteen Letters 12:1",
+      "version_title": "Bernard Drachman translation, 1899",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "811a75c42833457c90920e73d105075060ceb3765f0f673ce424a0988b906eb9",
+      "retrieval_query": "honor revere parents"
+    },
+    {
+      "ref": "Kli Yakar on Exodus 35:2:1",
+      "version_title": "Sefaria Kli Yakar, 2026 (Claude 3.7, ed. Francis Nataf) ✧",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e17241de53f46332044564c8481b2be23fc4d80a20e54151a2100d476d0f0104",
+      "retrieval_query": "honor revere parents"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the activity in question",
+    "specify this circumstance: the circumstances of the parent and child",
+    "specify this circumstance: the community's customs"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

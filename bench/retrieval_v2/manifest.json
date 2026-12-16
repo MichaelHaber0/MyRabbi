@@ -1,0 +1,51 @@
+{
+ "n_queries": 1008,
+ "by_source": {
+  "v1_phase2": 298,
+  "authored_a": 150,
+  "authored_b": 150,
+  "structured": 410
+ },
+ "by_category": {
+  "en_nl": 32,
+  "he_nl": 26,
+  "translit": 61,
+  "paraphrase": 28,
+  "indirect": 28,
+  "multi_source": 42,
+  "conflicting": 18,
+  "context": 22,
+  "halakhic_text": 15,
+  "talmud_en": 8,
+  "insufficient": 28,
+  "derived_commentary": 40,
+  "topical_en": 40,
+  "gemara_en": 15,
+  "halacha_en": 25,
+  "authority_en": 20,
+  "minhag_prayer": 15,
+  "conv_followup": 15,
+  "topical_he": 35,
+  "hebrew_terms": 15,
+  "aramaic_gemara": 15,
+  "ambiguous": 15,
+  "unanswerable": 25,
+  "contradictory_sources": 15,
+  "quote_en": 90,
+  "quote_he": 90,
+  "quote_mishnah_en": 60,
+  "quote_halacha_en": 45,
+  "authority_derived": 125
+ },
+ "by_split": {
+  "dev": 829,
+  "heldout": 179
+ },
+ "by_lang": {
+  "en": 725,
+  "he": 220,
+  "translit": 63
+ },
+ "n_abstain": 68,
+ "gold_provenance": "engineering-authored, NOT rabbinically reviewed"
+}

@@ -1,0 +1,53 @@
+{
+  "candidate_id": "pesach-kashering-kitchen",
+  "topic": "holidays",
+  "canonical_question": "What are the sources on preparing kitchen utensils and surfaces for Passover?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 451:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "911fe0781dfc212496698de0005cfc543d51c9fef212645cb09b5f37c02f62ca",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 451:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 452:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7cfa6877289d4976b7e8528ab211abbe525d6c382a018cc5eb72e34cbbba495e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 452:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 452:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3d0daaa3d141b1d982c513c25d751f886d432f43974c07930288d189403e03e3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 452:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 451:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f43e0c82ebd180eaadae1c5e333792cbbc86282bdcedb240a7a1b63ad447842e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 451:2"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the utensil, surface or appliance",
+    "specify this circumstance: how it was used during the year",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

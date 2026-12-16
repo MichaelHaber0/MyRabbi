@@ -1,0 +1,69 @@
+{
+  "candidate_id": "shabbat-preparation",
+  "topic": "shabbat",
+  "canonical_question": "What preparations are made on the eve of Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 242:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ad2b4dac5c7cd8d01826e2c9eed155ee40541fb7f0d2541d245ddbf2ae7b0d72",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 242:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 242:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e0e993bd37b92da98566e996a0f5297731ef53d117829d84f0b348e1f36c1650",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 242:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 30:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8df7dcdf53aa6aa53381f0facb64b0447db7b7c6f8d4d3a23df3604ed81d403b",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 30:1"
+    },
+    {
+      "ref": "Rabbeinu Bahya, Bereshit 43:16:2",
+      "version_title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5d95476714c7e5b98f4472ac4204c912634aeaf327aee8ed01121e446ae08680",
+      "retrieval_query": "preparation eve of Sabbath"
+    },
+    {
+      "ref": "Zohar, Yitro 27:3",
+      "version_title": "The Zohar; London, Soncino Press, 1933",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "35418040d99b66634b8df4189b54678628c6c5543a015913d4cbe7fdf0a95978",
+      "retrieval_query": "preparation eve of Sabbath"
+    },
+    {
+      "ref": "Sforno on Exodus 16:5:1",
+      "version_title": "Eliyahu Munk, HaChut Hameshulash",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e0aa0ac879b092956b57c5d9b207134b53e2477f12cc21062802c500a9486217",
+      "retrieval_query": "preparation eve of Sabbath"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which preparations the answer covers (food, bathing, clothing, home)",
+    "specify this circumstance: the time of day on the eve",
+    "specify this circumstance: the community's customs"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

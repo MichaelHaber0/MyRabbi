@@ -1,0 +1,77 @@
+{
+  "candidate_id": "kashrut-salting-meat",
+  "topic": "kashrut",
+  "canonical_question": "What is the process of salting and soaking meat, and what is its purpose according to the sources?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 69:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "cc687769e911b3cc5775d209b0022b12ce55ef8e3329a6b71af94172fec261ed",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 69:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 69:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "541a6b4a5b4a2f8b3e56e6cb422c5cc641366929ad2fa821369896d71af4843f",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 69:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 69:3",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "00d405847a8d66771cb77bfd6d52c3a8076e0568f771ae6a262e33f130a8c4ba",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 69:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 69:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "a11682ed41648f946d624d3f68a76bc2df513c182b31fbe418ac8ac6a34a2b51",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 69:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 70:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4d116b767ed94c215a2e97b3d929570622b21945c8a0db9dca8625b4f63dbcd1",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 70:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 70:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ad8c40209fc4c0fa2ed3803b7f9f9a41a393f4f332725f17beba41fac66a23bd",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 70:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 6:10",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "237b9ed06106d9844e5adb6fc3c535bbb39193e5708b639da7878dc2f8c96514",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 6:10"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the type of meat",
+    "specify this circumstance: whether the meat is already prepared by the seller",
+    "specify this circumstance: the community's process"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

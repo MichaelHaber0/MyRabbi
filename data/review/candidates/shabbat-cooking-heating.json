@@ -1,0 +1,133 @@
+{
+  "candidate_id": "shabbat-cooking-heating",
+  "topic": "shabbat",
+  "canonical_question": "What are the source principles regarding cooking and keeping food warm on Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 318:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "22e358364436e6dcaadcc8bded5c679a3355c27cdaf785ae66f1756badb88063",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 318:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 318:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2afd35bb9e0c61d74a3ba2c407c5da4bbcd04e88f6ae633446d53e08c14c5e31",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 318:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 253:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f4e07492e1a8a89beea237572681d905a9d6d0af2ed5c701e0728a2d2dc1d14a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 253:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 253:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "26517c1880ec296ecb011ed448129ecbd8a4d879bfa7c55342c217e4720bb510",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 253:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 257:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ec7855d39d06ee74205e546d5daaf2ee11e2dd4c460d18ff7d9bb0965f7baea5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 257:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 257:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f5082ff34322a88e4b60cbbc8a3ca185ce5ef74b3a1d4ee0b157ecb72a937cc4",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 257:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8ff0a0ee250f462bd4dfd443f4379c9291247e4fcad485ebc4f6c3b90e23aa0e",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "47e58ff933dec35a5249606cee86c360d5120ffb9c47bb27936eb2d798f39628",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "64156270e737b4e9306e20eb72027429af12769036e3ccf08c5384e3393d79d4",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "023f6eb4e9efcf7b94fe56755179d44a4cd9cf614871d92eaf77785f75d1cb19",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "79123dcb4d19aaa70071e7f6d8cb2a3b18d5f73dc7f2389f86e86f2e63ec6496",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7ddb09ecd0246bcc8daf5633083ae14e762f58a4e2e6afb3bf340ab1b2a32c8f",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 3:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c6ae26a6b53a4942787c638a9960d6dd6e6dddfb90d498e72b5e14dac47544cc",
+      "retrieval_query": "ref:Mishnah Shabbat 3:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 9:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3d93c9c10e3a708956a9ceabd95c19822021b43e482552187999d1189d633455",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 9:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food and its state (cooked, raw, liquid, solid)",
+    "specify this circumstance: the heat source",
+    "specify this circumstance: whether before Shabbat or during it"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

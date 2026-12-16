@@ -1,0 +1,37 @@
+{
+  "candidate_id": "interpersonal-honest-business",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about honesty in weights, measures and trade?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Theft 7:12",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0b548db80168a2c23875b6256656ffd540a3dee9633e2ad384b81818e8b6f2c2",
+      "retrieval_query": "ref:Mishneh Torah, Theft 7:12"
+    },
+    {
+      "ref": "Shulchan Arukh, Choshen Mishpat 231:1",
+      "version_title": "Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "285ed1ce9066467d550fb761da7144ca7d7e05927f8deffd3fb46ea541d447d3",
+      "retrieval_query": "ref:Shulchan Arukh, Choshen Mishpat 231:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of transaction",
+    "specify this circumstance: the parties",
+    "specify this circumstance: the setting"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

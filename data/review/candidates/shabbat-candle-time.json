@@ -1,0 +1,133 @@
+{
+  "candidate_id": "shabbat-candle-time",
+  "topic": "shabbat",
+  "canonical_question": "At what time are the Shabbat candles lit?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 261:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5e8cd2ed219118d1580f9f44a8021655f2c2ddd73fb4a0fcb621b26b63a8bc90",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 261:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 261:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "93ae8e088fc5ee51dbf8b64c487fffa94238624e9ee80c5a6c90204f41d22253",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 261:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 261:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d971595934fb8e1ea96ea27a22444e68afb26b5c919ceded8c96a7a76afbb3a3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 261:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 261:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0c624c8b0109fa53139f6880692d48da9a342fc0b21d9b7edc3a5c3cc1647c9c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 261:2"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 5:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3902740671cfb9d337582f3f837b7e309199d5d451af15e540068d90f8e6a798",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 5:3"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "46ab2831e6db63aa0a9733ee888af690f8b0793dfc12dff9fbe19e30b904922a",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "076c85d6946114752cddc8d3644c0e9b4bd83881e756aedf7dca0eae2f487034",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "6c0bb6e837f454d8fba4ee23107b66fa74b79d9f8b12a1486da117ec3fb0f5b0",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c6e44c8049a8b55eec23c28ffe3caf38c3e9bd3a8c51895be9d40699f01dc88f",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "28bceaf56efd19f080d0c464580533c273adb78ab674bb347d15fd878113d5f9",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ed321fe688ac6f9ecc8cd75d8018192ef803cc23b579ad11878b1e64fe8478a9",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:7",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "a88f46756ef60ecc1b785e91c3075318b80865ef5fb4f6b3f6e09aa3167b3eaa",
+      "retrieval_query": "ref:Mishnah Shabbat 2:7"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f97639d71ec4409283a8851e78c50f7daa85e75a8b855ce3fe56dd2c54fbfe5a",
+      "retrieval_query": "time kindle Shabbat lights"
+    },
+    {
+      "ref": "Bartenura on Mishnah Tamid 3:9:4",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "925704e5b541699a44275e031da7db20ed1fca85f231a5e63fe7dc9c379fd437",
+      "retrieval_query": "time kindle Shabbat lights"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the community's custom on the number of minutes before sunset",
+    "specify this circumstance: the location and season",
+    "specify this circumstance: the method of calculating sunset"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

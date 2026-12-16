@@ -1,0 +1,68 @@
+{
+  "candidate_id": "roshhashana-customs-foods",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about customary foods and symbolic practices on Rosh Hashanah?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 583:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "424e669256dd76e0fa57b8f03396aad0d7d257e429d0b757ee81fc14469cf8f3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 583:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 583:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8e143d4bb533c28632200017e806a5be0c4208a24718f8c31c161a232e8fdbd4",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 583:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 583:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "aa1ebf6c9d79f1496682dfcf43bf3384e531e2a223213c31e6b361d7295773b0",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 583:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 583:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "03ea32e7219498b00086049f3c00feedd3123e249ffb834e06b102674b0dd915",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 583:2"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 129:9",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "36ea24bc66f53b52bba2bd281ab82d7e63f9e4cd352f29bb7af86a858ef219e9",
+      "retrieval_query": "Rosh Hashanah customary foods"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 131:12",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "40cd2d48c5669507f87169ee7717744c6a4a5f44a266fe47b72cb312994e0a3f",
+      "retrieval_query": "Rosh Hashanah customary foods"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the custom in question",
+    "specify this circumstance: the community"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

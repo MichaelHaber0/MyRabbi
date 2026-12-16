@@ -1,0 +1,16 @@
+{
+ "model": "sentence-transformers/LaBSE",
+ "tag": "M",
+ "n_segments": 15000,
+ "dim": 768,
+ "max_len_tokens": 128,
+ "truncated_fraction_sampled": 0.1395,
+ "threads": 2,
+ "wall_s_this_run": 912.0,
+ "segments_embedded_this_run_upper_bound": 15000,
+ "segs_per_s_this_run": 16.45,
+ "peak_rss_mb": 2304,
+ "index_bytes_fp32": 46080000,
+ "prefix_passage": "",
+ "torch": "2.15.0+cpu"
+}

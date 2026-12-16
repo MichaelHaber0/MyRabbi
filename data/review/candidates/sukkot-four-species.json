@@ -1,0 +1,149 @@
+{
+  "candidate_id": "sukkot-four-species",
+  "topic": "holidays",
+  "canonical_question": "What are the four species taken on Sukkot and what are their basic requirements?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 645:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7a28d34bcbcfc197768379fac5835ceafbc2c7eaff62d9e1aea808365fa9de70",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 645:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 645:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f00c027a7160e348307bc3e8922344b5476aedbeebaeb592400fbaf9fc98ac6b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 645:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 651:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9bd12e4e14cf10a29ee590fd2bf811e41d7bcec42148b82a578bf977fed43292",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 651:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 651:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "201341d47eaaf48a23fde5ceb7d3620d9057d866b007524c14d0d958b993e7c5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 651:1"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 7:5",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f511d078409b284a5192824d761ee42b747a4e7dfbbcadb9e902c4898c6d548b",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 7:5"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 8:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b74796502d3d61ef17cf99e0228728435e80263f550fe10cb7aee4228438cfaa",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 8:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "35ebbfb3204e6d2f425dc349c8cfa0dc8a48b001fc8c992905ee887f1f2a6fc5",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "208ef5609a069c061f382f417281e9c3645413f61318b7ef9899e08a405eafcc",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "912c82adb3d83bc0c1eff896aa51d2f4e9a20fb66ed7954b74627a9e469003bf",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e44a057a19f0758deb0eb4825fa29935652a930e5757cc9fae1b1ca715eea911",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "31ae76fbd7dbcb29ef772c854683d512ab1da799cb04e1661c4a572f1a9d7563",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2463988a0b4b97f0e10f5ff8ccea16ffb4c922f3d97adeaa00bc9fd4bcb6e022",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 3:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8534c09b015aa58b5caedd54bd1e8d4c69a8653536508f11bf07f06333e50b56",
+      "retrieval_query": "ref:Mishnah Sukkah 3:1"
+    },
+    {
+      "ref": "Daf Shevui to Sukkah 34b:4",
+      "version_title": "Daf Shevui",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "77410ffcadd856842c7e3ba623f2525bc8c1a765094a8fad1426d9dabfe92c7a",
+      "retrieval_query": "four species lulav etrog"
+    },
+    {
+      "ref": "Daf Shevui to Sukkah 31a:13",
+      "version_title": "Daf Shevui",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d2ef1e04518c1781eba7e2e9e9472ef92f4c2b96ac77b32d958bdade5481354a",
+      "retrieval_query": "four species lulav etrog"
+    },
+    {
+      "ref": "English Explanation of Mishnah Sukkah 3:8:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "7e3adfe7dcfef681c61bfd18e0b30961a608a217f02093e206128c5dba1df15e",
+      "retrieval_query": "four species lulav etrog"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: each species and its quality",
+    "specify this circumstance: the day (Shabbat or weekday)",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,109 @@
+{
+  "candidate_id": "pesach-haggadah-telling",
+  "topic": "holidays",
+  "canonical_question": "What is the obligation to tell the story of the Exodus at the seder?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 7:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c59167264510098c77f4e9e0f63b2ec94ee621331c22a7db4505c78a5f74a1c3",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 7:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 8:5",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d13e3b46769bf236bc5c66e67a41973e1837980ebc8ee197e4bdbb28040662ea",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 8:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:5",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "815229da0939b03a183b2becfcb3dc870a2f8fc5ba14b5b74b631a4279fabc9a",
+      "retrieval_query": "ref:Mishnah Pesachim 10:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "210ebd596567b371bb0c95fc072933fb06194dcfcd2f9c6af0a5b21676ad3434",
+      "retrieval_query": "ref:Mishnah Pesachim 10:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "48cb887ffa24b9a723a8ee55750eeea6b0fdf909a23c8ec17b92bb9e4c25b687",
+      "retrieval_query": "ref:Mishnah Pesachim 10:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6b898eadda40c95d2a23f09c2f55ff4571d60e00c639d3858d4e5f81a50e3eb2",
+      "retrieval_query": "ref:Mishnah Pesachim 10:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "82c454510c0063b2ad534107a2d9249fd470f8f3fc48e393394b6b2fb94db612",
+      "retrieval_query": "ref:Mishnah Pesachim 10:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 10:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c96b134df9697003a9fb4cef144e2ec857935d293b2408ffcead8071fe68f212",
+      "retrieval_query": "ref:Mishnah Pesachim 10:5"
+    },
+    {
+      "ref": "Peirush Hafla'ah on Pesach Haggadah, Magid, The Four Sons 5:1",
+      "version_title": "Peirush Hafla'ah on Pesach Haggadah, translated and interpreted by Rabbi Mark B. Greenspan, Oceanside, NY, 2010",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "cff03398ad9d3909f1f93f8dcccd068098e0f106f0110d63b6bd89cfe33ec3fb",
+      "retrieval_query": "tell Exodus seder obligation"
+    },
+    {
+      "ref": "Marbeh Lesaper on Pesach Haggadah, Magid, We Were Slaves in Egypt 2:5",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5eb5ef1c038768d1130f7f20455ba0b7a48634f9e8ccffe65727937487135d14",
+      "retrieval_query": "tell Exodus seder obligation"
+    },
+    {
+      "ref": "Peirush Hafla'ah on Pesach Haggadah, Magid, Yechol Me'rosh Chodesh 1:1",
+      "version_title": "Peirush Hafla'ah on Pesach Haggadah, translated and interpreted by Rabbi Mark B. Greenspan, Oceanside, NY, 2010",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "85d8ed435e55af02af30c9af3325887d438fa6e7c3162686f13cebc78b089bea",
+      "retrieval_query": "tell Exodus seder obligation"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the person (adult, minor)",
+    "specify this circumstance: the language used",
+    "specify this circumstance: the community's text"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

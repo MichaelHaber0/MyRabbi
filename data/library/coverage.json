@@ -1,0 +1,717 @@
+{
+  "by_classification": {
+    "commentary": 2420,
+    "halachic-code": 287,
+    "kabbalah-chasidut": 222,
+    "liturgy": 93,
+    "midrash": 183,
+    "mishnah-tosefta": 1785,
+    "mussar-philosophy": 210,
+    "nevi'im-ketuvim": 1101,
+    "other": 88,
+    "responsa": 157,
+    "talmud": 1201,
+    "written-torah": 431
+  },
+  "by_language": {
+    "en": 2668,
+    "he": 5510
+  },
+  "by_license": {
+    "cc-by": 992,
+    "cc0": 1381,
+    "public-domain": 5805
+  },
+  "by_verification": {
+    "RIGHTS_HOLD": 2009,
+    "UNVERIFIED": 6169
+  },
+  "checklist": [
+    {
+      "by_language": {
+        "en": {
+          "editions": 44,
+          "segments": 42685
+        },
+        "he": {
+          "editions": 20,
+          "segments": 23369
+        }
+      },
+      "editions": 64,
+      "item": "Written Torah (Chumash, base text)",
+      "licenses": {
+        "cc-by": 14,
+        "cc0": 10,
+        "public-domain": 40
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 5
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 108,
+          "segments": 38574
+        },
+        "he": {
+          "editions": 84,
+          "segments": 37103
+        }
+      },
+      "editions": 192,
+      "item": "Prophets (base text)",
+      "licenses": {
+        "cc-by": 17,
+        "cc0": 21,
+        "public-domain": 154
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 21
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 76,
+          "segments": 36124
+        },
+        "he": {
+          "editions": 54,
+          "segments": 32576
+        }
+      },
+      "editions": 130,
+      "item": "Writings (base text)",
+      "licenses": {
+        "cc-by": 25,
+        "cc0": 11,
+        "public-domain": 94
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 13
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 303,
+          "segments": 18521
+        },
+        "he": {
+          "editions": 64,
+          "segments": 4192
+        }
+      },
+      "editions": 367,
+      "item": "Mishnah (base text)",
+      "licenses": {
+        "cc-by": 95,
+        "cc0": 62,
+        "public-domain": 210
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 63
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 70,
+          "segments": 2559
+        },
+        "he": {
+          "editions": 34,
+          "segments": 3567
+        }
+      },
+      "editions": 104,
+      "item": "Tosefta (base text)",
+      "licenses": {
+        "cc-by": 37,
+        "cc0": 67
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 87
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 135,
+          "segments": 101012
+        },
+        "he": {
+          "editions": 50,
+          "segments": 12623
+        }
+      },
+      "editions": 185,
+      "item": "Babylonian Talmud (base text)",
+      "licenses": {
+        "cc-by": 30,
+        "cc0": 60,
+        "public-domain": 95
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 92
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 57,
+          "segments": 10932
+        }
+      },
+      "editions": 57,
+      "item": "Jerusalem Talmud (base text)",
+      "licenses": {
+        "cc0": 18,
+        "public-domain": 39
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 39
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 84,
+          "segments": 24745
+        },
+        "he": {
+          "editions": 94,
+          "segments": 142321
+        }
+      },
+      "editions": 178,
+      "item": "Midrash",
+      "licenses": {
+        "cc-by": 36,
+        "cc0": 43,
+        "public-domain": 99
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 114
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 133,
+          "segments": 43828
+        },
+        "he": {
+          "editions": 116,
+          "segments": 168052
+        }
+      },
+      "editions": 249,
+      "item": "Rashi (any work)",
+      "licenses": {
+        "cc-by": 70,
+        "cc0": 97,
+        "public-domain": 82
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 75
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 32,
+          "segments": 966
+        },
+        "he": {
+          "editions": 30,
+          "segments": 22800
+        }
+      },
+      "editions": 62,
+      "item": "Tosafot (any work)",
+      "licenses": {
+        "cc-by": 3,
+        "cc0": 29,
+        "public-domain": 30
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 33
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 18,
+          "segments": 2743
+        },
+        "he": {
+          "editions": 11,
+          "segments": 4399
+        }
+      },
+      "editions": 29,
+      "item": "Ramban (any work)",
+      "licenses": {
+        "cc-by": 12,
+        "cc0": 11,
+        "public-domain": 6
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 6
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 127,
+          "segments": 8260
+        }
+      },
+      "editions": 127,
+      "item": "Mishneh Torah (Rambam)",
+      "licenses": {
+        "cc-by": 12,
+        "cc0": 73,
+        "public-domain": 42
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 74
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 3,
+          "segments": 2851
+        },
+        "he": {
+          "editions": 4,
+          "segments": 8463
+        }
+      },
+      "editions": 7,
+      "item": "Tur",
+      "licenses": {
+        "cc-by": 1,
+        "cc0": 2,
+        "public-domain": 4
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 2
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 12,
+          "segments": 7796
+        },
+        "he": {
+          "editions": 4,
+          "segments": 13552
+        }
+      },
+      "editions": 16,
+      "item": "Shulchan Arukh",
+      "licenses": {
+        "cc-by": 5,
+        "cc0": 6,
+        "public-domain": 5
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 6
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 1,
+          "segments": 960
+        },
+        "he": {
+          "editions": 1,
+          "segments": 12912
+        }
+      },
+      "editions": 2,
+      "item": "Mishnah Berurah",
+      "licenses": {
+        "cc0": 1,
+        "public-domain": 1
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 1
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 2,
+          "segments": 261
+        },
+        "he": {
+          "editions": 3,
+          "segments": 16210
+        }
+      },
+      "editions": 5,
+      "item": "Arukh HaShulchan",
+      "licenses": {
+        "cc-by": 1,
+        "cc0": 1,
+        "public-domain": 3
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 2
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 1,
+          "segments": 27
+        },
+        "he": {
+          "editions": 3,
+          "segments": 38543
+        }
+      },
+      "editions": 4,
+      "item": "Kaf HaChayim",
+      "licenses": {
+        "cc0": 1,
+        "public-domain": 3
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 2
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 1,
+          "segments": 92
+        },
+        "he": {
+          "editions": 1,
+          "segments": 842
+        }
+      },
+      "editions": 2,
+      "item": "Ben Ish Chai (any spelling; may be drashot only)",
+      "licenses": {
+        "cc0": 1,
+        "public-domain": 1
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 1
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 2,
+          "segments": 166
+        },
+        "he": {
+          "editions": 2,
+          "segments": 12217
+        }
+      },
+      "editions": 4,
+      "item": "Shach (Siftei Kohen)",
+      "licenses": {
+        "cc0": 2,
+        "public-domain": 2
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 2
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 2,
+          "segments": 25
+        },
+        "he": {
+          "editions": 4,
+          "segments": 9591
+        }
+      },
+      "editions": 6,
+      "item": "Taz (Turei Zahav)",
+      "licenses": {
+        "cc0": 2,
+        "public-domain": 4
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 4
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 1,
+          "segments": 26
+        },
+        "he": {
+          "editions": 1,
+          "segments": 6401
+        }
+      },
+      "editions": 2,
+      "item": "Rav Pealim (Responsa)",
+      "licenses": {
+        "cc0": 1,
+        "public-domain": 1
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 1
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 70,
+          "segments": 2574
+        },
+        "he": {
+          "editions": 87,
+          "segments": 101500
+        }
+      },
+      "editions": 157,
+      "item": "Responsa",
+      "licenses": {
+        "cc-by": 31,
+        "cc0": 43,
+        "public-domain": 83
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 94
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 63,
+          "segments": 91642
+        },
+        "he": {
+          "editions": 27,
+          "segments": 89953
+        }
+      },
+      "editions": 90,
+      "item": "Siddur / Liturgy",
+      "licenses": {
+        "cc-by": 31,
+        "cc0": 32,
+        "public-domain": 27
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 50
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 51,
+          "segments": 18134
+        },
+        "he": {
+          "editions": 34,
+          "segments": 70110
+        }
+      },
+      "editions": 85,
+      "item": "Zohar / Kabbalah",
+      "licenses": {
+        "cc-by": 8,
+        "cc0": 40,
+        "public-domain": 37
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 59
+    },
+    {
+      "by_language": {
+        "en": {
+          "editions": 118,
+          "segments": 24210
+        },
+        "he": {
+          "editions": 82,
+          "segments": 93311
+        }
+      },
+      "editions": 200,
+      "item": "Mussar / Jewish Thought",
+      "licenses": {
+        "cc-by": 38,
+        "cc0": 82,
+        "public-domain": 80
+      },
+      "status": "PARTIAL-OR-UNKNOWN (not measured against canon)",
+      "works": 116
+    }
+  ],
+  "editions": 8178,
+  "rights_hold_editions": 2009,
+  "segments": 3128212,
+  "segments_by_classification": {
+    "commentary": 502945,
+    "halachic-code": 143204,
+    "kabbalah-chasidut": 177191,
+    "liturgy": 182281,
+    "midrash": 177985,
+    "mishnah-tosefta": 347969,
+    "mussar-philosophy": 124278,
+    "nevi'im-ketuvim": 557170,
+    "other": 45808,
+    "responsa": 104074,
+    "talmud": 505584,
+    "written-torah": 259723
+  },
+  "segments_by_language": {
+    "en": 719480,
+    "he": 2408732
+  },
+  "talmud_daf_gap_editions": 537,
+  "talmud_daf_gap_examples": [
+    {
+      "language": "en",
+      "missing_dapim": 14,
+      "version": "Sefaria Community Translation",
+      "work": "Arakhin"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 67,
+      "version": "Sefaria Community Translation",
+      "work": "Avodah Zarah"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 292,
+      "version": "Sefaria Community Translation",
+      "work": "Bava Batra"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 170,
+      "version": "Sefaria Community Translation",
+      "work": "Bava Kamma"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 180,
+      "version": "Sefaria Community Translation",
+      "work": "Bava Metzia"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 236,
+      "version": "Warsaw, 1890",
+      "work": "Be'er Sheva on Chullin"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 35,
+      "version": "Warsaw, 1890",
+      "work": "Be'er Sheva on Keritot"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 4,
+      "version": "Warsaw, 1890",
+      "work": "Be'er Sheva on Sanhedrin"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 63,
+      "version": "Warsaw, 1890",
+      "work": "Be'er Sheva on Sotah"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 58,
+      "version": "Sefaria Community Translation",
+      "work": "Beitzah"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 39,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Arakhin"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 89,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Avodah Zarah"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 268,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Bava Batra"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 192,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Bava Kamma"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 165,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Bava Metzia"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 49,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Beitzah"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 92,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Bekhorot"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 50,
+      "version": "Sefaria Community Translation",
+      "work": "Ben Yehoyada on Berakhot"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 25,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Berakhot"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 27,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Chagigah"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 228,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Chullin"
+    },
+    {
+      "language": "en",
+      "missing_dapim": 19,
+      "version": "Sefaria Community Translation",
+      "work": "Ben Yehoyada on Eruvin"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 173,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Eruvin"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 132,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Gittin"
+    },
+    {
+      "language": "he",
+      "missing_dapim": 12,
+      "version": "Senlake edition 2019 based on Ben Yehoyada, Jerusalem, 1897",
+      "work": "Ben Yehoyada on Horayot"
+    }
+  ],
+  "usable_editions": 6169,
+  "usable_segments": 2872491,
+  "works": 5711
+}

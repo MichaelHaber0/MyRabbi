@@ -1,0 +1,23 @@
+{
+ "n_queries": 298,
+ "per_category": {
+  "conflicting": 18,
+  "context": 22,
+  "derived_commentary": 40,
+  "en_nl": 32,
+  "halakhic_text": 15,
+  "he_nl": 26,
+  "indirect": 28,
+  "insufficient": 28,
+  "multi_source": 22,
+  "paraphrase": 28,
+  "talmud_en": 8,
+  "translit": 31
+ },
+ "n_answerable": 270,
+ "n_abstain": 28,
+ "gold_groups": 813,
+ "seed": 20261213,
+ "gold_validation_problems": 0,
+ "gold_provenance": "engineering-authored, NOT rabbinically reviewed"
+}

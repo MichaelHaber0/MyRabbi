@@ -1,0 +1,189 @@
+{
+  "candidate_id": "blessings-vegetables",
+  "topic": "blessings",
+  "canonical_question": "Which blessing is said before eating vegetables that grow from the ground, and what determines the choice?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 205:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a761d99e4e1cc36624f6ce23586aec16989cbbcd01207d6bf55ad39158e767b2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 205:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 205:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8c73e87566b381deca391f2b17f3b9263ee1649e3df4834e07548ddc340eb6a6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 205:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 203:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "379722f501630ee54ae4ddeca672587b867a4820860a54aea8721188fcdbba34",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 203:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 203:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "03d9e01c73b33f0239379fe6766c7320bba8cc3f82fb9b4055beb2ace7cf53b8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 203:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "dab17e0d0de0bbcb26ed15cc1bb846cdd76e5a632eccbf02eca8e207da33f14b",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 8:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8a35323102183d713afe2760a443a46c7996cdae3678ca77d515e9c66c80d399",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 8:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "90f62f033d9d1a011095f0fc2d14bf2e947f27927a679e4bf4bb1cbe812cb9a1",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b67100877652a630888124836ffc59270afcf5857d444eacf910949994e297c6",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "025d202e40e08d6acba32a7d1c050eadfc6343f0555214fc15b08783f064e281",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "522a1657d86b594b5de51158dde8ce1bfdaf356d3903c8e31e8e802b7df70f91",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c22a694dae99c5d175706e2dae5d13fa6a7e28d005f93cbcce1f4a38553d7d1b",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "89317eec5fcc1923ecfcb7e7a31d3d76ef1fc74222f14c19cf9da295921e33a9",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:3",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "21376294ced23df923845a5ccb6f50e595f52e70189795b20874fa7869718ee3",
+      "retrieval_query": "ref:Mishnah Berakhot 6:3"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:3",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2d59067e6dac501d07d5ec63091359a4ba067c3e5d2ad9862b402744dfbe7e1c",
+      "retrieval_query": "ref:Mishnah Berakhot 6:3"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:3",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d0596416d085809d6c1c18af97d96b6569c1ddf47eea37a0b0b6c993c29bee55",
+      "retrieval_query": "ref:Mishnah Berakhot 6:3"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:3",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "8e66f8c44647a025ca5eb7d9e26abac490be20bf3ef5975d088fc51d6834ace0",
+      "retrieval_query": "ref:Mishnah Berakhot 6:3"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:3",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bbb7745f5788fdd7feeda9a6b97dce50b965dcb44f3426fcf0aaff9400741326",
+      "retrieval_query": "ref:Mishnah Berakhot 6:3"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:3",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "863a40ac8c2e7303d8cdc3e0eb302e0f8bfbb3f983ad324a83f3308e0305f773",
+      "retrieval_query": "ref:Mishnah Berakhot 6:3"
+    },
+    {
+      "ref": "English Explanation of Mishnah Berakhot 6:1:4",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0d29b730c61414ba5184cc5361742bb6a8dfbc53cb0445f4b232e2d25eeab0e6",
+      "retrieval_query": "blessing vegetables ground"
+    },
+    {
+      "ref": "Bartenura on Mishnah Berakhot 6:1:2",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "31e5c0d2641acc5667e28dee8d1247bbf9ab82f01d29b45d8c2f030265398483",
+      "retrieval_query": "blessing vegetables ground"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:3",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "cd81d6ac86262e03e32e96703b073b7870194c0156266b8582b9e690921c5c69",
+      "retrieval_query": "blessing vegetables ground"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the specific vegetable and whether it is raw, cooked or processed",
+    "specify this circumstance: whether eaten alone, as part of a bread meal, or as a dessert",
+    "specify this circumstance: the reviewer's community for borderline foods"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

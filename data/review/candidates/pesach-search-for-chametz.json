@@ -1,0 +1,133 @@
+{
+  "candidate_id": "pesach-search-for-chametz",
+  "topic": "holidays",
+  "canonical_question": "What is the search for chametz and when is it done?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 431:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "396cdf8369df67f9c69b8bef3d99934e4360cb42498c01a1f25260bb956f6f90",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 431:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 431:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "9ebf4716fb6287ffe86711bbfad235254ba47673b60ab0ecfe69d7dc7a29b730",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 431:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 433:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "44f82747fe64afd18a1a534aa8362f3b4c23e1f99ecbc6b9262f227ab335bc0c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 433:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 433:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2f82876f8a932eb0f32ce89be93c3f102ef9888e4e2874b17285cb841836646e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 433:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ad242f083f88e86519f62d4e1107c89e0e89d6fc32c0eabf2f829b0123057a57",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "1f3422d0874ab3e21485e930217789366a331e0489457fdb29e9f644898a0065",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "bfa660640167e4bce1cfdf820c1272a5a252ad417cbb841db854a088d41aaf5c",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "8ee23da0bd51ce157a6f1562d192bf7e0690416acde90e822f349985e19429dd",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b195197d7cfa8d65b5f67e82ce3ac99e1cd5b549665d8570bed3b1cab6f5677d",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "9f737dd0714fde3a7fe45db03acd1771630a89fe038927127e77050df2f6e2ef",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 1:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1c68386688555694379b9801e12800992d077e2876b19764dc8c8a8947d5f063",
+      "retrieval_query": "ref:Mishnah Pesachim 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 3:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "193da01881d7f00a1a777d1035e7ef61aa58507db26a0feca0a19a0fed8535dd",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 3:1"
+    },
+    {
+      "ref": "Mishnah Berurah 433:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d231bbb66b117874b96c8df09181a9ba08cb92f6c0a10dc38d459931feee3067",
+      "retrieval_query": "search for chametz night"
+    },
+    {
+      "ref": "Ben Ish Hai, Halachot 1st Year, Tzav 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "a994074afc27c48d131dd3bb2630f2927ded59bd4938a8715433f370a195dd00",
+      "retrieval_query": "search for chametz night"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the place and the situation",
+    "specify this circumstance: when the eve of Passover falls on Shabbat",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

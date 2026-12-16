@@ -1,0 +1,26 @@
+{
+ "format": "myrabbi-review-package-v1",
+ "package_id": "demo-needs-research",
+ "topic": "demo-topic-2",
+ "language": "en",
+ "question": "DEMO: which synthetic custom applies in a synthetic dispute?",
+ "sources": [
+  {
+   "ref": "Synthetic Demo Law 5:1",
+   "version_title": "Synthetic Demo Edition A",
+   "language": "en",
+   "license_label": "Public Domain (synthetic)",
+   "text": "Synthetic rule: in a dispute the synthetic custom of the place decides."
+  }
+ ],
+ "draft_components": [
+  {
+   "kind": "summary",
+   "origin": "engineering",
+   "generator": "demo-engineering",
+   "text": "Disputed in the synthetic corpus; needs more research."
+  }
+ ],
+ "synthetic": true,
+ "notes": "DEMO package."
+}

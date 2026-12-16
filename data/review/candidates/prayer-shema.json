@@ -1,0 +1,125 @@
+{
+  "candidate_id": "prayer-shema",
+  "topic": "prayer",
+  "canonical_question": "What is the obligation to recite the Shema and when does it apply?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d233175f4a8cebf3010764274ec8fab7b26073e4378908b6201feeb45b756908",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2e61a88664878a47c61918fd25c8398792e9b8a13479261d5ad59cbeccd9cbe3",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8ea082e15dbb8e57a51150536cec49a32554a920a1276aac00cb7ce16abb83a4",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "371aba3747e0d2aac68579be2f79f44bb7ca019560564d59063b2c5b5ad28a24",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "8db55b72ed86a3cee3b65e1c4e4293b7e8a4d0ac4a3c7214e8b296eacc326fa0",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e5f5b31bc2f4b6e8cd77a3eb122db5efcb4e651f8c2ae1e382b734fd90fc9fcc",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "9a6d9d98531ca4863aaea997302748b712e5f31bed09347479f67a1590b014f3",
+      "retrieval_query": "ref:Mishnah Berakhot 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Reading the Shema 1:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2068ddae490d7ede4ea270be4667a572b31c2e250213603747f7136976a67ac3",
+      "retrieval_query": "ref:Mishneh Torah, Reading the Shema 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Reading the Shema 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4ccc73986ea2f22b910bca9449d46bfe764a50dac48d05f3f369250f177e5497",
+      "retrieval_query": "ref:Mishneh Torah, Reading the Shema 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Reading the Shema 1:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e25de13d46a84350a5a1a84bcbb158c26c0797fe81c0114c47999bb799918968",
+      "retrieval_query": "ref:Mishneh Torah, Reading the Shema 1:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 58:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e43fe3ab2e9113a8333883e36209dcfef6e3ffbb94e1a22870dbe263836e6042",
+      "retrieval_query": "recite Shema time"
+    },
+    {
+      "ref": "Bartenura on Mishnah Berakhot 1:2:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ed8957383747099a62037d3064f1f7570c06564539ea162b5dfcda7dcce12af8",
+      "retrieval_query": "recite Shema time"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 58:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f3dd252b44af534ffde87926a6bcd84ad87d3fff3fffc42e0305561eebbb1f61",
+      "retrieval_query": "recite Shema time"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: morning or evening Shema",
+    "specify this circumstance: the latest times the answer relies on",
+    "specify this circumstance: who is obligated"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

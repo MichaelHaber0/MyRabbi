@@ -1,0 +1,69 @@
+{
+  "candidate_id": "chanukah-lights",
+  "topic": "holidays",
+  "canonical_question": "What is the mitzvah of lighting Chanukah lights and how many are lit each night?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 671:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "855aeaa78ba28f9a3bc772394f18357eb1ad726bd2802788dfcd84aa6dabc5ea",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 671:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 671:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c05e75905897ffc8492532484bad9928c467f6d0de2786a771d07cb11aec0e67",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 671:1"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 4:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "80745cb29f57bb7d671a8fe08ca33477c786fd67484309433d57ede9dba78338",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 4:1"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 4:12",
+      "version_title": "Maimonides' Mishneh Torah, edited by Philip Birnbaum, New York, 1967",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "3395502f7779fc53de5574d762d7c20931fcfa8c5bf6844430e952b5e1fadeb1",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 4:12"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 4:12",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "cf625cbf893ae9db1e6fe557baf0856ed957fb803c019b07894422b653f86b45",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 4:12"
+    },
+    {
+      "ref": "Shenei Luchot HaBerit, Torah Shebikhtav, Vayeshev, Miketz, Vayigash, Torah Ohr 149",
+      "version_title": "Shney Luchot Habrit by Rabbi Eliyahu Munk",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f3421db7bf9ef9ea6608dc7ee62ba87520d9d304983276b5a21ed15316278ec3",
+      "retrieval_query": "Chanukah lights kindle each night"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the night",
+    "specify this circumstance: the community's custom on the number of lights",
+    "specify this circumstance: who lights"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

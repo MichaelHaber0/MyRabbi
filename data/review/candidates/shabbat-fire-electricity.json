@@ -1,0 +1,85 @@
+{
+  "candidate_id": "shabbat-fire-electricity",
+  "topic": "shabbat",
+  "canonical_question": "Which sources are cited in discussions of kindling and extinguishing fire on Shabbat, and in later discussions of electricity?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Sabbath 12:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0040f1260b359740a000d3955e2789a4b470e7c6bd1d6373ec4041135f8ffc4a",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 12:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "31df0c9a7a9ee8cd2d973ffedfa77a19aeaa53775eadc6688db5d8ee1714d847",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "3c62f54d6c19ba6fc7124ad725978c9e7e6ae13fd3df36fbd3dd5e5ab494da9e",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "06604118ec340c3e0d138a91a8a3082a759bcbabc6e92dfac4b2d23c9c24c57f",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "04e61f1fcdca94dccb73091f9f245f25b4e1b989c61b16b1b5dc18592a92224f",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "8fd1d362b5966fcc315cb58327d0f185c61074a22c03ba846c4fd5d15a99eb2a",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f7e12155d4efdb1da81909d51803b3d5b4efcafc99cd55509f0fbca76938afd2",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 2:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "cda81be8fc722b7a0964ea468ed493641b07120ab2800f811fecde57f864e6f3",
+      "retrieval_query": "ref:Mishnah Shabbat 2:5"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the activity (turning on a light, using an appliance, other)",
+    "specify this circumstance: the type of device",
+    "specify this circumstance: the reasoning of the authority the reviewer relies on"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

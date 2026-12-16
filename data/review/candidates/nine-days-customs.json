@@ -1,0 +1,69 @@
+{
+  "candidate_id": "nine-days-customs",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about the customs of the Nine Days (meat, wine, laundry, building)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3e25b37b30f9fb60dbf1157a200e46cc64be25f1a46c53fb295509c066f8c742",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "13b4df14b0cda505ac144990b534d44d09bf4cc38420bb0faffdde336eb2cee5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:9",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f80a2f58d8af7b13554409722c68d69570358e23b609a9358a2b8e5730c1bf13",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:9"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "19fcb62ca0ce3ba1862084d7dad1d925c1ffb16931166afa83686b82898bb4c2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:9"
+    },
+    {
+      "ref": "Mishneh Torah, Fasts 5:6",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "aae30dc8cd47de5861d63a3970aada402882c5c36ac7ddf9073b6769d83a38f7",
+      "retrieval_query": "ref:Mishneh Torah, Fasts 5:6"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 122:8",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ecf85730d0c691ab314cb0f1115ff04edc9e6bb11e9eae655efbb17f70b1b7a2",
+      "retrieval_query": "Nine Days Av meat wine"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the activity in question",
+    "specify this circumstance: the community's customs and dates",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

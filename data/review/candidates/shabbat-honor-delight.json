@@ -1,0 +1,84 @@
+{
+  "candidate_id": "shabbat-honor-delight",
+  "topic": "shabbat",
+  "canonical_question": "What do the sources say about honouring and delighting in Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Sabbath 30:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8df7dcdf53aa6aa53381f0facb64b0447db7b7c6f8d4d3a23df3604ed81d403b",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 30:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 30:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "419895d72c65c42265e9853b6e0477ac70fc2e36b8bbb888802900f23fe3f753",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 30:7"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 262:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b06735a7cd327a311fe8f4c2a66b0a9a52de15aa716b865ef386b842ede742cc",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 262:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 262:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5e6041bd94c4ed3e037ebc1f52c91827493c06a2e8e84f57f6470ab8b1ff2624",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 262:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 242:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ad2b4dac5c7cd8d01826e2c9eed155ee40541fb7f0d2541d245ddbf2ae7b0d72",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 242:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 242:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e0e993bd37b92da98566e996a0f5297731ef53d117829d84f0b348e1f36c1650",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 242:1"
+    },
+    {
+      "ref": "Midrash Tanchuma, Bereshit 2:2",
+      "version_title": "Midrash Tanhuma-Yelammedenu, trans. Samuel A. Berman",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b1e5db9c9435df309580d57de46f8ec9169d0d15e5271a649dbdd78c73c31269",
+      "retrieval_query": "honor delight Sabbath"
+    },
+    {
+      "ref": "Sefer Chasidim 149:1",
+      "version_title": "Medieval Jewish mysticism, translated by Sholom Alchanan Singer. Northbrook, Ill. Whitehall Co., 1971",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d9725ec53069176227f97514523b0cfe9cca24fe3751db70e7e7f428cd21d716",
+      "retrieval_query": "honor delight Sabbath"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which aspect (clothing, food, house, mood)",
+    "specify this circumstance: the community's customs"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

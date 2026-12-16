@@ -1,0 +1,77 @@
+{
+  "candidate_id": "morning-blessings",
+  "topic": "everyday-practice",
+  "canonical_question": "What are the morning blessings (Birkot HaShachar) and when are they said?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 46:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d357e34609d25c7a0203ac9f63cd6f868e26435bc034cb8d4493450076e5822a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 46:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 46:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b98a084dc0c23b423d9e92e0a9c6f4f16eac3bd76ca533bde70b5e485ac31027",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 46:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 6:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d234d5a597ae17d9b6b78bc554b7cfb282f545550022379b716adbdfe55bc189",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 6:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 6:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "720dc6924f48b792009cb835923f33113aba543b9c0fd8712d761c3ac22b28fa",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 6:1"
+    },
+    {
+      "ref": "Siddur Edot HaMizrach, Preparatory Prayers, Morning Blessings 1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1625206f3a09e6fb6ff98d0a62c82e916f8c442c2f75af28db6b08b633c0f5d5",
+      "retrieval_query": "morning blessings"
+    },
+    {
+      "ref": "Ramban on Exodus 40:34:12",
+      "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "71ab5b8780b75b888fbb8728e4c80530d85bc718bf5a13ed2423e1ac12022d7a",
+      "retrieval_query": "morning blessings"
+    },
+    {
+      "ref": "Maaseh Rav 2:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "bacb33f0fc094d1083b0677a1a3dd84e33e4d2e5c123dc477405c3b1ff885b71",
+      "retrieval_query": "morning blessings"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which blessings are meant",
+    "specify this circumstance: the time they are said and the person's circumstances on waking",
+    "specify this circumstance: the community's order of the blessings"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

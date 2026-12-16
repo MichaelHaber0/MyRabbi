@@ -1,0 +1,77 @@
+{
+  "candidate_id": "shabbat-muktzeh",
+  "topic": "shabbat",
+  "canonical_question": "What is muktzeh and which sources discuss handling certain items on Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 308:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c25ffc1863a0f166afbe2fb623dcb2a0da000d34cbc2504ffec4908b7c014625",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 308:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 308:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e9adecc85645c44c88ab908adff967967fabb69c962acde8c314d83f25e1d635",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 308:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 310:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a473cda9f6fa61379a08033099cc98fd2345f63f7cac00d3949ecab40a069b97",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 310:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 310:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "96c4864823185516769207bced82e1b10f4f7a65695ebc7881849bbc4cd0dc87",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 310:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 24:12",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7a0620d212caa77b71b128ab94903cbade91cf181fe69da44759594dc9455d55",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 24:12"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 24:12",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "357342a39c728bcbcbeb760e2f5ac436ffb4af20fc67d33954ce3d0f62e0821e",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 24:12"
+    },
+    {
+      "ref": "Bartenura on Mishnah Shabbat 4:2:3",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "89e079104a3c214b1ec3a2025b674d82ea96fd28121f924faa2db151afaa0231",
+      "retrieval_query": "muktzeh Sabbath handling"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the item and its use",
+    "specify this circumstance: the category of muktzeh involved",
+    "specify this circumstance: whether moving or only touching"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

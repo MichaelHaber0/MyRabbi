@@ -1,0 +1,68 @@
+{
+  "candidate_id": "brit-milah-participants",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about who performs the circumcision and the roles of the participants?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 264:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ff8fb76d544eed6423df0d6f15b027deb201ead705b266fde6c3e16f68589aee",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 264:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 264:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0f797cc9de7edf102ed821d837717adab66039268b8698e9a1526433c22834c5",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 264:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 265:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "762a52969aa82405334de214cbe269747a78bd70227c0f5c58380588c35e5a70",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 265:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 265:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b309a191bade294832aab18a6e48cc500c9b39352b0ec190385325cd8115ccee",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 265:1"
+    },
+    {
+      "ref": "Mishneh Torah, Circumcision 2:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "1b58bd96f17163816565d453ef5604fdd6fcbcd97e6e7107fbd82519a4194359",
+      "retrieval_query": "ref:Mishneh Torah, Circumcision 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Circumcision 3:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "54ed2ba610cf4824b99841d47d0613cd331cf2dba634b8ae158efad5aa5d5ced",
+      "retrieval_query": "ref:Mishneh Torah, Circumcision 3:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which role",
+    "specify this circumstance: the community's customs"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

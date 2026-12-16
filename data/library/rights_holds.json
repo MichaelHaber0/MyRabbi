@@ -1,0 +1,96 @@
+{
+  "_note": "Rights-conflict rules. An edition matching a rule is put on RIGHTS_HOLD (never quotable, never retrieved) until a lawyer records LICENSE_REVIEWED. Evidence: docs/research/ALT_SOURCES_RESEARCH.md (retrieved 2026-12-13). These are precautionary holds, not findings that any edition is unlicensed. NOT legal advice.",
+  "rules": [
+    {
+      "id": "torat-emet",
+      "match": "torat\\s*-?emet",
+      "fields": [
+        "version_title",
+        "publisher_or_source",
+        "source_url"
+      ],
+      "evidence": "ALT_SOURCES_RESEARCH B4: Torat Emet's own terms say CC BY-NC-SA 2.5, rights stay with each book's owner; Sefaria labels some such versions Public Domain."
+    },
+    {
+      "id": "wikisource",
+      "match": "wikisource",
+      "fields": [
+        "version_title",
+        "publisher_or_source",
+        "source_url"
+      ],
+      "evidence": "ALT_SOURCES_RESEARCH B1: Hebrew Wikisource text is CC BY-SA 4.0 + GFDL (share-alike); Sefaria labels some Wikisource-derived versions Public Domain."
+    },
+    {
+      "id": "gerlitz-oraita",
+      "match": "gerlitz|oraita",
+      "fields": [
+        "version_title",
+        "publisher_or_source",
+        "source_url"
+      ],
+      "evidence": "ALT_SOURCES_RESEARCH B0: Gerlitz edition published by Oraita is a modern typeset edition labelled Public Domain by Sefaria; edition-level rights unverified."
+    },
+    {
+      "id": "mechon-mamre",
+      "match": "mechon[\\s-]*mamre",
+      "fields": [
+        "version_title",
+        "publisher_or_source",
+        "source_url"
+      ],
+      "evidence": "ALT_SOURCES_RESEARCH B6: Mechon Mamre states private-study copyright on its modern critical texts."
+    },
+    {
+      "id": "iggerot-moshe-1985",
+      "match": "iggerot moshe,\\s*new york,\\s*1985",
+      "fields": [
+        "version_title"
+      ],
+      "evidence": "COVERAGE_EXPANSION_PHASE2 section 1 item 5: Hebrew 'Iggerot Moshe, New York, 1985' carries CC-BY, but R. Moshe Feinstein died 1986-03-23 (MED); no rights-holder grant found. Sefaria's blanket 'no use restrictions' page sentence also lists in-copyright items, so it is not item-level evidence."
+    },
+    {
+      "id": "gray-matter",
+      "match": "gray matter,\\s*by chaim jachter",
+      "fields": [
+        "version_title"
+      ],
+      "evidence": "COVERAGE_EXPANSION_PHASE2 item 5: Gray Matter I-III (Jachter, 2000-2012, living author) labelled CC-BY with only an NLI catalogue record as source; no grant evidence found."
+    },
+    {
+      "id": "amudei-yerushalayim",
+      "match": "^amudei yerushalayim",
+      "fields": [
+        "work_id"
+      ],
+      "evidence": "COVERAGE_EXPANSION_PHASE2 item 5: Jerusalem 1969-1970 modern work labelled Public Domain; plausible only if the author died before about 1955; unverified."
+    },
+    {
+      "id": "guggenheimer-yerushalmi",
+      "match": "heinrich w\\.\\s*guggenheimer",
+      "fields": [
+        "version_title"
+      ],
+      "evidence": "COVERAGE_EXPANSION_PHASE2 item 5: de Gruyter 1999-2015 edition/translation labelled CC-BY; Sefaria's announcement names no licence and a de Gruyter open-access Yerushalmi volume was found under CC BY-NC-ND 3.0 (LOW-MED conflict). Precautionary; the publisher's partnership with Sefaria is public, so a lawyer may well clear it."
+    },
+    {
+      "id": "fjms-friedberg",
+      "match": "fjms\\.genizah\\.org",
+      "fields": [
+        "publisher_or_source",
+        "source_url",
+        "version_title"
+      ],
+      "evidence": "LIBRARY_GAPS_PHASE3 D1 (retrieved 2026-12-16): the FJMS portal Terms of Use forbid commercial use and say transcription copyright belongs to its authors; Sefaria labels the Friedberg Edition Public Domain. Applicability of the portal terms to the exported text is UNVERIFIED; the provenance is not clean."
+    },
+    {
+      "id": "beeri-kaufmann",
+      "match": "MishnaCorrectedKaufman",
+      "fields": [
+        "publisher_or_source",
+        "source_url"
+      ],
+      "evidence": "LIBRARY_GAPS_PHASE3 D2 (retrieved 2026-12-16): archive.org metadata for MishnaCorrectedKaufman00WHOLE gives licenseurl CC BY-SA 3.0; Sefaria labels the edition Public Domain. The share-alike collection is blocked."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "object": "whatsapp_business_account",
+  "entry": [
+    {
+      "id": "102290129340398",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550783881",
+              "phone_number_id": "106540352242922"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Synthetic User"
+                },
+                "wa_id": "16505551234"
+              }
+            ],
+            "messages": [
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_M1",
+                "timestamp": "1749416383",
+                "type": "text",
+                "text": {
+                  "body": "first"
+                }
+              },
+              {
+                "from": "16505551234",
+                "id": "wamid.FIXTURE_M2",
+                "timestamp": "1749416383",
+                "type": "text",
+                "text": {
+                  "body": "second"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        },
+        {
+          "value": {
+            "unrelated": true
+          },
+          "field": "account_update"
+        }
+      ]
+    },
+    {
+      "id": "102290129340399",
+      "changes": [
+        {
+          "value": {
+            "messaging_product": "whatsapp",
+            "metadata": {
+              "display_phone_number": "15550783881",
+              "phone_number_id": "106540352242922"
+            },
+            "contacts": [
+              {
+                "profile": {
+                  "name": "Synthetic User"
+                },
+                "wa_id": "16505551234"
+              }
+            ],
+            "messages": [
+              {
+                "from": "16505559999",
+                "id": "wamid.FIXTURE_M3",
+                "timestamp": "1749416383",
+                "type": "text",
+                "text": {
+                  "body": "third"
+                }
+              }
+            ]
+          },
+          "field": "messages"
+        }
+      ]
+    }
+  ]
+}

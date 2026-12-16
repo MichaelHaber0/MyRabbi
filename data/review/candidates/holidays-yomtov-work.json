@@ -1,0 +1,117 @@
+{
+  "candidate_id": "holidays-yomtov-work",
+  "topic": "holidays",
+  "canonical_question": "How does work on a festival differ from work on Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Rest on a Holiday 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3c4287510d4617cb551ef27fb9f022e514409a5f0afd76438146cf26c1d15273",
+      "retrieval_query": "ref:Mishneh Torah, Rest on a Holiday 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Rest on a Holiday 1:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8d129e946276a1c4078f14314e7f2578df5e70a454d52b79511811125689fbea",
+      "retrieval_query": "ref:Mishneh Torah, Rest on a Holiday 1:1"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "5dd94f137da6cb829f7922babd23c57b4ee6952cdf1778f194bc9e2002b7e5bf",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "cd7e5e12a60cc7b4ecb8dac3c534f5e71ba30bc6e235a5d679cec8e520ff4116",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "2eab263a7b42167995fa9346cfed7225308589502c43c986da8d6ffeba2742d5",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3b84188a24bc4ac8de64da5f13473d87aff90611d90289160e11cd564866246c",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e1b4fa261fa43ab19bc08d1a819d0a8dcc8e57a12532ae3077431ed280076ac3",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "42e47ddb7464031b2b37eaef593915783d5c25bb17357919ab52b048e1f9d5b8",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Mishnah Beitzah 5:2",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "34e78ce90bd9f04075c63bbc35528a7e9a36c0b0412f782d86d7799aafa81a98",
+      "retrieval_query": "ref:Mishnah Beitzah 5:2"
+    },
+    {
+      "ref": "Rashbam on Leviticus 23:27:1",
+      "version_title": "Eliyahu Munk, HaChut Hameshulash",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d1087c2a50678da2351dd3daa58e4100efed8fd79a1991df555871a015893c56",
+      "retrieval_query": "festival work permitted food preparation"
+    },
+    {
+      "ref": "Tractate Soferim 10:3",
+      "version_title": "The Minor Tractates of the Talmud, trans. A. Cohen, London: Soncino Press, 1965",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "00fdca1d2bc7cd06e39045d87e397ed7601e95fb876fad05949efd91f08a267a",
+      "retrieval_query": "festival work permitted food preparation"
+    },
+    {
+      "ref": "Rabbeinu Chananel on Leviticus 23:7:1",
+      "version_title": "Eliyahu Munk, HaChut Hameshulash",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b5a45530ad65aa1a472b1b54a5b90402e40e361337b53396216a702b59b4672c",
+      "retrieval_query": "festival work permitted food preparation"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which festival day",
+    "specify this circumstance: which activity (cooking, carrying, lighting a fire)",
+    "specify this circumstance: festival falling next to Shabbat or not"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

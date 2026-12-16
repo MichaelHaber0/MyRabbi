@@ -1,0 +1,149 @@
+{
+  "candidate_id": "kashrut-wine-non-jews",
+  "topic": "kashrut",
+  "canonical_question": "What do the sources say about wine handled by non-Jews (stam yeinam)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 123:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "412291b95c37ab75066feacd146a768e2da11ead2180dfb725c37e478e460b0a",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 123:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 123:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "15056fbf01757f1496e6e84e1697b8dbf7293f48c90c5027d64bc0f300712c77",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 123:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 124:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9d4bda8b3c52e7ca5b848b8b3c39ce4201439fd74d60cfe85da42053f382ed18",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 124:1"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:3",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bf607383b7428b647deb47020af9dd1524e99ccd4944bf8947a64700bea11f3e",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:3"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:3",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "dec99c0dccc91d6ffdd41c2a051082278dd560806a9e5a76e3dc9be64a99d557",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:3"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:3",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c66dfb5b03618417f4608300d85de1d7edd95fb0c3f7884878f0107f62179cc8",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:3"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:3",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "52ca6704502660a429e04c35b0fcba54b370c47b100e0981370d598c349af911",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:3"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:3",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "92b3c6a9e4c8e8932a927d4f406b8a5070e45e61344829c92fc121e8cbf83da1",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:3"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:4",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7863a9f7017e13fa1c898b11a6dc294c2daafb16bc170dda2098ff4f3e6a9773",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:4",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b4e25bed7755ef4214a80edfae557781781c853dacc7248277d4582fd1fd9cfb",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:4",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "18d1d971c25933f8f8737a8bbc8acde16706ff9f10ccd07ae49652f202e95bfb",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:4",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "83c7ac8c582efa62e1bb8ebc48e5744fca16a2810f87e190838291c2835dac28",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:4",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ca18f3b970bd45371dfd6be0a738d85fa122f74050aec9fa1dcbb7f7cf6cba25",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:4"
+    },
+    {
+      "ref": "English Explanation of Mishnah Avodah Zarah 5:5:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1af1960e65aa5bd39909b984d3f141ddbec6029071870971391dd4e781667771",
+      "retrieval_query": "wine non-Jew prohibited"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 5:7",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e7dcdc9f57bd65be4f6200868475d2c4e4c5dcbc8eec19811022591a5d3d3dea",
+      "retrieval_query": "wine non-Jew prohibited"
+    },
+    {
+      "ref": "English Explanation of Mishnah Avodah Zarah 4:10:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e0737352574d7335fd566d13ee581ccb042cde70f590e59d4a36b22816bd8e83",
+      "retrieval_query": "wine non-Jew prohibited"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of wine and who handled it",
+    "specify this circumstance: whether the wine is cooked or pasteurised",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

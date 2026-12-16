@@ -1,0 +1,117 @@
+{
+  "candidate_id": "prayer-times",
+  "topic": "prayer",
+  "canonical_question": "What are the times for the morning prayer?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 89:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "04ad4647180768408a1d9e5bfec8e0b16a5a7533fec7f3df0e8492798ae1b924",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 89:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 89:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "417bb97968fc05fe28754181304d60b815ccd2add582444c33a9a9b438c3797c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 89:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "db8113b9e94d82b3e6789269ffdba4814ba479c6fca149fe45d0f27191299ea9",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "df030a3f4b3d57cf9fa05aedb46bf4901295856746229d4268e0ee1e2d6f80bc",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bc239b4baf2f0ae9840f99520851e376e605449f9b1a35fcd09799a3c25bae40",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8be606d83ee43c42f3a320e4f3238c19808c0d59ed6c63d59c029639ef35c0cf",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5d424f54202c7ca091556c5a7018bfd10223ad4cca91a4f27e3478f31a5288f0",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d0f97f2fb998d908581d3c9f548a516765a189692123abcb166b20ca7be5a0b6",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 1:2",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "46e38835262d9926bba0defb53f8b9493c4044bcb5e466542cf0667f6ab97818",
+      "retrieval_query": "ref:Mishnah Berakhot 1:2"
+    },
+    {
+      "ref": "Bartenura on Mishnah Rosh Hashanah 4:7:1",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "77ef90d1c511e8c88368321ffb2bb8ded16a3ec5aeeced1c0e9cd23e92fde54a",
+      "retrieval_query": "morning prayer time"
+    },
+    {
+      "ref": "Rabbeinu Yonah on Pirkei Avot 3:10:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "bf6cdaed9f04768df8cc8f325594bb3c57aa422ac79607719e619d7a82f5364d",
+      "retrieval_query": "morning prayer time"
+    },
+    {
+      "ref": "Radak on Psalms 5:4:1",
+      "version_title": "R. David Kimhi on the first book of Psalms, Translated by R.G. Finch, London, 1919",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "1fb0c5bf208b3624757dff6ede99843592189b9ba9d8876a4a593594e7a6df01",
+      "retrieval_query": "morning prayer time"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the prayer being asked about",
+    "specify this circumstance: the method of calculating hours of the day the reviewer relies on",
+    "specify this circumstance: the situation (usual circumstances versus unusual ones)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,18 @@
+{
+ "model": "gemma-4-12b-it-q4km",
+ "model_file": "gemma-4-12b-it-Q4_K_M.gguf",
+ "model_size_bytes": 7121861440,
+ "llama_cpp_python": "0.3.38",
+ "threads": 3,
+ "n_ctx": 4096,
+ "load_s": 237.29,
+ "rss_after_load_mb": 13300,
+ "peak_rss_mb": 13300,
+ "gen_mult": 1.0,
+ "template_kw": {},
+ "chat_template_sha": "845f1ee48e39",
+ "general_name": "Gemma-4-12B-It",
+ "general_arch": "gemma4",
+ "general_license": "apache-2.0",
+ "finished_at": "2026-12-14T04:40:16"
+}

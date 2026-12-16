@@ -1,0 +1,16 @@
+{
+ "model": "BAAI/bge-m3",
+ "tag": "M",
+ "n_segments": 15000,
+ "dim": 1024,
+ "max_len_tokens": 128,
+ "truncated_fraction_sampled": 0.1554,
+ "threads": 2,
+ "wall_s_this_run": 2783.9,
+ "segments_embedded_this_run_upper_bound": 15000,
+ "segs_per_s_this_run": 5.39,
+ "peak_rss_mb": 3070,
+ "index_bytes_fp32": 61440000,
+ "prefix_passage": "",
+ "torch": "2.15.0+cpu"
+}

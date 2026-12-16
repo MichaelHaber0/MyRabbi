@@ -1,0 +1,76 @@
+{
+  "candidate_id": "conversion-immersion-court",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the traditional sources say about the immersion and the court's role in conversion (this question is about the sources only and does not concern any individual)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 268:2",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5b8c9d22dc987cf9cd8adc134a368e9d508be20fc915f119174261d70cd13ae7",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 268:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 268:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "cb5b56a748024b7f1e750e447f734e313b7c71148454555cabd032e0910d0c0e",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 268:2"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Intercourse 13:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2da056a3c6245f6320a7816b86be5849594903bb14a3d67762c6d7a31bd93a64",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Intercourse 13:4"
+    },
+    {
+      "ref": "Yevamot 47b:1",
+      "version_title": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "6a9a0a85087bc858d340db7fa85c8715318d408704f6c8b931a218dafd5cbb35",
+      "retrieval_query": "ref:Yevamot 47b:1"
+    },
+    {
+      "ref": "Kol Dodi Dofek, The Author's Notes 21",
+      "version_title": "Kol Dodi Dofek, Joseph B. Soloveitchik, translated by David Z. Gordon, 2006",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "2a24b06aaac25901156d2b57b431f1fcda7733efea8252213fb4122eff78a1ab",
+      "retrieval_query": "conversion immersion court"
+    },
+    {
+      "ref": "Kol Dodi Dofek, The Author's Notes 22",
+      "version_title": "Kol Dodi Dofek, Joseph B. Soloveitchik, translated by David Z. Gordon, 2006",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5794d29005930420fbe52a9ba572e56697bb25e94af8f47068a0f5d2763d5bbd",
+      "retrieval_query": "conversion immersion court"
+    },
+    {
+      "ref": "Shulchan Arukh, Even HaEzer 4:33",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ad805c5f42bfeddd43d2348d5ee9c0a706f1751d53d1ff957a80879556597766",
+      "retrieval_query": "conversion immersion court"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the aspect (immersion, court, acceptance)",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

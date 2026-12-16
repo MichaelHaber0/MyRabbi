@@ -1,0 +1,77 @@
+{
+  "candidate_id": "tishabav-restrictions",
+  "topic": "holidays",
+  "canonical_question": "What are the practices and restrictions of Tisha B'Av according to the sources (this question does not cover illness or other health circumstances)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 554:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a83a161c2a9b25d7db96be28e3bb5c2d719bc9571fae88b75c2ab16aae505cb2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 554:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 554:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "36dff01743a1ce0ccb48465d55795bb48a59dc44ec46a8a739ef3cbf670f3bd8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 554:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 552:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3a8ff177523e9c70f0709ff38e38eb8e08847078ecc50c7d486c0d8c4efd5146",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 552:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 552:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e955e1b8b76d933d839d6d0e72d4f044d8a2a8da088c690c54e4ab08cef68d83",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 552:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 555:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e259d458ef6332fd303221892dda11213851cda143b28602e6e5e32927cf9ebf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 555:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 555:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "99eca20e921a761c9ac1f7dbc89e42c7feece19371af93a484f511b2f0cee959",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 555:1"
+    },
+    {
+      "ref": "Mishneh Torah, Fasts 5:7",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f6964f8cbb5820587d0ee9f26843e1d6ccc4d401b02ef1e0456f00bfaf94979e",
+      "retrieval_query": "ref:Mishneh Torah, Fasts 5:7"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which restriction",
+    "specify this circumstance: the community's customs",
+    "specify this circumstance: health circumstances are excluded: those require a rabbi directly"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

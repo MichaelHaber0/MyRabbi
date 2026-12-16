@@ -1,0 +1,2523 @@
+{
+ "summary": {
+  "segments_total": 114756,
+  "editions": 312,
+  "by_group": {
+   "bavli_en": 10659,
+   "chinukh_en": 2668,
+   "chinukh_he": 2668,
+   "mishnah_en": 4192,
+   "mishnah_he": 4187,
+   "mishneh_torah_en": 3586,
+   "ramban_en": 2147,
+   "ramban_he": 2146,
+   "rashi_en": 7787,
+   "rashi_he": 7795,
+   "shulchan_arukh_en": 6957,
+   "shulchan_arukh_he": 13552,
+   "tanakh_en": 23206,
+   "tanakh_he": 23206
+  },
+  "mean_words": 55.9,
+  "max_words": 5022,
+  "distinct_refs": 67671
+ },
+ "editions": [
+  {
+   "group": "bavli_en",
+   "work_id": "Abraham Cohen Footnotes to the English Translation of Masechet Berakhot",
+   "version_title": "Tractate Berakot by A. Cohen, Cambridge University Press, 1921",
+   "language": "en",
+   "edition_id": "8ae72788f80691b9d5c436033d2c737fa2cb491079134ff0816f3d210344d1ce",
+   "segments": 2997
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Ahevukha Ad Mavet",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "0ae547178bb7bfed713aa623c842db918b8b82b81612d3bdda5c0438e84b0c82",
+   "segments": 4
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Amos",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "44d0ee94285d5ed4009e3234f3b9ada06a6c3472ecf82ba61d293d5cd44d363a",
+   "segments": 146
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Amos",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "a0c0f93cafd9eca56273bc31d24fd9239fd038da64c0e8bdee0a321f4def0403",
+   "segments": 146
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Arakhin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "f63fd89f350e92fbfece4507e53c827ca72e8891a9fba69f5b01a4d4aaed4166",
+   "segments": 20
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Avodah Zarah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "4b4c64b1b20ed5b8b0104a6c8ed3654efe11b1efe28c18b30b571dc3e3eda4a6",
+   "segments": 63
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Avot DeRabbi Natan",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "d01114885f2e5b627d668d490f760ff2687415f9ad76f43b346d8baf18811ac2",
+   "segments": 22
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Avot DeRabbi Natan, Recension B",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "779006780c1ce8b965f779ea3bcf1a48e646caf7b5945b10a3fa3bfec2711a0c",
+   "segments": 11
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Bava Batra",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "f7d27055e41591e9e9c4bcd1c8b65c07ea97debcc8700a802b581e66f314a9ec",
+   "segments": 60
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Bava Kamma",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "5e3a2ee2fe19282ba66574d2bc7a46138e4c72b1d16c9fb0d208adc15fa74cab",
+   "segments": 355
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Bava Metzia",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "bd70284cafb729116252c66dda6e541e92561bd66e8d14e5b509bfc054aa3613",
+   "segments": 266
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Beitzah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "677c585b316bd1d2464d2237058ec6b132dbb2f937b4ae4ebde1204438b3274f",
+   "segments": 117
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Bekhorot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "50ebfc80deacb7d94aaca4071a3bdf9b184271ae08d71af25ffa86d49552fd91",
+   "segments": 3
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Berakhot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "e5e6fc99db3848ff711452b95582aa71048b15738b8cb16daf657037f719d4cb",
+   "segments": 144
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Berakhot",
+   "version_title": "Tractate Berakot by A. Cohen, Cambridge University Press, 1921",
+   "language": "en",
+   "edition_id": "19263ce4cf91a3ab86e9345d0758389708236d51890f04d0d3d4a33f21898c6a",
+   "segments": 2749
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Chagigah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "69df01e6000f0662b7ee405392c721409d96b4bd7c92e54a6073cb7c6eb81694",
+   "segments": 498
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Chullin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "49026b6878595f718a51b2a6dfb6344ee3c9a9ebe63a9ada8acc717aab405c7b",
+   "segments": 101
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Daniel",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "8decda6ecffab843516852f8fa960114c28db1e1d4dfa5ebc65659c995b81cf5",
+   "segments": 357
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Daniel",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "fae03c8432b3a315375dad939456be836ab581d304ed6458d77ba218d5049b1e",
+   "segments": 357
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Darkhei HaTalmud",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "d854e616161981882e12bbcc7ba092f665f65951220f27ebe3dceb14b29046a0",
+   "segments": 2
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Deuteronomy",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "99c8bcd8ac36443817ac1d3ce8dafd6546c716162e5c6ad3c0f9ab3e71e9d90d",
+   "segments": 956
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Deuteronomy",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "d2d861c7bf0298bfe30e47a0419206d6e097885600a42ee87f96536520ed6dc6",
+   "segments": 956
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Ecclesiastes",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "ce8d042bde93fc3efeec706681b7a4f33408b9d92589e952ec1d9e218529f9b5",
+   "segments": 222
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Ecclesiastes",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "5665c610df4b2ed046f0b7e830a4f517fece571b04cd3b1d1619607782a6c489",
+   "segments": 222
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Eruvin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "8e2df4b65212e4e53a465877bf866578e7cd1ed2f8597a05594195bb44efa90e",
+   "segments": 49
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Esther",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "7e9ebd553d51d91efb8f08e10f1df5ba1174f77670291384bea3a3bdfdabce12",
+   "segments": 167
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Esther",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "1cd4b7c94b9c8994b7d91bbb8b6d4de99ae70d51392c4d4b3c5d249c7b4b027e",
+   "segments": 167
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Exodus",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "8e949203f44c614ec9c83ad89b532a2558bcfb31e250f6bab256b513c0cdad45",
+   "segments": 1210
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Exodus",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "92c46c9892c7e89170203d8e7154c65db354946a84c1d692550bec7527401420",
+   "segments": 1210
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Ezekiel",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "47243284140e1bd457757c80500efde8db117ecf5c97900d568876968656cd00",
+   "segments": 1273
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Ezekiel",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "44e08cf38db18469b7761aff6c9f68448da78e857061b06a645afbfaee350ada",
+   "segments": 1273
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Ezra",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "164d0a8ab21460a26f1654b2b0525dada0180921fb5ca102d2afc86bf575a8ba",
+   "segments": 280
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Ezra",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "6154feb557039284a25aa83ee12633cc63fd18997c454c3df931cd8d5647e0a3",
+   "segments": 280
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Genesis",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "cc81270ab1d8fd730a11baf967eafaeaeb24107b719ff312edba5437b6bbd2af",
+   "segments": 1533
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Genesis",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "9515bdeaadd9f19c3767adb37ae9a58d4cd4d1f834aa55585332ddcbcabb62b7",
+   "segments": 1533
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Gittin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "3fedc67a9e6a439d0649e8f58d40896aac8c91f72c6cd922c710eb5ec5b59d55",
+   "segments": 132
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Habakkuk",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "d251ae2735a2fa304dc8a5a29ebe51d0fd77c5e0198c2f86a3c88d7459eacd32",
+   "segments": 56
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Habakkuk",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "1c2fff82d3ee37fd10cad1a9b31945300558e4776db25f01fc12fb836a4b0c2a",
+   "segments": 56
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Haflaah on Ketubot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "87547446a71c041f87e0c9525d1a9162e16fd49390ce72edf5e2b750e2a6676a",
+   "segments": 1
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Haggai",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "ae18cd408440221c5ba532b529493037b7acc2c4aab560adb4d38063723ab9a0",
+   "segments": 38
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Haggai",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "1d0575fefe4c7eae41ac99dc1a4f13d8d50635cd71254e085ed221047ae60d41",
+   "segments": 38
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Horayot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "e1ae5b207e566c420cd35658e318d4c26e4560436f4c972a2e10b7206d77a9dc",
+   "segments": 11
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Hosea",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "7b49addc0dc4b4b5d81356b4ddb46ae9cf3d7e4dfded0608fed007b4d23937fd",
+   "segments": 197
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Hosea",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "5c87c037b29c327fbc8189bf087d7542b8ab30c60a423b216d3c6a7089dbad7e",
+   "segments": 197
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "I Chronicles",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "2e9236b49b8c87438e842e99e1283932318456fdb23543ea32af8a90f2d1f4cd",
+   "segments": 943
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "I Chronicles",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "b854d0816a1af8d3231c7de2445e956b2a857930a21e3e4bcff27291f694f13c",
+   "segments": 943
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "I Kings",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "7fe88582851445276621bb1d35f01c60cc40ee3b74a4f0ec6468250252563c65",
+   "segments": 817
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "I Kings",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "d755f4ac46a5707e08e14dc6f4ff5b9dbcce3d3a94e0c37a898407fd18f3e40c",
+   "segments": 817
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "I Samuel",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "b6e8c301693df7f21320e22a5c2d4c29843e4e9e70b9155e226bf7a2ddbe7c00",
+   "segments": 811
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "I Samuel",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "7d0dc5c7f60d726f3957ef1f864257a590d88b5668163d6c28d3a79d9b5cf488",
+   "segments": 811
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "II Chronicles",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "3261008759ddfedb701a5b08f6809bfdb62526aff3ebe3b109d0c0f164e7ddfc",
+   "segments": 822
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "II Chronicles",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "9f0b0c97a611ed0f6c1553fb0a4e9f59f784c264a4112042ff6ec6fc7d6ae01b",
+   "segments": 822
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "II Kings",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "d0e5590cc920ac838a64a94566b9fadb2f5470ef7e5ba4a4472fe1cfd44a18e3",
+   "segments": 719
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "II Kings",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "c00f5553240716e35211cb39fb30946638bebb7843a00d6dd3d0872bda36332c",
+   "segments": 719
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "II Samuel",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "160b2a0d8bdbcbeb7401095c2196803b51c4d0816fea48db60c99b28a1eebe9b",
+   "segments": 695
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "II Samuel",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "78dce6edbab616c941723db29810575d89cf6946cbca90f21cdad2c1ee7f166f",
+   "segments": 695
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Isaiah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "3bd2f0692029d68feef55298886170aafaaaafbeed0fbffac3f8b34079336f12",
+   "segments": 1291
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Isaiah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "45f4e95b9734a3c96f19495530bcfce45d2b5ad33c44e196762d9b19d4a2aff5",
+   "segments": 1291
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Jeremiah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "2a555cc9eae71f61a9507abf9bae18ce4b903da0c17140d39a0b495d9d96cebb",
+   "segments": 1364
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Jeremiah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "b3dbd053218601e231908ce87b9972846f196787af04b1a271c730a43d165bb6",
+   "segments": 1364
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Job",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "5fb1cf23839538683f40c95dd0df93d25e1650a87b533af3a8023b733152f747",
+   "segments": 1070
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Job",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "eb367da3ef365c2509b10fd06bb813260590954c93897540232d130534849605",
+   "segments": 1070
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Joel",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "63a88643aad031a181f700abdf869fbba2f43d2634c27906117e620fd880b0ef",
+   "segments": 73
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Joel",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "e285ffd4d250a974339985f1ae99ed8971888f7f09f484de8025dfaeba911ab7",
+   "segments": 73
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Jonah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "77ff1914f18d11b0b271a56732ae60d90ef9032a2f60d9423f8762de08a1bf09",
+   "segments": 48
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Jonah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "ace47c25ba40b8ac2eed749020ea915f739a515d0f944903350968679c379d87",
+   "segments": 48
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Joshua",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "33688ba712fb39683c91378409cc51cf4b6569e81838fc4950cd0ac3838d5ac4",
+   "segments": 658
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Joshua",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "60915854fbb29b085f34f05c4e9c84f6cb1cd079be82e6550dfbcc67ea1a51e1",
+   "segments": 658
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Judges",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "8495c931428a22b8872f96277a13313f04bc7c2fa663bc3481c596bdd2516038",
+   "segments": 618
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Judges",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "51022cf034f62266308b0bd80edcb678a72ce4c92005ab93a29c63e93ca0ab8b",
+   "segments": 618
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Keritot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "be7e48c687d5f84c1da3299ee13024f963d11754f5f422a85ce1e54142a1fa65",
+   "segments": 8
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Ketubot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "14f9c4b88664f89b8779f8a701be125fc36a700ac835920b083b1f9d237e04c4",
+   "segments": 56
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Kiddushin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "f23232c096eb8906e874b89b1c0edb4bd364fc3c4078f73b0c86931657d38034",
+   "segments": 170
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Lamentations",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "4a6757c82e1ab540e40b85a749e3a595a7ede113376b34ec397668e6e380bef3",
+   "segments": 154
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Lamentations",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "4be45348dd1f8c7713eabd5d71fcbf945bf6b2570d99a1df16fdc67c0f191a70",
+   "segments": 154
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Leviticus",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "9b7bc000f33dd906bee3ac10176b949fd081d8b1b7d582290fbf118e3cbe4e66",
+   "segments": 859
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Leviticus",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "581f5c238915538cfb814cd9c283b879df25ab8b97190e6d6abe31962beac505",
+   "segments": 859
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Makkot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "09085941f1c112ea626b63d3517c61c8e4ec91eda361b45d82d4bd04d8706d56",
+   "segments": 709
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Malachi",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "7cc147974a341cd013eeda8bb99ae606ad429ee97a6720daa3508ec03456f0c3",
+   "segments": 55
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Malachi",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "47048887f4b1fa8b5706f651f13eafca088e03a494097d070fba0a37708f1a25",
+   "segments": 55
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Megillah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "3ce8f127a89f2fc10cd40d2b0a7eb93d8409192d3c559efc1ccd9eb2f26b946b",
+   "segments": 657
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Menachot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "1e997d263f44231c38b964a8055822a80192d51f4227e80ed6295db72eb7e274",
+   "segments": 58
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Micah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "c7f90014e6f7814007b5f398d97f5874cb6c1002f5553906a8d4155c08ecd3b7",
+   "segments": 105
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Micah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "c59c6025b451ac42972a7365710333d3c62e8bfe71fea7b00fd01f0ca54c0282",
+   "segments": 105
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Arakhin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "df8f00fbcf181625d460f8b9dfe803e8decf007273b4be6d345343cd99123297",
+   "segments": 50
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Arakhin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "e4f7cbaff996d60a3fc2148816a806901b200148efa67fd1a7c2a1b44e93ac7b",
+   "segments": 50
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Avodah Zarah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "ef3194562155ebf43143d46048efdfc14b08a19633d513d3a70b021a59d867be",
+   "segments": 50
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Avodah Zarah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "6150c030531328cefbeade0bff907e16dc030d96d68c1bc83bf19034d1083ead",
+   "segments": 50
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Bava Batra",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "e6b5940b1ba843b1755be89b101b31d2f76e1f0087313a2536a15d3e30062210",
+   "segments": 86
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Bava Batra",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "b5d41683be08d1cd9fa0598781197e7d2ea3bf6301c09df03142e951d2462c36",
+   "segments": 86
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Bava Kamma",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "cb232a5b15d54f9480a76ae7b611e9e51c84a25e7397757c1ebdb890fe0f7b31",
+   "segments": 79
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Bava Kamma",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "9b49a0010e18107ca96494a6097c35fd9f178c3ab54289bba09ff6a4f77ea3dd",
+   "segments": 79
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Bava Metzia",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "25b2bb8a553395c85e9b7cb0f2ecb5aa1e938e77e13fffc62e861ca8935dea89",
+   "segments": 101
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Bava Metzia",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "b2d7418e58de2d1a7ae26695fdc1b13f7b7b810f48b753011280ce4b53f25521",
+   "segments": 101
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Beitzah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "c57d157084d41b80e1c5047730a31eee6312843579c8813fc4cf144a86e9d33b",
+   "segments": 42
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Beitzah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "4480f2785c0809aa9db17db1af967537c75d99f2014dc24c6a196552a1145f86",
+   "segments": 42
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Bekhorot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "c705b8a47de7675ec7b7a48eedc1657112759cc3b96e57d5e938b9931c89a808",
+   "segments": 73
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Bekhorot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "468c34b69bd49dcbe8131b4ee62136a9e8d2eb5e7cb606aab42e0c33cd16766d",
+   "segments": 73
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Berakhot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "95559e67801de8cfeaa6165cfead854f79cdf6ed06d9772a1a5dcc656e6f65c9",
+   "segments": 57
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Berakhot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "26fc6c55bca782444e1fae7a641a5c42f60b21bf9eb8a7ff5d237a6362fc5081",
+   "segments": 57
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Bikkurim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "4ba5de6c5656083d81c72aba986175e92f0ecc38c25840c246685e64c85dfd02",
+   "segments": 39
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Bikkurim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "b404fb88177fe73d9271c3e6d534fbbea791fbc73c26febdf0c64fc480e8a1f8",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Chagigah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "298555211e5a82d86e34273dd755a61abc7903f71c43a38acd60f3e7be38346b",
+   "segments": 23
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Chagigah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "c538065025ef4af715989142ddcdc59cc5f4f6048cef70533cdde489ccc7c690",
+   "segments": 23
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Challah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "fe444e2c45ea1865b289af70944a98649b0353ce90db23d2cfaf2c2932e4ed87",
+   "segments": 38
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Challah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "e5d74d5292a539b04246bc86e5e1ad150da6ffddb8ada8d3c3faad987dce78d6",
+   "segments": 38
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Chullin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "e25cef61780714b29f83e1d4e5b2a5272c4c2d426cedc0fbd63ecf3d2c09bf47",
+   "segments": 74
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Chullin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "7a22ccb321eff50cce1080fcc7a42258581828325d2ac199d0180f1f9afc412e",
+   "segments": 74
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Demai",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "3ef47ebbed5ec0dd0fd09537015b4e02ee4c713f3cd643a7004f54dea15786b8",
+   "segments": 53
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Demai",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "fbdc01ca89f8f67409d92cad2f5df684efb576b156a0fd28132ee98545db08ec",
+   "segments": 53
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Eduyot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "f68b15f12dcac426892729b5e86f932c467ee0b1002ae43b11bc22a50e202524",
+   "segments": 74
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Eduyot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "ded8260bd493999145f4223554770c1854d49871f55d262c559c8fa787dab8b2",
+   "segments": 74
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Eruvin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "fc9bb4b099cbcb5a01f53d7d269a8308cb605954a798e2f29805201c68a359fb",
+   "segments": 96
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Eruvin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "bd4677d22c8cf087ed9aac13d3845acc4cebf071906aaf180434efb000a12eea",
+   "segments": 96
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Gittin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "cf700763eaf41070167b943d326f2a331fcdcb6be57bd6a126a2afc82d914f64",
+   "segments": 75
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Gittin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "453a156da87043d25c4f89a1ae4fdb7df522d93faed2cd83027885dd4fae838b",
+   "segments": 75
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Horayot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "9e2d0a65493565dccd830c321fe74364e7073934cca3bc3f15e7c5a7aab92b5d",
+   "segments": 20
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Horayot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "761da0325b4b4294e1cb94e67eb1f52f62ee0d159186e672a57f3c73a2197082",
+   "segments": 20
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Kelim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "a647e25ed2a3146f1d061e1784ee9e16cfcd6cbe5258dd75769d1847d7020a90",
+   "segments": 254
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Kelim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "0fe9dc84b562214b8ce5122ec61ad2318e214ffd49c399772f84e57fb04a53e1",
+   "segments": 254
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Keritot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "dab5ea37f44a9fdc3ebbf1efed091edbfd39e49f2d3b3a257d75fab51b4fa668",
+   "segments": 43
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Keritot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "5b40756d0a83b724c63aef0778b58f186cf8eef159c21008214e5f0000f89f99",
+   "segments": 43
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Ketubot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "c1fe59e46f426bae391eb83a9709799fb05dcee3c57318481615262ca7d44534",
+   "segments": 111
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Ketubot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "e64d579199e5fb825d766bb5da0aa24c1c89603e5c99063c35b7ee40112f9962",
+   "segments": 111
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Kiddushin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "0a6a6b7a4967cc70969f0b240d21909a889eaee3d07b461efe27dc1185e941e7",
+   "segments": 47
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Kiddushin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "c1ed71ab0c15374ad9388daf7b63ae80b1c157b2499c3ec0bbbe64c16f77a2a8",
+   "segments": 47
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Kilayim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "f6dd070b4932654dc98ee07515da35fced7ee7f2c86d4317cdef4b47b695819a",
+   "segments": 77
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Kilayim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "bbfe44a6c62d8b87f34ac40df5855460f18c29cfb5bc7b65eac6159dd8ed108d",
+   "segments": 77
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Kinnim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "4f8449f2013d64b4099bab0b7fecaf95b608e80c2ff189031e412284100b29a2",
+   "segments": 15
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Kinnim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "117623fa0dad4490f62b69eebff824b8b12ad305a092197f7fbb7ac3d597d836",
+   "segments": 15
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Maaser Sheni",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "05f1acb5f9424bbbc1962accea8f4ac1d4660dcbb0a1d1793637ce71c3f1541f",
+   "segments": 57
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Maaser Sheni",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "85a9b7f614a19fcf550cbd0bedd77ef7b754bbdcda3da19a971fec673d29e794",
+   "segments": 57
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Maasrot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "030323b39e60e13317d185f8955b2f99bdfa4900d9f1c27d3e0f1ed5136691e5",
+   "segments": 40
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Maasrot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "5b9319a4723fcfc869e9dc16fc92623d1decbd7b252f01f9622909302c7e688f",
+   "segments": 40
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Makhshirin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "9db260e2d7df93a983883d82663e321ae9a6d0aaf109206d7481ca30f583884b",
+   "segments": 54
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Makhshirin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "c3e0142c850b86db638436dcf45f4ad8f78e387c48cd20039dd8c8df3169bc5d",
+   "segments": 54
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Makkot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "aee6291154b296ac6ca6ddfe45895294e64eadd98e10cf858d43a627a3935b65",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Makkot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "35c0cb5ae5dee24d23f615d5f02045066ed55f6c770c78d445d16e196a65848c",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Megillah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "cedfb5e88a171e30a4818f0515fd7b468c23e171863e2808badd7fb01bf23247",
+   "segments": 33
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Megillah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "ed64fe3f01fe928d1633a09119af334508824435545e6d44912fe8b01cb6b52b",
+   "segments": 33
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Meilah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "301592fe4a52f993a1dbe917e8341569168e47c782f081e424b6758353705ef7",
+   "segments": 38
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Meilah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "4c2ae80edadfb5e333117ff3e09b4b28cfb46ad2489c44009c1f7bf587133502",
+   "segments": 38
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Menachot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "b91e372a054193bd1935610ce5ab9f48542ee332ee89d2c45d0eb556790765b1",
+   "segments": 93
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Menachot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "f50fc3bfdf5fc61e1e7cfa7ac789918731f59126f9dc13725686b9669bacb03a",
+   "segments": 93
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Middot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "0841ced146f111647bd43c1dcc50a735c45a5fb7a36a9f88b92ef5c8f0adea9b",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Middot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "3962c194fabcd2263c5333aa1ce02e82f4e3a7e4fd50e111bdb865b8466ff45c",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Mikvaot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "ce44bdc3432f5906e0bfe1e6729b46006d342bb32ed4330388ca529c640e3df8",
+   "segments": 71
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Mikvaot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "4fb00675b31c71453632672ff8eea15cdc277db98d7e87b1ef3a84dd3835679f",
+   "segments": 71
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Moed Katan",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "4862520cafa04f6c390a225fcc12a45e351559877f1cecd00522e0563d9c9a24",
+   "segments": 24
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Moed Katan",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "b5f749dad31d7c2e6f087fdda9f20a91e3c4e2f50c3f1109020eeeb8b1dbe2c0",
+   "segments": 24
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Nazir",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "ab5b6ee6d9a44cab623436c7b7755e5a88b2edcbc07b7bea57829e241c56cbdd",
+   "segments": 60
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Nazir",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "2a683c0ae15096b3caabe21c50fc61b19211626f1564c32b8c085741a1e2346b",
+   "segments": 60
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Nedarim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "a72ee94c6528895f8312d830a3d163922aeb85adfb1a50ba8574437fcc9c5637",
+   "segments": 90
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Nedarim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "f6a6b9a322425d08ff1478e59c6d1e97e8636c8eac10125237e7c1c6da7f5449",
+   "segments": 90
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Negaim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "24d98605744da4270d0063ec7c465ed64018bd415f469f31a0cd5ec1ad70ff2d",
+   "segments": 115
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Negaim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "b2b1acea4dc5d547c6ee4c052a6166823b744b6ef96a3b69311fb6cda297c37e",
+   "segments": 115
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Niddah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "7568761e8ca66ef818d3ad21f4a3dc4a7b1df7d7ed5e5b8bc43979267f18158e",
+   "segments": 79
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Niddah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "0ecdbbc631fbf1aeab92fb3d98241445440f357c36cb9807d61aa1b6cc253110",
+   "segments": 79
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Oholot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "4eb074fb7dd6167f10726e71edae9e9bcefc51537eb3efafbe2175386613a1c7",
+   "segments": 134
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Oholot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "aaba9679da021e39204fe0bc16bf10f09245e41d5d09999254712c4e6683fd85",
+   "segments": 134
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Oktzin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "c96cad462e822b183e6fb6be259c1f218bdc9907189234f9f3e13208bbd036a4",
+   "segments": 28
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Oktzin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "344afd01b8f5e5291bf751379bf8787337c0b65e3c20ec306a25057c7def24b4",
+   "segments": 28
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Orlah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "2d51f8e7dae97c488058aa2eeb1b9b836bc4e0716aafffcb36e9b9a1714bbd27",
+   "segments": 35
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Orlah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "222f28003da5622e7fc48d7ce7d978e4206b455f00664572464e7a6712eee060",
+   "segments": 35
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Parah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "d747c7e460568f1e429dd9890307a93dc3c9632ab8a3d07d6fb5b29ceb9d1ba6",
+   "segments": 96
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Parah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "d798f8e2eca8559c304cc735b9294635aca9ab8f672589dc82482c8dfe667844",
+   "segments": 96
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Peah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "7bea48a6e641b4501e279a4522a7a43ec49b3a6ce4aaea67735f83ec2bd43d1b",
+   "segments": 69
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Peah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "6eb36e21a02343b2ec71972e4cdc47781c89b55fe57bb144062e1cf4a11f8683",
+   "segments": 69
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Pesachim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "6c561816d4022342b36b3e80c59e109c9bcad43570117d86be00573f39a40706",
+   "segments": 89
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Pesachim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "5261e628dc6d354920f3b0c14adf8ca73fbf2bf1204d59401f50d611ba91bc39",
+   "segments": 89
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Rosh Hashanah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "89b14cd3f50bc02c8fdd2af4080b43d7d57b4e8f82ba98b604bfc92a816170c7",
+   "segments": 35
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Rosh Hashanah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "7b3a239f1510db91cde5fb9c36b89440172c9c937f9eaa6e66fcbc7c5d1e802a",
+   "segments": 35
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Sanhedrin",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "7c3134b7cd20f87e6a3f1370cebb0489d7bde2260842b1ab4472ba6056c2d340",
+   "segments": 71
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Sanhedrin",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "b4f0d5866d0ee3e8bb2118c503a24e816837211fce9203edf5a9baaa79e5f562",
+   "segments": 71
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Shabbat",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "c3da3eeb5c0f8fc4fccbd230f8fc0d751d4187e7673261dcdb3ee27af6d71e3e",
+   "segments": 139
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Shabbat",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "5da269c4a49847fc82bc366b8dbab76d32f520321f7dcecdcecb5b3f0a513a58",
+   "segments": 139
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Shekalim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "f529a855fbdf3b19fac3a2c9b4697d9678c53da9f2a4e860e5d71890599041d2",
+   "segments": 52
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Shekalim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "e01808d4cc24663a86be4c3056808b33b5bf5abb67c7e8f15c08ab826ee6284a",
+   "segments": 52
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Sheviit",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "a447765c6ddbf2f4c836ade37b14fa72272fe346fb28ab1f7d81212794e27c0a",
+   "segments": 89
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Sheviit",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "a33aecee10c7d965ec0d478d616f4c0f656fe4aca72d4e10fb14ca90f004e115",
+   "segments": 89
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Shevuot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "01f1c3be8ec7a88b73d9ca95b77ebc00cafc810bcf893f980e47ff77acc2000e",
+   "segments": 62
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Shevuot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "c9dfaf7301216c985f9edf301a1041b082a790d00ebf3d49a9a732ef7141fc49",
+   "segments": 62
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Sotah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "4849d560117b0551d16d191074b1269d861dce66b864d707bf88091da2fc5426",
+   "segments": 67
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Sotah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "cfc4374d21f8a021f5b881b6006249be882141585c067816ee5672e531f69476",
+   "segments": 67
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Sukkah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "8151f2bd3a0785a5ff8b547c2ee30d56f8dfcbf6ab33600d9ac260a8f99357a3",
+   "segments": 53
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Sukkah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "9e71aea3b5baa252f21c63cb2c542e45766d8a52cd527f38269edecd29aa47d6",
+   "segments": 53
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Ta'anit",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "9b2ae2fb4128e2d171963fb4a6fef38f738765227b6f7db597dd2d6e6cfd49e7",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Ta'anit",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "1367d1b4ac5b23de10797a6b855a666d4194efd7ed7db468b0bca9bb32e9c016",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Tahorot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "626f1aef9973395a6ed1876c6d8d102bb378f79fcda3561d79ae7f2493b0afc0",
+   "segments": 92
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Tahorot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "f7a333d686cd0a1c59f047b80e8140e81641448a726d7f0a59af7bcf8e2f76d1",
+   "segments": 92
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Tamid",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "280475287e1768dbdd283cdd1db081025c76d4e3048433d31061b640cbd4d94b",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Tamid",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "34924d767e9afea751d3ee594f550decef07943286be75c43ee104cc62a40973",
+   "segments": 34
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Temurah",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "3b6493e4f4d4e941fc47a89fe90910b97a9c519759ad0fd945fc30890cbd7af2",
+   "segments": 35
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Temurah",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "c4e63c5a56692ff50d470564bbeb924c478ca2c1e9eb554db88535e76844c4b6",
+   "segments": 35
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Terumot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "8661f1a6f31dbb8ff42e82cf8f5298fb83346e49771018d23adc8201f857b8ef",
+   "segments": 101
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Terumot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "0b52b85175a55fb1fbfe3fa987fa46f9e386cb45ba2c63c9062c91ab459be16c",
+   "segments": 101
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Tevul Yom",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "bc93a25490fb778073692682f1cec2db3e89cd002e4944fe5b9180ac08260aff",
+   "segments": 26
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Tevul Yom",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "af5b82324c8b6788d88acd7b107e8341ec6470299eafd5a3f21e38b22f036a42",
+   "segments": 26
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Yadayim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "4eef3b2490b3de581ce112df01ae058692c3c396fa57e93804ec9710d61c6f33",
+   "segments": 22
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Yadayim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "52fb8c745e5ced6e5d31e7d2db65d77e526815abac3cbec5d0ec7e286b080a43",
+   "segments": 22
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Yevamot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "adf6336f147b82b5802921cd788c4f45773c0935e150ec5732948dcf0695ae81",
+   "segments": 128
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Yevamot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "5a911e7aaa4538817fef19b6f0e38b9f78d2c92fed93eb2cf52ff711832c23ac",
+   "segments": 128
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Yoma",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "6e40da7361cef9b1d21aa38cccb86686df1166025c6c429bfac996e439cee289",
+   "segments": 61
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Yoma",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "50cda85e455ecc7c9d6e2ac62545ae7743f8e410983a3188424174f873e6bf06",
+   "segments": 61
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Zavim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "e26791e0c1e2ba910aa6e6fa809348c245389e9448e1709eef0c5f32236811bc",
+   "segments": 32
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Zavim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "8858dd6b8c9264c0c4a1988f38ae37ed9d3e0382efb226c40b2b3c9ae71fff22",
+   "segments": 32
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Mishnah Zevachim",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "2ec961900b5f64213dcfb592b64b228cb3896463e4062778993fa5a6e894832d",
+   "segments": 101
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Mishnah Zevachim",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "22f2898ae3ed92337cca5d7c5d540cc4355691f14a635a6ea9f2f14a77702c92",
+   "segments": 101
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Blessings",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "35080aa3e62253c16a5e65e1171d81e1919ddeb4b4b391a025948916ae9b36b0",
+   "segments": 178
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Circumcision",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "69a31924ec7f7453892fe995452619ec21236115f581ec4c8ba1e205529dfb98",
+   "segments": 37
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Eruvin",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "af05fe5f80cf7cbd7d2e68b643de96182b170234ddc3162fa4b64fc6b346750e",
+   "segments": 159
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Fasts",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "e25a04a054e9741b811ab7cb5fe0051faa11e5d02511f2985c018d58b0c39eb7",
+   "segments": 79
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Foreign Worship and Customs of the Nations",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "41d0e9ca9053425b9333b047b423b16475b43dbaa4be772048f1d889ed639e15",
+   "segments": 148
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Foundations of the Torah",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "656aaab6dd9179aae2900c6c35ad05f701bfcbdf87c8fcf2dba19dd370710f41",
+   "segments": 88
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Fringes",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "190f6d3c536de056c8c47d3a346f21306b8148241deb010302314ea44a539d19",
+   "segments": 39
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Human Dispositions",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "35135806b3656fcb48c943971861268194b0eb77c9197ee288af1fb6ef615148",
+   "segments": 71
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Leavened and Unleavened Bread",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "1a2493eb29e5a2af998551d49b89e9840f1c82612c131e08f0770b328f697909",
+   "segments": 152
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Negative Mitzvot",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "1c8abfd322c1cba62e33ace2f0eff32aea4d218259e9251ddd404044c7a7aa67",
+   "segments": 368
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Overview of Mishneh Torah Contents",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "ca581632ffa590d03715333334fd3ea4f6b20212f13b36c8793013ba6d7ece4b",
+   "segments": 142
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Positive Mitzvot",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "6517055c144af92e64ee874ec84eefec7565f93bd128b961ac0b0f3a060bc699",
+   "segments": 248
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Prayer and the Priestly Blessing",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "b76c325f458bd7cefc1336933d00e545eefadccf4ee411bfdef1036ebb6222ac",
+   "segments": 240
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Reading the Shema",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "2bedeb99af740739ac4ae29ec7051d7d752d5784587febde4bb5713596aebe2d",
+   "segments": 57
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Repentance",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "82877ae17bf92ad268a1539486bfe2f35453293623e2b3943152ef546666ab82",
+   "segments": 70
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Rest on a Holiday",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "4e590bef4b20e75688a52b342fbb20239732b561d6d56d981e93ecce48566964",
+   "segments": 171
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Rest on the Tenth of Tishrei",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "17473a85b37de383bcd61ee6231343efe4625551ae4914034015e55facfae339",
+   "segments": 26
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Sabbath",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "cb529705b332b84df145e8f1e07383ab258acfa8d3e6fb0dc2bb00ae99b5b143",
+   "segments": 628
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Sanctification of the New Month",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "9ddc377605b2ef7a7800b890f5568d23f3ecba4244cfc511eebbc17fc5317b26",
+   "segments": 205
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Scroll of Esther and Hanukkah",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "88650d7e5217dc8330fa2f01d5c962c2fe73827cd5b91bd4caed88de92dff065",
+   "segments": 48
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Sheqel Dues",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "cd1e988a296946b757bb4477ba3378ab872dafb96ceb6b0440bba9f3cfc3db84",
+   "segments": 40
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Shofar, Sukkah and Lulav",
+   "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+   "language": "en",
+   "edition_id": "612eaece792a141ce2f34707617da4234bb25ee6ab823beeec088e6f10aad46f",
+   "segments": 122
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "336fc263dc98add17c1b214aa286b48ce3728ba51a8e9988097a7ef3670371e2",
+   "segments": 144
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Torah Study",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "dd1c46c2b4e2a5135b32cc9318fc6a42d7f42b73cb1e5b7746aea495841ac919",
+   "segments": 81
+  },
+  {
+   "group": "mishneh_torah_en",
+   "work_id": "Mishneh Torah, Transmission of the Oral Law",
+   "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+   "language": "en",
+   "edition_id": "4aa876134b310e07e52d24db1641f12ba1ca2e0d1b67856dec9b385ab42559d1",
+   "segments": 45
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Moed Katan",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "d605ec89c8e2542b02773e828ee10b24366e05e328b2f80e4970f997ab935fa4",
+   "segments": 6
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Nahum",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "5b157ceba80fb1a3b57e3508e79dd7f794a3321aa5b79a45b4cb45381cd0d97f",
+   "segments": 47
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Nahum",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "05cc9c0c6c6b01f1cf7e059c0f2c090c7783178994483e316e00d9235d1dd160",
+   "segments": 47
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Nazir",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "405bd66b7b873a29ace6e6a0d81993210a10a3fa17579c17326ecf4ea8ed5edb",
+   "segments": 4
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Nedarim",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "316edc4f145594211ed614031705672c9604f4ffef2c45050d88321d408971a3",
+   "segments": 20
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Nehemiah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "2d0ff756fab245d97dc3b7de59cc157189dacfecb77a1121c3def881a465b450",
+   "segments": 405
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Nehemiah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "17efd9774d93dec9d8536d218b37692ee54cd2dd1693314c5ff8759b395c801a",
+   "segments": 405
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Niddah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "036e3d23650e343200f10ffc5c8c317a6f758499bc04967ee215d3d2286aab78",
+   "segments": 28
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Numbers",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "c79f5bfd2d24228b9b2a79aed0a54ac2eaa7ee066588064f6e72357904315e1e",
+   "segments": 1288
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Numbers",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "9ecb9ffb983b90af8aca3a1845701128029a77098801093826d0e75a617a44ca",
+   "segments": 1288
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Obadiah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "5c13155f37439a3c1af678a87ac9f4276237debdc67f6da0321ef13116dd05f8",
+   "segments": 21
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Obadiah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "51843e502139c8713ccf4d058c1fe715a1665c1d756bbb6f4f8ac1bf7a661021",
+   "segments": 21
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Pesachim",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "39ba850ebd8128a7a0033185b1fabfb136150c9f1f7b3b0ec392e77f9ec27c81",
+   "segments": 172
+  },
+  {
+   "group": "mishnah_en",
+   "work_id": "Pirkei Avot",
+   "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+   "language": "en",
+   "edition_id": "d4c31141f4c39aed3fd933bbc34df86e2d9ba660db07d21a15e7f7316b2e0a7f",
+   "segments": 108
+  },
+  {
+   "group": "mishnah_he",
+   "work_id": "Pirkei Avot",
+   "version_title": "Mishnah, ed. Romm, Vilna 1913",
+   "language": "he",
+   "edition_id": "cae11a24a79d795806473941d65b73a4bbcee3a148f90ca2e15bb2e7d3f571de",
+   "segments": 108
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Proverbs",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "6fc1404b85f5e872cd6fb3684a5c5a45dd9a295e8009877d2892e66bf37b2615",
+   "segments": 915
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Proverbs",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "474b003994a95d08ff46fc2958205f6ba428e67f57182b79fa899c49ffb48d71",
+   "segments": 915
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Psalms",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "5f480c43f1f4703e29b055c43aa235d5e5a7be924aaf9512843748b5e62e1f4c",
+   "segments": 2527
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Psalms",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "6238ba696c0024c58c80fbfa4eb3acc557f7839c7958edd181d959473317226d",
+   "segments": 2527
+  },
+  {
+   "group": "ramban_en",
+   "work_id": "Ramban on Deuteronomy",
+   "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+   "language": "en",
+   "edition_id": "35c96b8d47ae39b81f095c8f86854dc7a48d7effcb11ee7909b0325ffd44244e",
+   "segments": 384
+  },
+  {
+   "group": "ramban_he",
+   "work_id": "Ramban on Deuteronomy",
+   "version_title": "Sefaria Vocalized Edition",
+   "language": "he",
+   "edition_id": "13be304fc6463f65428853883e8811ab33136317774bfd7ba33853e5b39d0046",
+   "segments": 384
+  },
+  {
+   "group": "ramban_en",
+   "work_id": "Ramban on Exodus",
+   "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+   "language": "en",
+   "edition_id": "2f5c0dc7e590a9611e180cde11c5b6b20591499c049d9dcc73cf9d1143a33077",
+   "segments": 513
+  },
+  {
+   "group": "ramban_he",
+   "work_id": "Ramban on Exodus",
+   "version_title": "Sefaria Vocalized Edition",
+   "language": "he",
+   "edition_id": "86584424faa1644f8c2e913af0c798df9258956af487ae4e3852eebcfa3cefe3",
+   "segments": 513
+  },
+  {
+   "group": "ramban_en",
+   "work_id": "Ramban on Genesis",
+   "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+   "language": "en",
+   "edition_id": "28c72250f2155a32e90e4eefc3427d64ffd5a5275688cb1bc868696d29093dc1",
+   "segments": 701
+  },
+  {
+   "group": "ramban_he",
+   "work_id": "Ramban on Genesis",
+   "version_title": "Sefaria Vocalized Edition",
+   "language": "he",
+   "edition_id": "417f4f16e25c0968c73b9692b0d1210d1cfd0e859acc50c3eecffdfab752fc6a",
+   "segments": 701
+  },
+  {
+   "group": "ramban_en",
+   "work_id": "Ramban on Leviticus",
+   "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+   "language": "en",
+   "edition_id": "3ef3859a46505146cc773628736849fc324103605feef89dae1df38f4ee3bad6",
+   "segments": 275
+  },
+  {
+   "group": "ramban_he",
+   "work_id": "Ramban on Leviticus",
+   "version_title": "Sefaria Vocalized Edition",
+   "language": "he",
+   "edition_id": "086e8f9a8024b38721d9bb9aea70e1a31129da20552393238e05e221deb558d2",
+   "segments": 274
+  },
+  {
+   "group": "ramban_en",
+   "work_id": "Ramban on Numbers",
+   "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+   "language": "en",
+   "edition_id": "7d29256b1a09e9e3f81583866b400dc5bd9f5c60de400deb71e57df4eda0830a",
+   "segments": 274
+  },
+  {
+   "group": "ramban_he",
+   "work_id": "Ramban on Numbers",
+   "version_title": "Sefaria Vocalized Edition",
+   "language": "he",
+   "edition_id": "0ea68ee6fc533dad80e167b792a31edb3df7148f9d15ee91640605a163368360",
+   "segments": 274
+  },
+  {
+   "group": "rashi_he",
+   "work_id": "Rashi on Deuteronomy",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "he",
+   "edition_id": "a291eb9be63f18e875886d6e196c6d619dc854d0c3da6e556ce179a6d423441c",
+   "segments": 1366
+  },
+  {
+   "group": "rashi_en",
+   "work_id": "Rashi on Deuteronomy",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "en",
+   "edition_id": "32c481c266cdacb8528953c71ee10ef939b4046a9f3147ed377417579f888f1a",
+   "segments": 1365
+  },
+  {
+   "group": "rashi_he",
+   "work_id": "Rashi on Exodus",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "he",
+   "edition_id": "03096c09db4eab0a0a01f944bdbb2fbe42adb5fdbea68ce864128476fd305d8a",
+   "segments": 1807
+  },
+  {
+   "group": "rashi_en",
+   "work_id": "Rashi on Exodus",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "en",
+   "edition_id": "fb97ba279a585768dbe1e491bc01ae40549ce088d3ca9bf7b90636771b0f278c",
+   "segments": 1807
+  },
+  {
+   "group": "rashi_he",
+   "work_id": "Rashi on Genesis",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "he",
+   "edition_id": "b76621dad60099d4675d8ea34f00bcf98a264d29a2449afb04299bf56fd04a42",
+   "segments": 2009
+  },
+  {
+   "group": "rashi_en",
+   "work_id": "Rashi on Genesis",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "en",
+   "edition_id": "8aaca7b9d30342e5dc6408c67db90ad67e500a75d67645f7c019a9af8fa0ad2e",
+   "segments": 2004
+  },
+  {
+   "group": "rashi_he",
+   "work_id": "Rashi on Leviticus",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "he",
+   "edition_id": "24e7bf90b2ac179c7e5f48ace16e57baa7eb2156076e206423069ac4d8427f3e",
+   "segments": 1327
+  },
+  {
+   "group": "rashi_en",
+   "work_id": "Rashi on Leviticus",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "en",
+   "edition_id": "eb7863ef1384b9f470c719f9f84db51bc1915caeba2dfe2c4a7ed0b6cf2c06ce",
+   "segments": 1325
+  },
+  {
+   "group": "rashi_he",
+   "work_id": "Rashi on Numbers",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "he",
+   "edition_id": "aa7470f1ed5fbb1b01e6a5597782fc8279dd4098ad605440485910954419bcf0",
+   "segments": 1286
+  },
+  {
+   "group": "rashi_en",
+   "work_id": "Rashi on Numbers",
+   "version_title": "Rashi Chumash, Metsudah Publications, 2009",
+   "language": "en",
+   "edition_id": "706adcf84157f6539611b1e59b91e8f3b0148da5661cddd9041ec952202c42b8",
+   "segments": 1286
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Rosh Hashanah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "6c7de5fb1525f1e0f985825cb01a75caf1143abafa3d0a41cdbcf418d520eebc",
+   "segments": 119
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Ruth",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "09fd9e3567dca5cd138e85d86ac05205a1f60f2c1901d68eb84c2093544e4256",
+   "segments": 85
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Ruth",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "56fcc707608a6dd9d329527c32ab1be45409df9e30a0855c820fda00044684a1",
+   "segments": 85
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Sanhedrin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "c7d77e37a8f74ab4cc7867b6b99177eebcd73eddf5df99e55e5cc16df1ecaaf3",
+   "segments": 291
+  },
+  {
+   "group": "chinukh_he",
+   "work_id": "Sefer HaChinukh",
+   "version_title": "Sefaria Vocalized Edition",
+   "language": "he",
+   "edition_id": "c82d89a3ce6cb8ffd26a72517c159f9111cce1b783822430eebcb75011aa51bd",
+   "segments": 2668
+  },
+  {
+   "group": "chinukh_en",
+   "work_id": "Sefer HaChinukh",
+   "version_title": "Sefer HaChinukh, translated by R. Francis Nataf, Sefaria 2018",
+   "language": "en",
+   "edition_id": "17a50f7e222a8b27dbfa00f93f7e58ea70698d176cadad9784090e7beb3684a7",
+   "segments": 2668
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Shabbat",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "7e1fe0290b72f5bd17283329c493dfb46ae887d13de5848c50798fa0c728a5b0",
+   "segments": 196
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Shevuot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "a34ffc839e6560d995467b4c30d608c5fd04028c8dd9eeb59fdff50fd44017a5",
+   "segments": 9
+  },
+  {
+   "group": "shulchan_arukh_en",
+   "work_id": "Shulchan Arukh, Choshen Mishpat",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "63c2e21efe9a5ccd7713f0fce2d1c2f9ca04cc5ea418e93f2a3bf934170539a2",
+   "segments": 426
+  },
+  {
+   "group": "shulchan_arukh_he",
+   "work_id": "Shulchan Arukh, Choshen Mishpat",
+   "version_title": "Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898",
+   "language": "he",
+   "edition_id": "4704d2114efed318b72fc82e84372484d0f1543c85581e032090ea744c7f6bc3",
+   "segments": 3692
+  },
+  {
+   "group": "shulchan_arukh_he",
+   "work_id": "Shulchan Arukh, Even HaEzer",
+   "version_title": "Apei Ravrevei: Shulchan Aruch Even HaEzer, Lemberg, 1886",
+   "language": "he",
+   "edition_id": "fc8e49fdfc4426147110b9630c35eb05932c12f47fdba4689df0dbe503668842",
+   "segments": 1988
+  },
+  {
+   "group": "shulchan_arukh_en",
+   "work_id": "Shulchan Arukh, Even HaEzer",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "e6b91e8b89dd3ec4d8fa3ebd342c73b1cb2da3c7f51789235f595f65eb64ced2",
+   "segments": 1900
+  },
+  {
+   "group": "shulchan_arukh_en",
+   "work_id": "Shulchan Arukh, Introduction",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "b807544174e96ccb324b8380c1a608dfda4af4c59cb9c7aae4bc51ed0b379f28",
+   "segments": 7
+  },
+  {
+   "group": "shulchan_arukh_he",
+   "work_id": "Shulchan Arukh, Orach Chayim",
+   "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+   "language": "he",
+   "edition_id": "cb6b7289dec469d9f3a0d7d7a11cbc05680a4e2636c7231f0b45f0d2d4eab99c",
+   "segments": 4171
+  },
+  {
+   "group": "shulchan_arukh_en",
+   "work_id": "Shulchan Arukh, Orach Chayim",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "9fa1eedf307dabdc364ba0b4020649e7898154ba3c168c2cb2925373de5beb6a",
+   "segments": 3732
+  },
+  {
+   "group": "shulchan_arukh_he",
+   "work_id": "Shulchan Arukh, Yoreh De'ah",
+   "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+   "language": "he",
+   "edition_id": "c7d24727054bc2460ff70ab278f5e66a3db34c580b1ff2e8614132b67fc9e426",
+   "segments": 3701
+  },
+  {
+   "group": "shulchan_arukh_en",
+   "work_id": "Shulchan Arukh, Yoreh De'ah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "25cab868820ad29dc4f8187349326c69263995515dd14c9376c1ea8f5b9a532b",
+   "segments": 892
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Song of Songs",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "8220c77323d393964b7c769ffdf87a1d90340ca9a999dcaaff134cccde1fa68b",
+   "segments": 117
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Song of Songs",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "80773262c268e4d1f0593acb28c74a261d75aee68d753c3b8a4fc97649dc93cc",
+   "segments": 117
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Sotah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "577a4deb851cd51d3257edac30a8c5fd410542b66c281a887144b0c56eef5973",
+   "segments": 85
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Sukkah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "9370f95a62d0d19e588ea4a336b51a566f646993a8d8e012889970ea80aca5bf",
+   "segments": 4
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Taanit",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "00221f272bf2ee36618e07ba3843c42a87f6cbab6118ecf078989bd92e074369",
+   "segments": 174
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tamid",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "da532cdc4103003304fde8ab25f6aa339c0f2e8d27d99ea30a4b1c7fb9c8e72c",
+   "segments": 1
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Temurah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "e1474a5d7cb70f95ee01f5269f564342972fd49686501d02f15d4477d7c284c0",
+   "segments": 4
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Derekh Eretz Rabbah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "7cfeb4cb6d4eebc350df8a263d28a874b3b5f97bbb26fb1c06992d32e8e58b16",
+   "segments": 1
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Derekh Eretz Zuta",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "9fd08f1613038babb8ee2b437a89cf8274dc43e0c9246e675f4e7a222fa10579",
+   "segments": 18
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Gerim",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "62182a3eda7a20ae663dac576f60c348b886911f8a998b159cc6c82570be1a4c",
+   "segments": 1
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Kallah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "407a7b9742cef3829b19da34ef215215ef8d1aafacc9c1631b2cd789e05a9907",
+   "segments": 1
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Mezuzah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "ee7bbfbf92513b5e296f641df9524022737faf0d4af09970465a3a4b1816f00c",
+   "segments": 23
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Sefer Torah",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "ddcd51c9b65a170dff6fb1cd94a2c466494d6f280b823c03ebc17acc565ec7eb",
+   "segments": 60
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Semachot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "7211113805ba505664410c1e2677abfa7828d647d44de71b9ccddb046cfbbbb6",
+   "segments": 5
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Soferim",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "baa9ac1192e4e9a4c9e678188dcb7b704c30b749759e99e642b9186bd7c3f31d",
+   "segments": 11
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Tractate Tefillin",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "425060263a1c594bed756def32e64871b76410638f1e39f199555cf3a0c4962c",
+   "segments": 21
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Yevamot",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "174921a16b6714fa23ac3c4e906d0641ccb5c2af7a55bd1053ebc108973b314d",
+   "segments": 72
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Yoma",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "bbbfd038876b47ede7ee2dda176926369c769da74dbcc75e3985d33f78439454",
+   "segments": 68
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Zechariah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "882f5f3cf064dd1515345e9824f726bef97ac0368d24740e4db23a4a6cf3d71f",
+   "segments": 211
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Zechariah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "7d16bc11212a4775b0b08ceba5f3529ea1a763c056ee2ad867b799d440433a03",
+   "segments": 211
+  },
+  {
+   "group": "tanakh_he",
+   "work_id": "Zephaniah",
+   "version_title": "Tanach with Text Only",
+   "language": "he",
+   "edition_id": "344c663259bbc7cf697c0b2613d75cff8b8ecfc4fd4a7dac56e41cd10c7a0002",
+   "segments": 53
+  },
+  {
+   "group": "tanakh_en",
+   "work_id": "Zephaniah",
+   "version_title": "The Holy Scriptures: A New Translation (JPS 1917)",
+   "language": "en",
+   "edition_id": "c71b9f48a21f28ba6a9d7c04c5bfb2d9ffe264f543390bf2fde97be8394d35ef",
+   "segments": 53
+  },
+  {
+   "group": "bavli_en",
+   "work_id": "Zevachim",
+   "version_title": "Sefaria Community Translation",
+   "language": "en",
+   "edition_id": "a9c4cfcaf26f800b55b5eb7fd38fcd7d4af1299b01c7e54d43fe7f34bb3bd9af",
+   "segments": 2
+  }
+ ]
+}

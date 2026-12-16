@@ -1,0 +1,117 @@
+{
+  "candidate_id": "blessings-order-several-foods",
+  "topic": "blessings",
+  "canonical_question": "When several foods are eaten together, how is the order of blessings determined?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 211:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9b05d836c43cfda5c7eefcf7e6be6e6360c3d74a898d23a308eebfe339f6fa1a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 211:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 211:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "487f0d7c05c3d6d68b470ea6686416f7d9d6d7f0b483da54b9370a9340501f3c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 211:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 212:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "cb71dc75f3f25ba625b4a1733cb4a070ebdfc5db58a89fb13382fede6544f39b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 212:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 212:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0226982d1e2c56d7f846cee71ac03d3e705a278be6af91d144950be014becdae",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 212:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 213:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d08c5c81b1852f4b26c28678e9247d929818cbf332bbb0025a91d9ce0ad15662",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 213:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 213:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ea336b488e6a7bfc4adad936b9a6ac751983c327687913844e4368900b4ed747",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 213:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:4",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "11f562f15ca97d4568ba94fb63aaf36cae09bd27c2015eeec996303dbbf059b4",
+      "retrieval_query": "ref:Mishnah Berakhot 6:4"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:4",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b22bbc57be4768bf2cdc3f3f70c218113f7605da45b78b509d4654939486d340",
+      "retrieval_query": "ref:Mishnah Berakhot 6:4"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:4",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b240174859d409c3a85912e5183a34a9c6ca6b7849899371c3c6cec14c4c7b09",
+      "retrieval_query": "ref:Mishnah Berakhot 6:4"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:4",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9ce9c7a80accdc75543cf1e2f53f50204079c1e2bdc062d13b3010dda441efff",
+      "retrieval_query": "ref:Mishnah Berakhot 6:4"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:4",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "6770b9e01847ef2f1bab174eb9caa1aa6ff3cfd48616ac31524203af7b9a8686",
+      "retrieval_query": "ref:Mishnah Berakhot 6:4"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:4",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "758cfc5c52ede299acee8b5a53e58d44f877760cadaac08a27d49964ba1b69ff",
+      "retrieval_query": "ref:Mishnah Berakhot 6:4"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the foods in question",
+    "specify this circumstance: whether one food is primary and another secondary",
+    "specify this circumstance: whether bread is part of the meal"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

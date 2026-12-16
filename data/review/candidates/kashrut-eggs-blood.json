@@ -1,0 +1,69 @@
+{
+  "candidate_id": "kashrut-eggs-blood",
+  "topic": "kashrut",
+  "canonical_question": "What do the sources say about eggs and blood spots?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 66:3",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "54a4d01fcbef02c387a7e79a3a8e5bcf8da82398b76c62ef9bd8b0eadd4e043d",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 66:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 66:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4839524e30e2da2f7cfe4a002daf85d220a007a70de2fc1cdcf13a27afdadf45",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 66:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 86:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "54adfba3251f1e52f7574c86adee2362826d73b2f94875dd726ca874b7538c45",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 86:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 86:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2e10ae7777fbe482f25da837036671b7e72f84693913c1ce80547eacf1adba5c",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 86:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 3:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c01e52b2ddf62cccbe20ff15df7ae9bf1a38d1a7e0cfd6f0e17ca29fcd2aee37",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 3:1"
+    },
+    {
+      "ref": "Chullin 64b:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ae2bad692643c9336f16ad243a234301fa0fcda2bbf2fe70e7e86936d4bce578",
+      "retrieval_query": "eggs blood spot"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the egg and the kind of spot",
+    "specify this circumstance: whether the egg is cooked or raw",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

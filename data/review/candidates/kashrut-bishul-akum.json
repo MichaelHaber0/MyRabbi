@@ -1,0 +1,69 @@
+{
+  "candidate_id": "kashrut-bishul-akum",
+  "topic": "kashrut",
+  "canonical_question": "What is the rabbinic prohibition of food cooked by a non-Jew (bishul akum)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 113:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d400c6f117bf7cbe55e692c6083bd2647a27de94377cd046d6152437224574a8",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 113:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 17:9",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "17e8fb74887a23678c358b01467b5311f46a5f3ad43d663de5323de24bef316c",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 17:9"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 17:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b242164fad850ec304c67876278abf22ca7331cb50e13bde0fee0b0f703786f1",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 17:9"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 38:5",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "55adeeeccb2a51dffb7e36e5b3140ce93f72e346a7191cbcc4b43da93e684946",
+      "retrieval_query": "cooked by non-Jew"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 38:9",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "fbc9f8eb61020e99319b70ee1f019fca73a3445f27c1f56706cb03aee505e915",
+      "retrieval_query": "cooked by non-Jew"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 38:11",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "93404507ede3e81b881a6d5adb4c91752c1330a8e3b2bb221e8e5f2c25f6cc71",
+      "retrieval_query": "cooked by non-Jew"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food and the cooking method",
+    "specify this circumstance: whether a Jew took part in the cooking",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

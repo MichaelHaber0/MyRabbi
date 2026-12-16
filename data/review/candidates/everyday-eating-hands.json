@@ -1,0 +1,109 @@
+{
+  "candidate_id": "everyday-eating-hands",
+  "topic": "everyday-practice",
+  "canonical_question": "What is the practice of washing hands before a meal?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 158:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "aaf7d6173ec803c799ae07d26fa430783d38702a276df36774f71fd79cc7451a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 158:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 158:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "50bd98daa8ff2992d25e75972f965c4fb5c4417d16bf414d620c950788dc3229",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 158:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:2",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "525e70a3e4206f97781a85dc728dde852911eb102f2ac2789dd069be0235b78f",
+      "retrieval_query": "ref:Mishnah Berakhot 8:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:2",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "760d096aeb3881ecb225d55a605e2bd3834576723046743582c9fc76cab7df01",
+      "retrieval_query": "ref:Mishnah Berakhot 8:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c2d52d8e9344467c9ec5129e977a9cc9a23bcac99f3e5c697d2e4d25466e306a",
+      "retrieval_query": "ref:Mishnah Berakhot 8:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:2",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "bc1b879466c58dfbd7c7f3e23537968c07aa9602f8fd80b37580eb2f43b18b77",
+      "retrieval_query": "ref:Mishnah Berakhot 8:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:2",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "daebceac3548605613bfda96a8950199e4d971390c8803f5cf93c8ae479358e4",
+      "retrieval_query": "ref:Mishnah Berakhot 8:2"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:2",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "128d4fad6260c32abb7fc3b524729d79fd490be2ce29b3a1474244f5e63ab28e",
+      "retrieval_query": "ref:Mishnah Berakhot 8:2"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 6:3",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "0ff5608443e701c51da654f19b5c87df5faba9c569f6d665cef0050393e5d177",
+      "retrieval_query": "washing hands before eating bread"
+    },
+    {
+      "ref": "Kimcha Davshuna on Pesach Haggadah, Urchatz 1:1",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b1c6e3cb1d37c1a5d3453ff9d17e10c6ab0f44f08e5db6367d5bd94d70e15279",
+      "retrieval_query": "washing hands before eating bread"
+    },
+    {
+      "ref": "Pele Yoetz 9:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "9abe1dd3768eaa8de7ee5bcbaf759684fba709d26a7790435cc2b4892a1262a0",
+      "retrieval_query": "washing hands before eating bread"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food (bread or other)",
+    "specify this circumstance: the quantity eaten",
+    "specify this circumstance: the community's customs on speaking and the procedure"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

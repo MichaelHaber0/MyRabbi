@@ -1,0 +1,165 @@
+{
+  "candidate_id": "yomkippur-five-afflictions",
+  "topic": "holidays",
+  "canonical_question": "What are the five afflictions (prohibitions) of Yom Kippur according to the sources (this question does not cover illness or other health circumstances)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "42c21f6c89d863431ea1a45a44fa62461603d32b82714a28d95470e673816339",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "30c17d7242a43d716012c8cb12b400f078fd2a1f7b41793edb27922aa6d1b9c2",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "067ca9465cad744f1f8fc3d8f5aa2a12ab7373fb2d96a2b432158e016d71f776",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "6ecda23e406e8ae23bd0eaf0397e62b0f30acd26ed872c09b949d0672313db9c",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ebeb3f1f4452d50b7ab97b62e88b29f87add9e45aed11787ef810049094fb6d2",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7970382f75b0ea608faa25a8f680da5d48793fe9212c710cb79c932be145cd89",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c6e6d6e7cc75d7cf5a1372f8cccfaac421640bfee357f116ac308e255218f742",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Mishnah Yoma 8:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "42e27cd59f8ac6247d6572dd01aa1bd03cd70b4c5b759909bc9977f825936237",
+      "retrieval_query": "ref:Mishnah Yoma 8:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 611:1",
+      "version_title": "Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1ff0bd0e479791de6fb1721031a0a2598d33cc15ffc4c278999491bc18c36387",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 611:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 611:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "54ff2763dbbdd80a1aee80d364b1eaa7b0aa79f94cfa6e867c6a85fde3d6130a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 611:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 611:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8cd2bc185aafe1f2c22f5034107e6cf1a80a77adf24c9b425d1fda04fb60c2e3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 611:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 612:1",
+      "version_title": "Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "56fc1a4870aadd7ad7b6167da72e9ad553217f82bd15e6b7ac8d66bbb67fabb2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 612:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 612:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "8acf09e6c9aeef6816b6300dc402ea1f1c8cdc7bf0f011302715d05be5ee7725",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 612:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 612:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "39df152d8af3dccb2f6855375b7fdf526dc01c50c3637cbe9c93fef326b31762",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 612:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 613:1",
+      "version_title": "Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "99b845cae91db9eb33e87ec44e813df4e4f88f589ab0f106a8bfac47fc97a086",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 613:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 613:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "894b532a35052c7ed5b53cfab6eb3362f320ac51fea290a888bec1eb1b709a97",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 613:1"
+    },
+    {
+      "ref": "Sha'ar HaEmunah VeYesod HaChasidut, Entrance to the Gate of Beit Yaakov 22:6",
+      "version_title": "The Introduction to the Beit Yaakov, Translated and Annotated by Betzalel Edwards",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "467dbb93c372645b5a9947288cd96f5e69a0be43512455977f775d619fe8a769",
+      "retrieval_query": "Yom Kippur afflictions eating washing anointing"
+    },
+    {
+      "ref": "Sefer HaChinukh 313:4",
+      "version_title": "Sefer HaChinukh, translated by R. Francis Nataf, Sefaria 2018",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "260943b2e4a61beb9416da6475442e7c7c85850addace758e3c03c2e94e17427",
+      "retrieval_query": "Yom Kippur afflictions eating washing anointing"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which prohibition",
+    "specify this circumstance: the person (adult, minor)",
+    "specify this circumstance: health circumstances are excluded: those require a rabbi directly"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

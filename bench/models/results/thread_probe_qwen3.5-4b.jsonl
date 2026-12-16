@@ -1,0 +1,2 @@
+{"threads": 3, "prompt_tokens": 400, "prefill_s": 6.7, "prefill_tps": 59.7, "decode_tokens": 48, "decode_tps": 5.57}
+{"threads": 4, "prompt_tokens": 400, "prefill_s": 5.3, "prefill_tps": 75.5, "decode_tokens": 48, "decode_tps": 6.7}

@@ -1,0 +1,109 @@
+{
+  "candidate_id": "shabbat-three-meals",
+  "topic": "shabbat",
+  "canonical_question": "What do the sources say about the three Shabbat meals?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 291:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "075d3c943a75b10c4c520ec6afacbb637d52512d7d1f7850160eba5024b97180",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 291:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 291:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "be0894fd1f09f973cae0088f85d825f0f51c3a5f65b30f77436a604df94b782e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 291:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 274:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "af3ac118ff8466aeb7100bbbe6f09818bfc578a0f6aed01ec4224fe0471e2d20",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 274:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 274:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "375344c2879a4950277b093b5701674b22323776e4f68026daba66e7200dbaaf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 274:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 289:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "cb2126d587a7f91a9d4b419de760f7d1ce7730d57f0775f6914cde15cf202d64",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 289:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 289:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7c379caf1d5ec66290ab2a18f0f45b7ac4bab015245353c46c859f4b5cc2947f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 289:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 30:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6ac1b7f2ae2c13cdb7f02fa3a5e0bb801b114d5823b45314b2b742a5561ebe7a",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 30:9"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 30:9",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "332139aa5338b296749743f2bd98159aeb8578221c4b2eaa844b1433369491c8",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 30:9"
+    },
+    {
+      "ref": "Bartenura on Mishnah Shabbat 22:1:2",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ee91554c9decf53e35c851cbac83d97d8e3a3fc16f47271cbdb1bc0ef7084872",
+      "retrieval_query": "three meals Sabbath"
+    },
+    {
+      "ref": "Tze'enah Ure'enah, Beshalach 84",
+      "version_title": "A Critical Translation into English; Edited and translated by Morris M. Faierstein. De Gruyter, 2017",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "6cd5b98df6f83ba1213e37ec9ab165b3170a7046f9bcd85007b7f560afaf9dd0",
+      "retrieval_query": "three meals Sabbath"
+    },
+    {
+      "ref": "Bartenura on Mishnah Peah 8:7:3",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5ac39345ea1772d8e079fcb693a1ca3b0d348781fbe38e1e54b28b9a8bed9856",
+      "retrieval_query": "three meals Sabbath"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which meal",
+    "specify this circumstance: the community's custom on bread and on the time",
+    "specify this circumstance: the person's circumstances"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

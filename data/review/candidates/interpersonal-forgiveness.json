@@ -1,0 +1,125 @@
+{
+  "candidate_id": "interpersonal-forgiveness",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about asking forgiveness from a person one has wronged?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "9fccf728fbb71df775ffc540fdb6a405e5a37b3972f2c5846bdc5e8acaa8e336",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f78c0ed81c36561d17059db81882e39eb346ed2b2ac4d64d02a971e1610e3b72",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c0fff2ed83f4cca7eb58b247909259c5a6e17ddaba9c1a6667e26ecae38ebd42",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f33d0cf8dca6d62916eac9793c7e774b465f1badb10cbd0c25cc516291d980a1",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Yad-Hachazakah, edited by Elias Soloweyczik; London, 1863",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e0e8a04085d7faf7b76ae7c40318e44d6250846e0107389afe4e237a33ea1054",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 606:1",
+      "version_title": "Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "621bc572ee47c299b61d0a19de1957b69ce55af3c5da819d7c723f74a617f453",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 606:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 606:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "2681dd544bf57a0b9fe2505d563bbf6e4a78ee0097cc6a87d7099aa20741dba6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 606:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 606:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b2f759a56595fedf1faf43f7b81603a29d8bf9c7cba7ab037eba3cb2bf88f7cf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 606:1"
+    },
+    {
+      "ref": "Mishneh Torah, Human Dispositions 6:6",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "865e8c7c5184a9c53695d034b355b8e14987d11e1d408b27960dcf83d6b2e43a",
+      "retrieval_query": "ref:Mishneh Torah, Human Dispositions 6:6"
+    },
+    {
+      "ref": "Mishneh Torah, Human Dispositions 6:6",
+      "version_title": "Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d53ee631fd795915bf5d64cc09b849f8ed7db852e5000b67f68958d41b96423a",
+      "retrieval_query": "ref:Mishneh Torah, Human Dispositions 6:6"
+    },
+    {
+      "ref": "Mishneh Torah, Human Dispositions 6:6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4ccef43fcc4d1309f771c8529ff805ef723a9bf38b047a2c00275f7bae2da4c1",
+      "retrieval_query": "ref:Mishneh Torah, Human Dispositions 6:6"
+    },
+    {
+      "ref": "Mishneh Torah, Human Dispositions 6:6",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7e15a259f0a9c200fc2928f24e1669e660b14a689e05cc92e25de2ffb8a68de6",
+      "retrieval_query": "ref:Mishneh Torah, Human Dispositions 6:6"
+    },
+    {
+      "ref": "Mishneh Torah, Human Dispositions 6:6",
+      "version_title": "Yad-Hachazakah, edited by Elias Soloweyczik; London, 1863",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "71db32f4bb7a3eadb67524ac982c19be3f301991debb22e88b1a5ff0c31f51f2",
+      "retrieval_query": "ref:Mishneh Torah, Human Dispositions 6:6"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of wrong",
+    "specify this circumstance: the time since",
+    "specify this circumstance: the person's situation is not part of this question"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

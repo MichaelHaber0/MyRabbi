@@ -1,0 +1,77 @@
+{
+  "candidate_id": "purim-matanot-laevyonim",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about gifts to the poor (matanot la'evyonim) on Purim?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 694:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "99bfc588f98160e2d14f39d6e58d8c11342d54dd91167bf61ac0c00000d7a6c1",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 694:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 694:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b2e5df8116a971cc9b81445b16755727cc69649270d4f7474a0535acf514edcc",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 694:1"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 2:16",
+      "version_title": "Maimonides' Mishneh Torah, edited by Philip Birnbaum, New York, 1967",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "78f43b1265d941b3e26be64879ea6bae8f95ca38b4ac5c8cc84686858f8bc3fd",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 2:16"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 2:16",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "32b1f04fe80568e398b862910d1aeb4407d75076def58edeecd5ea170631e59a",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 2:16"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 2:16",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6d1eb4c747a4f7e1693f991a5b66e126643f00951fc23bde2322ee1c9b97475a",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 2:16"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 2:17",
+      "version_title": "Maimonides' Mishneh Torah, edited by Philip Birnbaum, New York, 1967",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d391bb4db8a22e9e3aed3df9648d19324e4f341d2edb85e476fc936f76e24e04",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 2:17"
+    },
+    {
+      "ref": "Daf Shevui to Megillah 7a:15",
+      "version_title": "Daf Shevui",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1dc521a71aad5e37f70972b2e384e91d6f4fc4b68f94acdb6b1e4131f1b77264",
+      "retrieval_query": "gifts to the poor Purim"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the amount and the recipients",
+    "specify this circumstance: the time of giving",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,77 @@
+{
+  "candidate_id": "omer-count",
+  "topic": "holidays",
+  "canonical_question": "What is the counting of the Omer and how is it done?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 489:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ef3f9614944430db9977c352d0aa8227d1d77c583ceacea1306419c2305ee958",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 489:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 489:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4d48222e84ebf777b499f87c30aebd7b01b039d7da3a273d16657f5d0f842421",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 489:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 489:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "dcdd6794fa95b1db69e55a1c48089a4e10da5ae2db6036b80c571dd734b2a25b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 489:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 489:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e59cb8e94ccf525a8f2aab6ffd6a65cde018ebbc3658d5405bf9281609921720",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 489:2"
+    },
+    {
+      "ref": "Siddur Edot HaMizrach, Counting of the Omer 1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7bc0f14be64614f2522a3839e1b3d55f8e8a24f04596959763ac8ba393d610a4",
+      "retrieval_query": "counting Omer"
+    },
+    {
+      "ref": "Teshuvot Maharshal 64:7",
+      "version_title": "The Responsa of Solomon Luria, by Simon Hurwitz, N.Y., 1938",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e4e53ad57240fcaaa34c0b0b7a011321fa1295ea4eda6b5b20f281789144469e",
+      "retrieval_query": "counting Omer"
+    },
+    {
+      "ref": "Pesach Haggadah, Nirtzah, Sefirat HaOmer 1",
+      "version_title": "Luncz, 1901",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "107849bed8c373654410a9421a714ae333e3d7e7d9e2dfca290a596c28835b6c",
+      "retrieval_query": "counting Omer"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the time of day",
+    "specify this circumstance: the community's wording",
+    "specify this circumstance: whether a count was missed"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

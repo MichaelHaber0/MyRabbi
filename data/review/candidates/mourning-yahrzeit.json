@@ -1,0 +1,76 @@
+{
+  "candidate_id": "mourning-yahrzeit",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about observing the anniversary of a death (yahrzeit)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 402:12",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "27126e905e0ea54aba310b6dee9465781ecf45935df5ca31a3c158f2e55bf7c6",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 402:12"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 402:12",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "bf2ae2371697b3900a3abbf1b580a619a93d29aa7d74aa41028c769cd6dd6652",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 402:12"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 402:12",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ede820f9f79b938be4374d6619f2913a8593cd381374e20c426e6baf80d2864a",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 402:12"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 402:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4953b1c36088d43660b36f2ba0721fb16c9b855c4b78320d29287b1962a63b26",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 402:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 402:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8c80fb09440dcc4403746952f3436cda932401552def74ab74699cff4ed29cf8",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 402:1"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 90:23",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e2363993612c5fc070d89591f57e0a907690590370ddd3941447d75a4c2ac88f",
+      "retrieval_query": "yahrzeit anniversary death"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 216:3",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "2059a6d50631e0117ad7c415d43782c939d995ca29530a378bcd320097eaccf3",
+      "retrieval_query": "yahrzeit anniversary death"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the custom in question",
+    "specify this circumstance: the community"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

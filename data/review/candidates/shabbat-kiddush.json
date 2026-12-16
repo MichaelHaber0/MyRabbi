@@ -1,0 +1,85 @@
+{
+  "candidate_id": "shabbat-kiddush",
+  "topic": "shabbat",
+  "canonical_question": "What is Kiddush and what is its source?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 271:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c0e704b59ff346c6fea6d212aee5c502007340cbb5686cfea84a46a3f6059e4a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 271:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 271:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "56ed8946ece36ac7759e2295549e9fc7477b16855bee5078dfedcc734ea9dc7d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 271:2"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 29:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6b9a49b1d250b9f757eb0141a7fe00a478c6373eb26a7f1c116be43c872f0f35",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 29:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 29:6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5a7da5d5fe011a5a9b3cf34e3ae97e4333c055502fa272ce72e094db8a2d42f9",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 29:6"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 29:6",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4aaf62b08d6b99bd58de8de1bad02e4b92bede35e2343fcfabb52634ba532f5b",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 29:6"
+    },
+    {
+      "ref": "Mekhilta DeRabbi Yishmael, Tractate Bachodesh 7:10",
+      "version_title": "Mechilta, translated by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "00ca6c0d32fb462ede7636bf648c44a18af656e48bc73acc2d435d29d50e4d5e",
+      "retrieval_query": "Kiddush Sabbath sanctify wine"
+    },
+    {
+      "ref": "Tur HaArokh, Exodus 20:8:2",
+      "version_title": "Tur on the Torah, trans. Eliyahu Munk",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f7086cb8072bc422d1b6059b05194f8e8d121e77bf859b02e756e924a2e10978",
+      "retrieval_query": "Kiddush Sabbath sanctify wine"
+    },
+    {
+      "ref": "Ramban on Exodus 20:8:1",
+      "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3a6737f0d08dca3f5f8598b06d68cbfcaf220248bba192b6eb14a4049b1c3225",
+      "retrieval_query": "Kiddush Sabbath sanctify wine"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the occasion (Friday night, Shabbat day)",
+    "specify this circumstance: who recites and who listens",
+    "specify this circumstance: the community's text"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,93 @@
+{
+  "candidate_id": "tefillin-order",
+  "topic": "everyday-practice",
+  "canonical_question": "What is the order of putting on arm and head tefillin and what blessings are said?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 25:5",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e7349154631f1aa06f302ed8c7546c93a6f4208ebc601754c7e0ac7f47e7a370",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 25:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 25:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3f25d324d4607ebdf2a94e5e9cf2af1a2dc5591055fef5eff526c000be4e63b8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 25:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 25:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4b4f8f4a98abd01843266454d769e0c692b426266abf6b8eeea41725b7780967",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 25:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 25:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "83b170c5c19572515f4a1083f0ba4a57fe2e4642bd04ef280cf6d0332677298f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 25:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 27:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5af94c8869d442e7e3da1757aef042ce932183f7b1a6c8c2fa2ef699bb861900",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 27:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 27:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0341eec0ec0b7f7eb64861aef8d731f7365aa05fb0d5be9ea056d8e15d75fbbd",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 27:1"
+    },
+    {
+      "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:5",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ba96f07103555c124acad0bc60a963922fb5f66100eb87fccf0d80e379703f8c",
+      "retrieval_query": "ref:Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:5"
+    },
+    {
+      "ref": "Mishnah Berurah 25:38",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2298b0cf7670c019179650a01a062b56370c7a3f49feb2f64419361aed8c73e9",
+      "retrieval_query": "tefillin order arm head blessing"
+    },
+    {
+      "ref": "Tosafot on Berakhot 60b:6:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4107ff35df80cd3b97cb54791c18d129df2b14a45a801b80b462f847acdace16",
+      "retrieval_query": "tefillin order arm head blessing"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the arm and the community's custom",
+    "specify this circumstance: the blessings said",
+    "specify this circumstance: the person"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,69 @@
+{
+  "candidate_id": "shabbat-candles",
+  "topic": "shabbat",
+  "canonical_question": "What is the practice of lighting candles before Shabbat?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "631cb90558f4ba87437e262de08e41d0edad0e56f437d49a0ef703e73b799d08",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "72f12a4a40d7f3bdaf876f24ceca09ec413a3e3e9606bbb30891b9a858002da9",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 5:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "785ed9ac8593c0ccac7387270721c26afd4c8cbb015c43095d6702dd41aebff8",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 5:1"
+    },
+    {
+      "ref": "Ein Yaakov (Glick Edition), Shabbat 2:16",
+      "version_title": "En Jacob, translated by SH Glick, 1916",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8ad7df2a79ec62351aedba524d5c69f1c214bf5900d40511dc28f9a7f17adf08",
+      "retrieval_query": "Sabbath candles lighting"
+    },
+    {
+      "ref": "Legends of the Jews 3:3:122",
+      "version_title": "The Legends of the Jews by Louis Ginzberg [1909]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "cc2501c473127fc7200fd48b535b84572c11307f3a1a3555f99b9494bc90a4fe",
+      "retrieval_query": "Sabbath candles lighting"
+    },
+    {
+      "ref": "Rabbeinu Bahya, Vayikra 15:28:4",
+      "version_title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1eeea2ec12fc80096178f2d038a33112e5d17029f93ad3ab582026f08614614b",
+      "retrieval_query": "Sabbath candles lighting"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the time of lighting relative to sunset",
+    "specify this circumstance: who lights",
+    "specify this circumstance: the community's custom on the blessing"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

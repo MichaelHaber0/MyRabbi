@@ -1,0 +1,165 @@
+{
+  "candidate_id": "purim-megillah",
+  "topic": "holidays",
+  "canonical_question": "What is the mitzvah of reading the Megillah, at night and by day?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 687:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "15d7503d36014f9f8fec0f5b1b3483cf8ae5c4e14605e9c62c25281aea717fad",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 687:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 687:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "bb4e5f078caa6eacde82afa5a1699cb8abf1832088d468480532609b965dc5e1",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 687:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 690:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "dc18891863c7d5ec37e0355e4ea49ea4f07b06bb88e35200ca01c6ef44877de4",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 690:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 690:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "bb3cfa4a505d58c220b1f22a5b06001c0b5147c3fb29a905e5c0756b4a1cb03f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 690:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 692:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7e135e1c253e0e51a789de6ae3cc1b5d52593860c623a10e3f6edfbdcfea6edf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 692:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 692:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "20bad0e7412cce0d7467c508e622de81eec7877ab9aa4a69572fe37a5891bc3b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 692:1"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 1:1",
+      "version_title": "Maimonides' Mishneh Torah, edited by Philip Birnbaum, New York, 1967",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "158e157991caae3f10920a19bffa6d75628b08a229856bf8fe5e7029d4f34ad9",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 1:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "04d8c6c739f1a967cfe927e866e512086aeea7d1a44e7f2a952d522cf3b6bf53",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 1:1"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "127e965a457e623305f5996bb2760e496e9df6eb762bb40a64531304870fc1dd",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "94931eea52d3c72ce31e0e85de9d2f1caaded60313d7e6e920669980077004e0",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0c0691a5b32efc8860936748d658d28e5afae4aeb495af5bd0a0f9fe94f0cae1",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "1cdca9e7b69f68c0ef3d81c11d8c4e07f544ac42db7cd31098a6719cedd772f9",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "927ef6ea15016acf20db4bd7ec78183651c182473709c4e60af2a2f84c167dfc",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "886e1c51bfa88d28d415dd1a3e8bc35d159d921d67bbf013cc96af23ae5bd5ef",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Mishnah Megillah 2:4",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "284362f066949d52a2c68e00a6e728b9e78e0adc9d88cf303e8a9f83e9c5afeb",
+      "retrieval_query": "ref:Mishnah Megillah 2:4"
+    },
+    {
+      "ref": "Daf Shevui to Megillah 21b:6",
+      "version_title": "Daf Shevui",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "31465a003bd67f99579ac615107d73e73aff04283f00722130764e6e1bc757c4",
+      "retrieval_query": "reading the Megillah Purim"
+    },
+    {
+      "ref": "Weekday Siddur Sefard Linear, Purim Service 1",
+      "version_title": "The Metsudah siddur: a new linear siddur with English translation by Avrohom Davis, 1981 [en]",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ee8083be94fa894cd468e392d4fca4509a09e952fc274333b8311a598d397e48",
+      "retrieval_query": "reading the Megillah Purim"
+    },
+    {
+      "ref": "Daf Shevui to Megillah 19b:5",
+      "version_title": "Daf Shevui",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2e28fd849d9b0871dfb117243f4c33431e0cd42d27d7808214f4abf1f05f8a76",
+      "retrieval_query": "reading the Megillah Purim"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: night or day reading",
+    "specify this circumstance: the person (adult, minor, woman)",
+    "specify this circumstance: the community's blessings and customs"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

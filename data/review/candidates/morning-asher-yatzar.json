@@ -1,0 +1,77 @@
+{
+  "candidate_id": "morning-asher-yatzar",
+  "topic": "everyday-practice",
+  "canonical_question": "What is the blessing Asher Yatzar and in what circumstances is it said?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 6:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d234d5a597ae17d9b6b78bc554b7cfb282f545550022379b716adbdfe55bc189",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 6:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 6:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "720dc6924f48b792009cb835923f33113aba543b9c0fd8712d761c3ac22b28fa",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 6:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 7:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c1ecf0ad9c52d2ffc0abf0fc04597770ff4f1bb2406acf1d0cfc9b2f7daf94be",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 7:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 7:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6891fc18e19ff53330ee505c2b14d1e44bbcaa2fdd175a24f9845de5b654954a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 7:1"
+    },
+    {
+      "ref": "Siddur Edot HaMizrach, Preparatory Prayers, Morning Blessings 6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2791315b743f97cef811b703176eee7dc9c61c797bcd44bcef74b0abc734c344",
+      "retrieval_query": "Asher Yatzar blessing"
+    },
+    {
+      "ref": "Siddur Edot HaMizrach, Preparatory Prayers, Morning Blessings 4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d3d409d0bbe62a80395c1a7e68b30240870c5f6c3197e22c4250eadcff143b6b",
+      "retrieval_query": "Asher Yatzar blessing"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 165:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e17bbb928c003b54accd3f1d3680db273ffed3c6e68851668614cfd85c1630c0",
+      "retrieval_query": "Asher Yatzar blessing"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the circumstance in which it is said",
+    "specify this circumstance: the time since the last occasion",
+    "specify this circumstance: the person's usual practice for the wording"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,61 @@
+{
+  "candidate_id": "prayer-travelers",
+  "topic": "prayer",
+  "canonical_question": "What is the Wayfarer's Prayer (Tefilat HaDerech) and when is it said?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 110:4",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "28bf98f256b826b00213e1d3f03463362f8e529eb91bfa863f4899aaa6579a16",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 110:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 110:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6cc9e565693b314362a53c371f84552981fe62176b07bf0be8972e33ae96b2aa",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 110:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 110:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "916bcfa388a971721039cbf82fc0be67d65260890239b2555bb45d51557ac5c6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 110:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 110:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8d136f27dfef35567b204c7027678bf3f9ef2763443039d0445ce78becd50f13",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 110:1"
+    },
+    {
+      "ref": "Kav HaYashar 24:4",
+      "version_title": "Kav HaYashar, trans. Metsudah Publications, 2007",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "cc3323ae7c2f7456bd805e0c3437f8457bfc61a0ccdea032bd34dbcbceb24c27",
+      "retrieval_query": "traveler's prayer journey"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of journey (distance, mode of travel)",
+    "specify this circumstance: the time it is said",
+    "specify this circumstance: whether travelling in daylight or at night"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

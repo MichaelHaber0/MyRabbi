@@ -1,0 +1,109 @@
+{
+  "candidate_id": "prayer-afternoon-evening",
+  "topic": "prayer",
+  "canonical_question": "What are the times of the afternoon and evening prayers?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 233:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3fd8d8ed0050f66ff26245ece6903cde45843d3de490485f2271ed2861685a5e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 233:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 235:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "153ecc1b9b3184856a6cc60b59631e1f2adfa4ee7a30cc11041c3c9381fe89d4",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 235:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 234:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3280b822a2d072132e9c48b0b00101c93742cca85485ab27a127663090f868fe",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 234:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 4:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "264e842bcf0d135cedc0f9831e642bec877f8e83be13c631d15deba9f971a933",
+      "retrieval_query": "ref:Mishnah Berakhot 4:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 4:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d243d1edfbc10529b586c12c87942556dd04f47fd482081aa2d78d33a5447cb4",
+      "retrieval_query": "ref:Mishnah Berakhot 4:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 4:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "972be1efaf2c622afd5ca38459bd3a238bfc8857fae37b1b52071c7b3fbca6ea",
+      "retrieval_query": "ref:Mishnah Berakhot 4:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 4:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5798a8b2cf639071aabff21847a62917b3aceb063765891cd55f7ba2ae4f3731",
+      "retrieval_query": "ref:Mishnah Berakhot 4:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 4:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8d86607849b70a73c5fc1e2fd7266fc9563a295dca1873fe1d961524b6143432",
+      "retrieval_query": "ref:Mishnah Berakhot 4:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 4:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "7358f4bb212dce190deb1e6d35327105c44ad0e82440c5ad0e238f213256afd0",
+      "retrieval_query": "ref:Mishnah Berakhot 4:1"
+    },
+    {
+      "ref": "Mishneh Torah, Prayer and the Priestly Blessing 3:9",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "0436b379191123bbc8918b3603104ec7626d3c9e811e55752820b112a502ddba",
+      "retrieval_query": "afternoon evening prayer time"
+    },
+    {
+      "ref": "Zohar, Vayechi 41:4",
+      "version_title": "The Zohar; London, Soncino Press, 1933",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "50bf842f13ff9dc1191ba605d7637fdda18305a6c0ebaf21c74ed90e0019eecf",
+      "retrieval_query": "afternoon evening prayer time"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which prayer",
+    "specify this circumstance: the method of calculating hours",
+    "specify this circumstance: the season and location"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}
