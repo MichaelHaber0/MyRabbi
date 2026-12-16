@@ -1,0 +1,69 @@
+{
+  "candidate_id": "kashrut-pat-akum",
+  "topic": "kashrut",
+  "canonical_question": "What is the rabbinic prohibition of bread baked by a non-Jew (pat akum)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 112:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f69cd9d6821fe62cab1bbf276b98922d084262cd18df2defcc6825a3ef79ff2c",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 112:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 17:12",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2e8485aa8c5203020779e70479debcc20c60f768de44b7adad19a7c63b1ba5b6",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 17:12"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 17:12",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4c4dc72a0d0b32d7b083c66861bf2b096d8d7152e1d7715559b603605dac2d41",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 17:12"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 38:5",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "55adeeeccb2a51dffb7e36e5b3140ce93f72e346a7191cbcc4b43da93e684946",
+      "retrieval_query": "bread baked by non-Jew"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 112:11",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c6276187d30a588dea19284fefedea62012781ffe1b5d2b38e492571fada0417",
+      "retrieval_query": "bread baked by non-Jew"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 38:4",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d7b27154eedf03fd974153c461384a10cf7b7ee8d4a58664fdc6dd1fb9b64b54",
+      "retrieval_query": "bread baked by non-Jew"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the product and its baker",
+    "specify this circumstance: the availability of alternatives",
+    "specify this circumstance: the reviewer's community"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

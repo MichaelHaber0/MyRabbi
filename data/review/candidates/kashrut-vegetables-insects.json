@@ -1,0 +1,69 @@
+{
+  "candidate_id": "kashrut-vegetables-insects",
+  "topic": "kashrut",
+  "canonical_question": "What do the sources say about checking vegetables, fruit and grain products for insects?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 84:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e153c834ec99e167db21bdce0fa4f97d46396d93f56f597bd10f9dc3ec09fc44",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 84:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 84:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b02afbf6a63c6eba52b016323b63535510d3367c3da3408ab491caf26bf5ea15",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 84:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 84:8",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "fae13061d4c98d95ca4e15fb60f1727bc7bc9613441ebb294dee8eda9fb16749",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 84:8"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 2:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c29ec726b5bf8e04f071c03fbd5157f81dc4c3dd8b4ba308418a4cd5c6f66edf",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 2:1",
+      "version_title": "Yad Hachasakah, based on L. Mandelstamm,1851 German translation. Translated by DeepL",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "eaaa94b1f9b0a3893eea91a659b5e3716d0ea588f134a2941735fadfe69fb281",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 2:12",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b11f77a79779de8bdc5b78a3510ad20e0b0f869b697d596b6d72abc115d5fe16",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 2:12"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food and the type of insect",
+    "specify this circumstance: the season and the source of the food",
+    "specify this circumstance: the checking method the reviewer relies on"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

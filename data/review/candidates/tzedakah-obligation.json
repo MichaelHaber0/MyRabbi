@@ -1,0 +1,109 @@
+{
+  "candidate_id": "tzedakah-obligation",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about the obligation of tzedakah and who is obligated?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 247:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "11d9eb888689838306c111101378ceae2ddb05861bf7a0bfb2f7bd5c78ced283",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 247:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 247:1",
+      "version_title": "Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "be7c145f403ab141c31511490bb7b48a0732409722fa01d31a66cfd833760f93",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 247:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 247:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3ef8a7179b75b4aff3d7ccaf245f32cf8e721b3e948fe8b14bf40b227e98bf20",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 247:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 248:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5f968688f00205c99bcb9329dbac4da80aef94437a61233c623b0bc05d83db77",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 248:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 248:1",
+      "version_title": "Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "6fb4bb9ecceebdcf08f01a2980822b45aa086728d3ce35e405a88199069d10b1",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 248:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 248:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d543b3407a2c186a8c78b391d3932d82533a5af77234868f5efa29f86b32d66f",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 248:1"
+    },
+    {
+      "ref": "Mishneh Torah, Gifts to the Poor 7:1",
+      "version_title": "Gifts for the Poor, Trans. by Joseph B. Meszler, Williamsburg, Virginia, 2003",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "aa742c4d0f8aebe9d2394a7f5f9566aabbe9a953d7f788d544f010a6c11299cf",
+      "retrieval_query": "ref:Mishneh Torah, Gifts to the Poor 7:1"
+    },
+    {
+      "ref": "Mishneh Torah, Gifts to the Poor 7:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c9df91a3389a5d45bf917ef9d953a165378a66e97d8a193ef4ff16477dc2a152",
+      "retrieval_query": "ref:Mishneh Torah, Gifts to the Poor 7:1"
+    },
+    {
+      "ref": "Mishneh Torah, Gifts to the Poor 10:1",
+      "version_title": "Gifts for the Poor, Trans. by Joseph B. Meszler, Williamsburg, Virginia, 2003",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "7911e2d76fc5c43f8d5d68db3e185f0c8a817c3ca992bdd441f1e5d758a829db",
+      "retrieval_query": "ref:Mishneh Torah, Gifts to the Poor 10:1"
+    },
+    {
+      "ref": "Mishneh Torah, Gifts to the Poor 10:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5e639805182c4289c2f81cc6aee3f73a6c22ae1c4907d72e6dabcf370862620b",
+      "retrieval_query": "ref:Mishneh Torah, Gifts to the Poor 10:1"
+    },
+    {
+      "ref": "Kol Dodi Dofek, The Covenants of Sinai and Egypt 15",
+      "version_title": "Kol Dodi Dofek, Joseph B. Soloveitchik, translated by David Z. Gordon, 2006",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3885cb65016950b941cc02bdb73f02a9af65b978d52399cdef05dbc4a44ec3a3",
+      "retrieval_query": "tzedakah obligation charity"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: who is meant",
+    "specify this circumstance: the kind of recipient",
+    "specify this circumstance: the community's customs"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

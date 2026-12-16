@@ -1,0 +1,61 @@
+{
+  "candidate_id": "kashrut-tevilat-keilim",
+  "topic": "kashrut",
+  "canonical_question": "What is the immersion of newly acquired utensils and which utensils does it cover?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 120:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "039503445dc53a3b6e140bf941aa9fac98491ca06dc4c2250407e36293e15fda",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 120:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 120:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "619dd49d9258e317aa0e8a4f47690abe64f3eaa2dc3ffeb4d74219be11c025a9",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 120:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 120:2",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "60a82ec7b024739e704468e1f0e34255a35e74053192d6016afd3636e00ba67c",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 120:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 120:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4cc1dd28f3646e02885d3cc6046bb75c1691f19adb785b144a1915f586e6f69d",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 120:2"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 17:5",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "3199fee0ec08028bfa22a0af6c5749f8b63867927b2ab8f69fd5237d19bc6fdc",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 17:5"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the utensil and its material",
+    "specify this circumstance: the source of the utensil",
+    "specify this circumstance: the community's custom on the blessing"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,164 @@
+{
+  "candidate_id": "repentance-basics",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about repentance (teshuvah) and its components?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Repentance 2:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "873c6d08234d6c7b5d731a3123a55dc0b64554f969d3a34fdc6d6551d0d97251",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:1",
+      "version_title": "Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d4411f154c925580b9a67cc0a945257e9efc23cb01036565aa8782601c682567",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d999556fdf8356f89f18eaa784f90fa98273e0499c43cbb629239368b96cfcae",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "48061ed02235099129b76317fd49400698c720098d15b09d92b79709996693e9",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:1",
+      "version_title": "Yad-Hachazakah, edited by Elias Soloweyczik; London, 1863",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "3c136766c4e13898e985a561fbf71cebb02886be0e262d4450da8d496989ed15",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "9fccf728fbb71df775ffc540fdb6a405e5a37b3972f2c5846bdc5e8acaa8e336",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f78c0ed81c36561d17059db81882e39eb346ed2b2ac4d64d02a971e1610e3b72",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c0fff2ed83f4cca7eb58b247909259c5a6e17ddaba9c1a6667e26ecae38ebd42",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f33d0cf8dca6d62916eac9793c7e774b465f1badb10cbd0c25cc516291d980a1",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 2:9",
+      "version_title": "Yad-Hachazakah, edited by Elias Soloweyczik; London, 1863",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e0e8a04085d7faf7b76ae7c40318e44d6250846e0107389afe4e237a33ea1054",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 2:9"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 1:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "19caeb9126e33d2c121ca55b97b289b2f44b2518771ac41e9ae9553bc8016d56",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 1:1",
+      "version_title": "Mishnah Torah, Yod ha-hazakah, trans. by Simon Glazer, 1927",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f303b47a7d864d0b2197b0b9c1fdbd309ca5bd7b07d32e4f7b00ff3d0d5ffcca",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "9d8c779c7899fc98dbab14252cbb8539739fff6985eff780604e8cf020eb42b1",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 1:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c51c466f50d75c1d84fd365f51b920e7ef5f5cfd4e8164ef72f4d2f43af9bf77",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Repentance 1:1",
+      "version_title": "Yad-Hachazakah, edited by Elias Soloweyczik; London, 1863",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "1a076c5bebf6be1e7bc383fbfef905c63aae7f10b1c39d8728f655cf0393a5b9",
+      "retrieval_query": "ref:Mishneh Torah, Repentance 1:1"
+    },
+    {
+      "ref": "Sha'arei Kedusha, Part 2 8:25",
+      "version_title": "Gates of Holiness, translated by Rabbi Amiram Markel, 2013",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b0f5968da4ba5e779904e2c5bd7fc480ea4386a03576f69f819b943a9fe1517d",
+      "retrieval_query": "repentance teshuvah confession"
+    },
+    {
+      "ref": "Depths of Yonah 2:7:3",
+      "version_title": "The Depths of Yonah, Rabbi Chaim & Binyamin Jachter. Teaneck, NJ, 2018",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "083742af550641d71f3529a7cd51cf42ca1bf6f4d1e03089fd9617cedd5fb6a8",
+      "retrieval_query": "repentance teshuvah confession"
+    },
+    {
+      "ref": "Sforno on Leviticus 16:30:2",
+      "version_title": "Eliyahu Munk, HaChut Hameshulash",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "fcde951f7e8f57894c51f922305fd0ede5e3458c1b9bc3e2292b77f005b0278d",
+      "retrieval_query": "repentance teshuvah confession"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the aspect (confession, regret, forgiveness)",
+    "specify this circumstance: the person's context is not part of this question"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

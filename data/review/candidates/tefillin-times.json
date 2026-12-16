@@ -1,0 +1,101 @@
+{
+  "candidate_id": "tefillin-times",
+  "topic": "everyday-practice",
+  "canonical_question": "At what times of the day and week are tefillin worn?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 30:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7579a62e9e6fc046ef19289660d2daee3ce83612578b99ff9f80b491ef967228",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 30:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 30:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c02eca083878f38427603acf0243c79908b7920aa91bd5f00a1f192f67239f72",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 30:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 31:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3dcf7c6a9e6a9ead5c1d50883523593411eb7cec3481accee9c9e8a2c774b7f8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 31:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 31:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c0c2e508e5bbfa4bda3131f128665efcd9df871f60f3aca82e40f7d2fac14abe",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 31:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 37:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9de3f6800d17a83c8802879f1ec8c8583e2c0d38f301fd0a4cd521de8e531d04",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 37:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 37:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "737dbca39dff0d868e6f5c3fb3463ed73562f2785417e81718d630c218e85938",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 37:1"
+    },
+    {
+      "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7e748336f511e8fffb67e0dfac7840f11a714d0d3839d49b351107b2f01bd00a",
+      "retrieval_query": "ref:Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 4:13"
+    },
+    {
+      "ref": "English Explanation of Mishnah Berakhot 3:3:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "955252973adf9386252d53035f725734804cb0a578addb0b50040ce83588cc0b",
+      "retrieval_query": "tefillin time morning Shabbat"
+    },
+    {
+      "ref": "Ruth Rabbah 6:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "13377a9219710ea8ae7373fdc0d5d08a636493da5ab996bce93c9392a820825d",
+      "retrieval_query": "tefillin time morning Shabbat"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 604:2",
+      "version_title": "Hilkhot Yom ha-Kippurim, trans. by Jan M. Brahms. HUC, 1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "27e94c4088a1fdbc9c68b097e7c0556e52cb3104c8a3540580d1f5be745c2e32",
+      "retrieval_query": "tefillin time morning Shabbat"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the day (weekday, Shabbat, festival)",
+    "specify this circumstance: the time of day",
+    "specify this circumstance: the person"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

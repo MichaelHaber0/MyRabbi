@@ -1,0 +1,101 @@
+{
+  "candidate_id": "shabbat-havdalah-elements",
+  "topic": "shabbat",
+  "canonical_question": "What are the elements of Havdalah (wine, spices, candle) and what do the sources say about each?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 297:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "71e4c1217ce87af1b941fcea679537ca30051b60f09921d713d67737d46a8291",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 297:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 297:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b01620b39bee2a3c82f26efb1f40abe0f7bed2db61a6c1145654639356938f24",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 297:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 298:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "579a313d0ecd38bc4bc646ea4a7d6d59b92e5734a7f2a094c90a31c08931c476",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 298:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 298:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3cb810e05ca45575ae9d21bbde47c4ed8d3c18f19d6a2485da1c296fc45a967d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 298:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 296:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c2e7a4e67b5187fb0bab18d10a7266b544811779ef3b2630ae109b87823c30e8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 296:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 296:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "81960c54a0399b6fc0e18f84b16f9fafbb8988214e01c4923db8d8ea073c9f27",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 296:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 29:29",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7273ecf8b93a32d508f01b8c5d79e8390a51fe9bed3a1c56497737c4842edf55",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 29:29"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 29:24",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0edf417a71b045b92cc366dff237095a82e2e73b627dc64a40be312ae65a83cf",
+      "retrieval_query": "Havdalah spices candle wine"
+    },
+    {
+      "ref": "Mishnah Berakhot 8:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "53935e5f14650ac64be82a0afd36b4fafde3d74101e609e79a6988e995d8fc03",
+      "retrieval_query": "Havdalah spices candle wine"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 556:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4e6f840df39c401ed7f27625a885de4898c1b3646384094eb6362c878bb93b04",
+      "retrieval_query": "Havdalah spices candle wine"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which element",
+    "specify this circumstance: available substitutes",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

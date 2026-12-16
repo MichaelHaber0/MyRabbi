@@ -1,0 +1,213 @@
+{
+  "candidate_id": "blessings-wine",
+  "topic": "blessings",
+  "canonical_question": "Which blessing is said over wine or grape juice, and what do the sources say about its scope?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 174:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a07eaee996ef19df04b5d09a9d3f69b757c3d77f4815d645e974857c34ac3fce",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 174:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 202:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "08ded8a8368c80ce4babc5cf085a5c0d35536a5488cf31c2239426a32e27cc0b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 202:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 202:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "002498c1d1703d2e5554057730064a842f9ad5e938326ceab0174059fb0cf1ec",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 202:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 175:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "be47695fd76e150c91316ba61a306dfdcd33e36bb1c595169f1badc0ac787abf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 175:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 175:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f1481ae2046a95ea9fd039f02004c0cdc6544a325b4b7e2c6f2b7adce1757791",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 175:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "dab17e0d0de0bbcb26ed15cc1bb846cdd76e5a632eccbf02eca8e207da33f14b",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 8:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "8a35323102183d713afe2760a443a46c7996cdae3678ca77d515e9c66c80d399",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 8:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "90f62f033d9d1a011095f0fc2d14bf2e947f27927a679e4bf4bb1cbe812cb9a1",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b67100877652a630888124836ffc59270afcf5857d444eacf910949994e297c6",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "025d202e40e08d6acba32a7d1c050eadfc6343f0555214fc15b08783f064e281",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "6a751f4b490eda672a3caa3ad9facd88ca9750cd2bae7ffac19f2e074a362bd8",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "522a1657d86b594b5de51158dde8ce1bfdaf356d3903c8e31e8e802b7df70f91",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c22a694dae99c5d175706e2dae5d13fa6a7e28d005f93cbcce1f4a38553d7d1b",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "89317eec5fcc1923ecfcb7e7a31d3d76ef1fc74222f14c19cf9da295921e33a9",
+      "retrieval_query": "ref:Mishnah Berakhot 6:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ae5be2f9b883c3ee484251b5e75e467f266f793b942c0a3436f691cc2ffeefa6",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d9529969524e0d8ca2af8f8ec1657f195d7b52f093ae64e924c9104c118df887",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d3cb33b795aa88ee8fd5bb36ae9d2892343b9c201a7744bee9ee650ada1bbe27",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "a4a96c1319535a737892fb7a1bd7fe027f240d258bb49a393d47afa9556dacf1",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "bc4f7168468062b2af5dad1b662ee5e7349039b6947a718fe2ab23ee3771bfca",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "85a933b12ed9661cb03e80536d7668a6b112825025922e86791a94bb8454cb46",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "6799fcab130ab2bf08181c843bb6974c979c123b1666ffd1b7c0576241b22459",
+      "retrieval_query": "ref:Mishnah Berakhot 6:5"
+    },
+    {
+      "ref": "Bereshit Rabbah 29:2",
+      "version_title": "The Sefaria Midrash Rabbah, 2022",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5d28652e876d4716420ea324bb97468b7ad6525c517f3b32c9495bc28df13268",
+      "retrieval_query": "blessing over wine grape"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 272:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "56f396494b1baa4f91a6ff12e4a6aae6288918f396601e782fc24416551e8929",
+      "retrieval_query": "blessing over wine grape"
+    },
+    {
+      "ref": "Tze'enah Ure'enah, Noach 44",
+      "version_title": "A Critical Translation into English; Edited and translated by Morris M. Faierstein. De Gruyter, 2017",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "65a650a9ae9e0ce30f0ce7567ff3f9a53330d21300a96f472cb7954380c289fe",
+      "retrieval_query": "blessing over wine grape"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: wine versus grape juice versus other grape products",
+    "specify this circumstance: drunk on its own or at a bread meal",
+    "specify this circumstance: the kind of wine (cooked, mixed, diluted) and quantity"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

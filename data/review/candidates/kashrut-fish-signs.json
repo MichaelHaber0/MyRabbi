@@ -1,0 +1,101 @@
+{
+  "candidate_id": "kashrut-fish-signs",
+  "topic": "kashrut",
+  "canonical_question": "What are the identifying signs of kosher fish according to the sources?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 83:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ee6838753160253ef9695207e6a568fd5878c9b252bedeccafdb489428dedb9d",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 83:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 83:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0c2acf309979d697d5ca04d2fab80f097da73090a724faae7f5d81322ae1767b",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 83:1"
+    },
+    {
+      "ref": "Mishnah Niddah 6:9",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e4cc1e5b864e9e8e0f7dfe1ac09dca6c3efeaf1b6d977f12fc4882c484b8addc",
+      "retrieval_query": "ref:Mishnah Niddah 6:9"
+    },
+    {
+      "ref": "Mishnah Niddah 6:9",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "dc74ee0ad3ef9fdc1a6b5a2d780f620b2386f4845105498b9804b04b935b972c",
+      "retrieval_query": "ref:Mishnah Niddah 6:9"
+    },
+    {
+      "ref": "Mishnah Niddah 6:9",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "374aa619b343d8ef88ea50eeeb826658e5caf947cca68e2786310e9c1dd1af6e",
+      "retrieval_query": "ref:Mishnah Niddah 6:9"
+    },
+    {
+      "ref": "Mishnah Niddah 6:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3406aec62a83ebc10d76891b3cec358285aad672fcef35d82e162e1c4bdb5c8b",
+      "retrieval_query": "ref:Mishnah Niddah 6:9"
+    },
+    {
+      "ref": "Mishnah Niddah 6:9",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "16e4a1f314e137452a36b1784e3233ef3ca4598adc28a85fd1d20b61c710b851",
+      "retrieval_query": "ref:Mishnah Niddah 6:9"
+    },
+    {
+      "ref": "Tosefta Chullin 3:9",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "50b6057c704c6360776381d20ba4b6fa716531cf7b484e4c7628eb16905f242f",
+      "retrieval_query": "fish fins scales signs"
+    },
+    {
+      "ref": "Pirkei DeRabbi Eliezer 9:2",
+      "version_title": "Pirke de Rabbi Eliezer, trans. Rabbi Gerald Friedlander, London, 1916",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "888363157f36e46a2684e1238fb9668b4337429799f33318d74315433ca2c5d6",
+      "retrieval_query": "fish fins scales signs"
+    },
+    {
+      "ref": "Pirkei DeRabbi Eliezer 9:2",
+      "version_title": "Pirke de Rabbi Eliezer, trans. and annotated by Rabbi Gerald Friedlander, London, 1916",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d7d7e8126e06edc959b1530859b3f84f006044c5bbd002c028971352621d744d",
+      "retrieval_query": "fish fins scales signs"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the fish and how it is prepared",
+    "specify this circumstance: whether whole or processed",
+    "specify this circumstance: the supervision arrangement"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

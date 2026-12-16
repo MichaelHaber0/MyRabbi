@@ -1,0 +1,117 @@
+{
+  "candidate_id": "shabbat-eruv",
+  "topic": "shabbat",
+  "canonical_question": "What is an eruv and what sources discuss it?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2e8da7b0580a7ee8dde5408ef519e5f47256335727d64af5f373899c811d675b",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ffb02fbafd2e49e7d2920814950e2294368efcf74ef5f5be8f7c608d0f943fb1",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8021937ff69b538a5c8d5fae2735f081144e9985c683df5b6e9583da668bd279",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "98af89381541534f0e25b9873fa5ba6ea2159536663880e7a01560472ec4479b",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3bba1753627910fe0294b364b6029caa942bc6d00fe02a499cc51cca4ad94bc0",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bf4a4465c63315f44a461d19871362caba2951eee044bb6e149fd9ce3f31d759",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishnah Eruvin 1:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "33386ad9d073b4b2d69d27adb95c12dcd70cce8d34b59d372a2714912204c552",
+      "retrieval_query": "ref:Mishnah Eruvin 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Eruvin 1:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "89c91aa036b5d0de802eee6b97a37dba00f5c922de3a17aeb65adc87d6f58ab6",
+      "retrieval_query": "ref:Mishneh Torah, Eruvin 1:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 363:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "874424f1e6f9be5fcb60453d2979a49d574555bf68f0daf6d7c57ddf91ae652e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 363:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 363:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "db7e886f61031b4b3d0ea512101016718c01c8ddacb4be406ae2ce92217add03",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 363:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 366:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5c0725b8e9ce943dcf9a10ae3e1d56e3ad051d7e9562403eccba11810ad60f16",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 366:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 366:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "594e59693f4bd9913edd889d20fcbacf0bf793fce8bd8808b2b9fc986d6c2ddf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 366:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which kind of eruv (courtyards, boundaries, other)",
+    "specify this circumstance: the locality and its arrangement",
+    "specify this circumstance: the reviewer's own community"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,109 @@
+{
+  "candidate_id": "lost-object-signs",
+  "topic": "everyday-practice",
+  "canonical_question": "How do the sources describe identifying the owner of a lost object?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "0218eebd67832946d7f2af4b9c3aee4398c723143157dce7e1c35e4699bc6d3d",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "62fb3b1c8ee9f4d01b3abca2a753261f8929eed89f967c9e634db4ad3eb46760",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "ade93dbf19660ad1851e9ce6b06b2daed8a35555c66990bf85bb4edd3e4116d0",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b5604ec903d043036d40caabbd73b55a62f219e47e41ac6fb731811b2f0fb8ba",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b494436ca0eda3f505800dc7e38fbed753051b65bbb6019a7238e5ed24f6821c",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d99663cd046f632f55505b7b2f67e5810a2ac4f0283c32679ccb6caa968097d4",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:7",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "577e1502b31135f7a5809023ee48c2299bd94ff7b4382e177ea48a21907470b0",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:7"
+    },
+    {
+      "ref": "Shulchan Arukh, Choshen Mishpat 262:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "34c8d0a711446183be82962f4ffc8857d2a904c99d2228a7b6fc0d9cdfa8f817",
+      "retrieval_query": "ref:Shulchan Arukh, Choshen Mishpat 262:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Choshen Mishpat 262:1",
+      "version_title": "Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "af1d8bbf8bba4e790bb3daded1001d93ba3e6424af6344ff8f9f7454fd580532",
+      "retrieval_query": "ref:Shulchan Arukh, Choshen Mishpat 262:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Choshen Mishpat 267:1",
+      "version_title": "Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "1366753c468b39b6e93905702c7d4bac82caf1676ca2185e622270df1266b9b3",
+      "retrieval_query": "ref:Shulchan Arukh, Choshen Mishpat 267:1"
+    },
+    {
+      "ref": "Mishneh Torah, Robbery and Lost Property 15:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "80a21e630433996bffabe79cacbd21c84a1c6af331972d7b33d814f2da1171c7",
+      "retrieval_query": "ref:Mishneh Torah, Robbery and Lost Property 15:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the object and its signs",
+    "specify this circumstance: how the owner is identified",
+    "specify this circumstance: the time and place"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

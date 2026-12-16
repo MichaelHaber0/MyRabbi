@@ -1,0 +1,173 @@
+{
+  "candidate_id": "roshhashana-shofar",
+  "topic": "holidays",
+  "canonical_question": "What are the sources on the mitzvah of hearing the shofar on Rosh Hashanah?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1b7c39831ffd275a8b0532980f886401bb6e2d6409fd1e5493ac9e4578ad562a",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 1:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1af78cb9e1bcac88f8dc3912cd3ae2f827c092d792b66b594a894f046996f1ff",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 3:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b8449423c29b37fd1887dd25e62c9e03644a43cba5f94bdd75f49985ad09e4a6",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 3:1"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 3:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "57005e94909ee40ff9c19379cb6cb7b6a36aca2dabf2e22a577141b3717cedc6",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 3:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 588:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "6b525b0529011b7174172f8fefcbd04fc72900aea7d7426af94e40805a43664e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 588:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 588:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7670e7198293fb2dde5d7aab1be0f19db584fc1de2e5095ac5371a412b6c90ef",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 588:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 590:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0690cec28d3f290ef4c30dc4b66712b42c38c9776df3223ef39583ef45d1101e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 590:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 590:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "75fb81fa53ffc35e40fee1fcb05f7dea8d129c38a0afffcc37d954d3162ae206",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 590:1"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d9627571f09a8b217b77fd424e1d790141f37c14eb1c6b90937c6f95dcceb9a1",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "008a98afd5d6f345c1506f303f390bb15a172302566c5aebccc51ea957afe62d",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7fd9e327d46aca17b38b922f9fea8d534ce496e763d4c81dbb59869abe4daee9",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f5efc0ac727047bede09bf6fcdc3c20d3f4b8ed0413b563b182eac5cf1248ef0",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "c0adb17d9b79fe42ff2f6e61335581cba307ba38dd355a54a7692e7328721166",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "985f129d1b701d6e010cce049942f94b41bc0bc2b77d1e2345525b64d5f622ef",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c79448ac6f31f51adf54ad418a5dbfb3310837f114fd25e78e1c78e3f281d07f",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "00c7ffbc5a61a956865801b1658dd187356fd68b38208d79ba8c8d35c5c2cde0",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "Mishnah Rosh Hashanah 3:7",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "e9f3fbb3d2ae2c69387c5f4e670028fe612e2012d204d7de7954bff556605e02",
+      "retrieval_query": "ref:Mishnah Rosh Hashanah 3:7"
+    },
+    {
+      "ref": "English Explanation of Mishnah Rosh Hashanah 3:7:3",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "12a4494211a98747af65bc7e88605405342af7d2553ea6ad4220752d54670bcb",
+      "retrieval_query": "shofar Rosh Hashanah hearing"
+    },
+    {
+      "ref": "Minchat Chinukh 306:1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7c2393654105c56abcd1a6e3ceff4dc7c3ed6e7ef1da11fa0b0e2a7720dbc335",
+      "retrieval_query": "shofar Rosh Hashanah hearing"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the day (including Shabbat)",
+    "specify this circumstance: the person (adult, minor, woman)",
+    "specify this circumstance: the community's order of the blasts"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

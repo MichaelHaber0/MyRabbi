@@ -1,0 +1,181 @@
+{
+  "candidate_id": "kashrut-challah-separation",
+  "topic": "kashrut",
+  "canonical_question": "What is the separation of challah from dough and when does it apply?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 322:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "6a580dfc5daa7a32eab4f03fcd0f3cd13a37eb5e39ad48c9907bbf172a711605",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 322:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 322:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6145073088887f901a6ca92f787a7dba9db0cb11b22742a9d431cdcaff74085c",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 322:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 324:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7192f54b723301486ba7aff39b782e93186d75bc2e136c85a47f225c60370d83",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 324:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 328:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5f18d69b26f99359bccbfc35de4573c05d377cad367427c68efca88f6b151cad",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 328:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d08a4c3ddfe3758397ce97d3d7423fdea39dcd3a30bea04e94e4de80aa691255",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "4b3aef7e7b2b2bc3ca84d7b8dd359e8bcd1e18f651eaa9cd07c51a1d408a1b26",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "306afe105e9e5a6746d51d43b2d7cfe0fd9cb678b3ff6341e99b2570e49b6f15",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "3caba705cabdf9a7aebb7fe27c317324d3b3e17b98b5d95b5f825c97842ad2f5",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "507270d59bcd49769c056f3f1787333ed57ca22e837c9f6e4da297a3ce592926",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "49be49bc63d8d6fc5027b83ebb1af56cecd243b716f206a51d224970006a985a",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "6cf565131660ee46eb5c96dc2d806a5482d5f293ae899aff463471d54150ff98",
+      "retrieval_query": "ref:Mishnah Challah 1:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "1778621931b99ff2aa11586faf435d6eb638e0782e0fff9b6af7d1f4307b1695",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ad55efdcc8e1f8d01814df3e3d8305b0246907de090754885600602299e234a4",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0f6b5f886d15e6984c91ea8c7c5d166119a3561c5f760928f72699e451d0f6ef",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "7d5979a1b493dbb3072ba62115b6402c787e24b50e29595d6f70e9e60165d7b5",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0cadb3fdac1d8abcd13e87ceccff1aaff78cc06f2f2b35971f040c3911492a4d",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1889922d0e8590338108bfcd620dd26d01195149325cf19318445b46e04b690b",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 2:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e50d9b0ff410a6914280fcf4dc62d443ee27668e12551ca4f839b943ace3c39d",
+      "retrieval_query": "ref:Mishnah Challah 2:1"
+    },
+    {
+      "ref": "Mishnah Challah 4:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "25fa8e305bf449ce92e4d09876723c4759c2e69b1b2c1efe27eb71137b27c3f4",
+      "retrieval_query": "separation of challah dough"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 35:1",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "140e6ef30417e50c0f823169c264f1a604c10a7b1e7bd11a4650524c40bae772",
+      "retrieval_query": "separation of challah dough"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the quantity of flour and the kind of dough",
+    "specify this circumstance: the location (land of Israel or elsewhere)",
+    "specify this circumstance: the community's custom on the blessing"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,69 @@
+{
+  "candidate_id": "chanukah-blessings-timing",
+  "topic": "holidays",
+  "canonical_question": "What blessings are said at the Chanukah lighting and when are the lights lit?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 676:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5dcc087849ac063fbd8b4b7d29e5d42a5471fe952432558615e3f00beec11658",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 676:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 676:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "846944b59ce684cceaaca9e97289775cb9bbe41b20d094ac5bca323d5f4b6c01",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 676:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 672:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "6b52e3325d71c41e31a86ba7895ac3479fd581e08cdc3e54544c5ba46394ffa2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 672:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 672:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d9259778f6bf9f6223ec92c075a7e7232cd28dd1ec48305a4221875b9b1d2508",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 672:1"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 4:5",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "41f0bba3b79e3b5645cd4636f31c83345cfbdbcddc35674807887463a6b373ca",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 4:5"
+    },
+    {
+      "ref": "Ramban on Numbers 8:2:1",
+      "version_title": "Commentary on the Torah by Ramban (Nachmanides). Translated and annotated by Charles B. Chavel. New York, Shilo Pub. House, 1971-1976",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "42d106acf80245a5e934a74600ab471a90bf6e826cbcd90060f5661d206e31d6",
+      "retrieval_query": "Chanukah blessings time lighting"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the night (including the Shabbat evening)",
+    "specify this circumstance: the time of lighting and the location",
+    "specify this circumstance: the community's order of blessings"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

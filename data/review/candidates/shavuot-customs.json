@@ -1,0 +1,76 @@
+{
+  "candidate_id": "shavuot-customs",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about the customs of Shavuot?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 494:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "942502a4851a82c35d953da65b3f616d00f913fbb6eff1b827b69de198c0755e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 494:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 494:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4280e3865faa64ee9120d14aac08b9dad459e6a721d755b1e0d9207f238dc05e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 494:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 494:3",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5137e0aa15ce67586747cdbd307d0c652a618c07feb867c18868b55bc043e432",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 494:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 494:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "967bec834571c3f15ef66bffa41a2d110a0a633571fc6d18de16d6e34a944b7d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 494:3"
+    },
+    {
+      "ref": "Mishnah Berurah 493:14",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ea49917afc62dd8979062a65e5a2ba75f021c0b05f73e076041d3b7dbd50cf02",
+      "retrieval_query": "Shavuot customs"
+    },
+    {
+      "ref": "Ephod Bad on Pesach Haggadah, Magid, Four Questions 2:2",
+      "version_title": "Rabbi Mark Greenspan",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "083d8ab4d1859a5f0df20e5c4b1d71935bb6e7daaf075c2c2e0b41f5caed185d",
+      "retrieval_query": "Shavuot customs"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 3:7",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "be70ad6150c9afd8223a844a4d0c3477568444e7826cd5e2f95f00a44fd59dd3",
+      "retrieval_query": "Shavuot customs"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the custom in question",
+    "specify this circumstance: the community"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

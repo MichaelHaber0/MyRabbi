@@ -1,0 +1,141 @@
+{
+  "candidate_id": "blessings-after-snacks",
+  "topic": "blessings",
+  "canonical_question": "Which after-blessing is said after eating food that was not part of a bread meal?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 207:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "11656cd20c0e657dd69453de6bef69199f3c2d338483f59a3daf1375dfe6e8c8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 207:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 208:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "711968d976ba1dc143a878958aff035362d04657f13e02518d6dc44d7b8e65b9",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 208:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 208:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "a511d3732523c7c68e60c48eb0667ed9b444813e340485d244a5a29c9d3f17f3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 208:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 210:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "93f46d107485be923d6827ec02798fbf63e23394010d33981b58f2114d4e3f0b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 210:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 210:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5c302cc5222665af6972f8b148dbc7b750a30f106d4efc8200695a57d648984f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 210:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e45a860300075b1f16e2664309cdfaa36bd3a5e126e2032d98123e4822909dec",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "890ef610a5ff80cfe26dcb7076494e898a7efcb2f4bed9df89d80778382a402d",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4f708b1c60f94b34d77cc4fe3fd8cab4987e313da5b0a958bd43f4465f9a2486",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "34b8a353a51e4ed4c04ba16c932a7ebbd8b42c118f2a0a470b50e13489fbaf4f",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "63936f3b71f3b0b864af7c0b1fb113f183a9036242ab5c7c33cab3d437a1bfc7",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "0f32cd5979149c940c823d37e4594e2a892ce74d1d615adcac52279fc44e842e",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishnah Berakhot 6:8",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b305d8e874be7a90b132b8e67e59ef7170f2e333eea0ece90609b60bb66bf38b",
+      "retrieval_query": "ref:Mishnah Berakhot 6:8"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "dab17e0d0de0bbcb26ed15cc1bb846cdd76e5a632eccbf02eca8e207da33f14b",
+      "retrieval_query": "blessing after eating fruit"
+    },
+    {
+      "ref": "Pesach Haggadah, Karpas 2",
+      "version_title": "Sefaria Edition",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6b8939029c92f19ebe047b02a7767b479b9639552d4dbbaa728b186d0febed4f",
+      "retrieval_query": "blessing after eating fruit"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 8:3",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "cd81d6ac86262e03e32e96703b073b7870194c0156266b8582b9e690921c5c69",
+      "retrieval_query": "blessing after eating fruit"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food eaten and the quantity",
+    "specify this circumstance: the time elapsed since eating",
+    "specify this circumstance: the community's wording of the blessing"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

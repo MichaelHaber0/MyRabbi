@@ -1,0 +1,181 @@
+{
+  "candidate_id": "lost-object-return",
+  "topic": "everyday-practice",
+  "canonical_question": "What are the obligations when a lost object is found?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f6ace37d279aa5b760d3c998cc5d352f77e15b8eda1b4044edbda6cbc43e8814",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "352583aabf151d2813416069f3aa449192db12e3b1fee4759993b6294e52142f",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "41c006547d903c3924a5dea015ba19fa491974f40ef362f1db09b9f3650b3343",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f24f222ee1c27d4acdb6830e1b99b803552859649b1b6bdfcbf0e3f5bc75ee80",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "40750e287006fa3e84b338ca5dff75834e35efbae8864209a75c38d99d6b8706",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "68f500acd2ca4e619ecc4fad9966dbbf2ac8d0694c6900ad7d5c8a891d63249e",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "31386cc92ffc7c06aed59998908b5ceee991d0bd898bde0a1d7f05c928515973",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:1"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "89cbd3b570c1a53f722044cc365cb77996145dab513e2ee7c1c00441161e5f95",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5a8a3dd40ec84298d6e36bb0056e009bc798a37ca0862d0b09429e108723b427",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "eebbd15912d1861134451a53a8406a125a256323a3648a1f4a28b9fe5a8106cc",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b7cac0d404395359cd8f7b362bfaae108eb5c71b44bfeda6d57e8d1dbfd602cc",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "26b2cf47c669f0b9889f1d2642ad537f38d1652b07f204479c7c61c5d72203e0",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d66ed786dcee1387199cbe1c428dfca795d902578c8b7dcd81683beda1c6aa1b",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Mishnah Bava Metzia 2:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "9ee1c6f42f61ef86b5fc648597945c6e3c4dcb8a92263eb71598b392389a22fd",
+      "retrieval_query": "ref:Mishnah Bava Metzia 2:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Choshen Mishpat 259:1",
+      "version_title": "Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e61cef8a4f7e5445ae5cbcc56c44312a425fe609509af11b7c067838ea2a6756",
+      "retrieval_query": "ref:Shulchan Arukh, Choshen Mishpat 259:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Choshen Mishpat 260:1",
+      "version_title": "Shulhan Arukh, Hoshen ha-Mishpat, Lemberg, 1898",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b1732540dcef30c959451373ecbd3fea85dbf353111948a19243c22f3c241c0d",
+      "retrieval_query": "ref:Shulchan Arukh, Choshen Mishpat 260:1"
+    },
+    {
+      "ref": "Mishneh Torah, Robbery and Lost Property 11:12",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0a417beee0d91b6d811fcdb79a6428f896c0d7e5a852393b5746d3a853446f4d",
+      "retrieval_query": "ref:Mishneh Torah, Robbery and Lost Property 11:12"
+    },
+    {
+      "ref": "English Explanation of Mishnah Bava Metzia 2:8:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "9f28cbe6825b19e1dfdd1ddd0f69435f213eb7e5bb362b4c9954647522b58f0c",
+      "retrieval_query": "lost object return finder"
+    },
+    {
+      "ref": "English Explanation of Mishnah Bava Metzia 2:8:2",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f9fe451540156c15289f7492c780404b337157c85895a418c42a27bc1525bbb5",
+      "retrieval_query": "lost object return finder"
+    },
+    {
+      "ref": "English Explanation of Mishnah Gittin 5:3:3",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "7840818528477a6b827838edd321107054fe0753530edc8e6570684b213af32f",
+      "retrieval_query": "lost object return finder"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the object and its value",
+    "specify this circumstance: the place found",
+    "specify this circumstance: whether signs of ownership are present"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,93 @@
+{
+  "candidate_id": "tzitzit-blessing",
+  "topic": "everyday-practice",
+  "canonical_question": "What blessing and practice accompany putting on tzitzit?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 8:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "17fe7aac5e8f93a5b79c43da42b79dffd5fbf2d0a97488f7fc362ffc45328ed6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 8:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 8:5",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d154bccfa9fa1d6c66a12ff08894933e042b0537d3f823203b55887310eedbc5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 8:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 19:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4652a938435438cece2ff19e2ae0cedf9bf9fc2aad37821645842eedf10bf7f5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 19:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 19:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e41efeb50eba7bd569689c90192c09378f32cd5160324e142d964b2d28d47c59",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 19:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 18:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "932181c13b27b35cd34eb6ea1313ebfe8b96a8253d35f3e7286b91ec6b1f14f7",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 18:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 18:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "96357e1d0b5399c657a4f5e76ed80dfd33238843d89e79ec2e3ef9491b5401f9",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 18:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 53:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c8627c91bc9a0e6d97dc3c5afa409b3d322f983cd5d759917b3f8322b52442a4",
+      "retrieval_query": "blessing tzitzit putting on"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 14:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f57237139e22e95e31b0692aff68a4ff0b0ac44bb2e15591c8a55f4671215b2b",
+      "retrieval_query": "blessing tzitzit putting on"
+    },
+    {
+      "ref": "Arukh HaShulchan, Orach Chaim 25:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "92be2b04dd23410a4606b562944ef97306261ee76cf96c0e306992b67ce7978d",
+      "retrieval_query": "blessing tzitzit putting on"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the garment (large or small)",
+    "specify this circumstance: the time of day",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

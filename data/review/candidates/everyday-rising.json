@@ -42,9 +42,10 @@
     "which communities / traditions / authorities it applies to",
     "required and excluded circumstances, and exceptions",
     "which sources support it (select or replace the retrieved evidence)",
-    "whether the matter is disputed (then it must not be a single definitive answer)"
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which aspect of the start of the day is meant"
   ],
   "proposed_answer": null,
   "status": "UNAPPROVED-CANDIDATE",
-  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
 }

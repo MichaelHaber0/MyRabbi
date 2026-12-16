@@ -67,6 +67,11 @@ holidays, kashrut and everyday practice. Each lists *suggested* sources found by
 **The suggestions may be irrelevant or wrong; you choose, or replace, the sources.** No candidate
 contains an answer. Please feel free to reject any question as badly framed.
 
+`data/review/CANDIDATE_INDEX.md` lists every candidate by priority tier (P1 first), and
+`data/review/candidate_meta.json` holds, for each, the missing circumstances, the areas of possible
+difference (as questions), unranked names of works to consult and a checklist. The tiers and these
+notes are an engineer's opinion and UNVERIFIED; ignore any of them you disagree with.
+
 ### Writing an answer (`answer.json`)
 
 The `template` command produces a file with these parts:

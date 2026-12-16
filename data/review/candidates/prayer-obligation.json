@@ -114,9 +114,12 @@
     "which communities / traditions / authorities it applies to",
     "required and excluded circumstances, and exceptions",
     "which sources support it (select or replace the retrieved evidence)",
-    "whether the matter is disputed (then it must not be a single definitive answer)"
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which prayers (morning, afternoon, evening) the answer covers",
+    "specify this circumstance: who is meant (adult men, women, minors)",
+    "specify this circumstance: whether prayer with a congregation is being asked about"
   ],
   "proposed_answer": null,
   "status": "UNAPPROVED-CANDIDATE",
-  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
 }

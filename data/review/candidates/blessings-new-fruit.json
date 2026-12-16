@@ -1,0 +1,69 @@
+{
+  "candidate_id": "blessings-new-fruit",
+  "topic": "blessings",
+  "canonical_question": "When is the blessing Shehecheyanu said on a fruit eaten for the first time in a season?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 225:3",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e0fdc971ec44500d7da7f6673e044636bee3ebe04d023368df5cbceb10f5fa2f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 225:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 225:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b95febe8814d00b940f0ab4f3e7963c36239fd935e5ef212bef9f7e4be67c2d3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 225:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 225:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "259e502ce4dc67e42d1ac78021be4d0e43a89e6ddd34f8b8861a955e5fabc05d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 225:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 225:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1ff73b39dfe914aa9e88fbb9b6cc994ff45cca05ae5ec2ebf77d30b74ad5069f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 225:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 10:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c01ff32b3ebfa10490c6cde41bf2ea7405c93bcea2df1dbdbbdadd23e512138f",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 10:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 10:2",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "6c52f9cb5f04700699c97d6d72caf3436a63f0c0b53b2c3db5502ceb8081fa3e",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 10:2"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of fruit and whether it is new for the season",
+    "specify this circumstance: whether the fruit is fresh or preserved",
+    "specify this circumstance: whether a blessing was already said that season"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

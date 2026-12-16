@@ -1,0 +1,76 @@
+{
+  "candidate_id": "mourning-kaddish",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about the mourner's Kaddish and how long it is recited?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 376:4",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "563a0bb5293792fa9715cf827dccb2de379c50f6a8ef558a6747045b9b6e35c6",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 376:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 376:4",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ed842b7ab1c406bf6b7cb8f469de564108ac27f4363c078bb31558a99db41d56",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 376:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 132:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c984a9e287620b32c9efb1827f0358222092495a46e17d1407c5d52376c2aa56",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 132:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 132:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "57c50c4b8345fb751eea418db2046e95df6292ec6dd037a306e626d7fb4752ab",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 132:2"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 26:17",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c9564f8e3c5934ce44f00e84b892440c4f8f35965bf4c5f7ffd2f4b045a5acb0",
+      "retrieval_query": "mourner Kaddish"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 26:14",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b7301bdfb363ea4fa65c09fa25c29e144ef8b874f917e489679aa09e77d7ac01",
+      "retrieval_query": "mourner Kaddish"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 26:16",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f0dd61b3e9a9cf1337e713cb5e28967816a53e4689d1f205722715d1c918dcdc",
+      "retrieval_query": "mourner Kaddish"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the community's custom",
+    "specify this circumstance: the period of recitation"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

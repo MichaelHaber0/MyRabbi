@@ -1,0 +1,53 @@
+{
+  "candidate_id": "mezuzah-affixing",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about the blessing and the manner of affixing a mezuzah?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 289:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "2dbdaf51ea4f4f6892c0938793906e550620de7a2a34ca41f03f3c20892532c1",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 289:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 289:2",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "81fa66098fe8dbf6e983515053f2011b8ef8d493098e5feb1fd7bc5f28b1d8c5",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 289:2"
+    },
+    {
+      "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 5:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8865ebd64a7243c83655bedf711124ad33c0675a7ef4cccb64f3cebc50deddbd",
+      "retrieval_query": "ref:Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 5:4"
+    },
+    {
+      "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 5:4",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bc863e8210ce6799df0032876c99c52e46b0ae80f87df70217889ede01bf168e",
+      "retrieval_query": "ref:Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 5:4"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the doorway and the position",
+    "specify this circumstance: the community's custom on angle and direction",
+    "specify this circumstance: the blessing"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

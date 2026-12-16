@@ -1,0 +1,117 @@
+{
+  "candidate_id": "tzitzit-obligation",
+  "topic": "everyday-practice",
+  "canonical_question": "Which garments require tzitzit, and what do the sources say about the obligation?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 9:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4917f3e9cd45e4a9990af99e42d103cdee39e71f1e1dbfbe814cb9d704b05320",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 9:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 9:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "396f78075e5dcba8667ee59e72eb0a749ae70f4ba844859a568d5a4cfc66cd1b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 9:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 10:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "dd5bbce1f7049e4e8b7c63ca8850ea4d158f6ec40c91fb0737af7a0b55cc7f83",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 10:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 17:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "2e0a7315cebf761ca4eff9380010bafd0f4e04369e5d356c1e8d194abad0ad80",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 17:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 17:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "13b73d5a7f00305d2c817192ec67e6399afadfd2630f634c7e09e4ee953a8d9a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 17:1"
+    },
+    {
+      "ref": "Mishneh Torah, Fringes 3:1",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "35e51e32d0a30dde486faa81dabb5fd5a6794f2db389ff06d36490f4817cd997",
+      "retrieval_query": "ref:Mishneh Torah, Fringes 3:1"
+    },
+    {
+      "ref": "Mishneh Torah, Fringes 3:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "5afeef1179a942c6f94a28b4a29afc1b9ee8cbf36ebddeedcb0a63b950e30a90",
+      "retrieval_query": "ref:Mishneh Torah, Fringes 3:1"
+    },
+    {
+      "ref": "Mishnah Menachot 4:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "dfe40947035c016a59f7b5aff8dec6dee90c108ddd91849c4041f368fd6fa533",
+      "retrieval_query": "ref:Mishnah Menachot 4:1"
+    },
+    {
+      "ref": "Mishnah Menachot 4:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "43d0ca8b9051b14684d50b86242fa4ca52e96153c3eb0be8b35ebf98c2db5c37",
+      "retrieval_query": "ref:Mishnah Menachot 4:1"
+    },
+    {
+      "ref": "Mishnah Menachot 4:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "444742131f831faad34b32b53e47ebdccd9303392680ce6a93596e906f425bc2",
+      "retrieval_query": "ref:Mishnah Menachot 4:1"
+    },
+    {
+      "ref": "Mishnah Menachot 4:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3ac5880985020e083c528d737f119a2da80ce006da2b780a5a34ad641a966280",
+      "retrieval_query": "ref:Mishnah Menachot 4:1"
+    },
+    {
+      "ref": "Mishnah Menachot 4:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "85da293ea087fbf8ad5e85bb0106ca0448a13cadd67c0cc06caaad42d4d904df",
+      "retrieval_query": "ref:Mishnah Menachot 4:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the garment",
+    "specify this circumstance: the person",
+    "specify this circumstance: the time of day"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,101 @@
+{
+  "candidate_id": "mourning-comforting",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about comforting mourners and visiting a house of mourning?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 376:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0d890a3a2c75d216399acca27ff6ad0293e6efddfe8718f95b4c6ffb3ea80915",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 376:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 376:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "52be79798cfc307c047c2d0476e543fa34f8a1081295b1361648448db6325198",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 376:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 393:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3f730ab365b5c6ec953d60da4cf17fd1381b290408c326e0450e5125f61f89c1",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 393:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 393:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5bb7097d428e096cc41cfc4d9f076a7d48fa374cbc68829d7116cf1ec7fc2254",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 393:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 395:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "56979b5a4cef159158999cf6ea31eb4eba9b935342629d4e4017b35715913515",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 395:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 395:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3d38fe95b9e8b71baa25589c9025499853541a45f616eba44712c2dff2a612fe",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 395:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 394:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a1d4dd62fc2f5e05124bd4249fcd9247684d1df64ebcce18e4a29cf315b5e116",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 394:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 394:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "164b7b693ce79d608cd6bac19649c24933c5f4de3f1c48df7a652151ef0f548d",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 394:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 287:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4b34eec434539e82f8b85fb0668f113a746d10102c791ab06501d9d7502c2437",
+      "retrieval_query": "comforting mourners visit"
+    },
+    {
+      "ref": "Rabbeinu Bahya, Vayikra 10:12:1",
+      "version_title": "Torah Commentary by Rabbi Bachya ben Asher, trans. Eliyahu Munk, 1998.",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "02f44427ff5d64dc85f2ea9032f826c92da70d79037e334fc685324954f3eab2",
+      "retrieval_query": "comforting mourners visit"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the visit and its timing",
+    "specify this circumstance: the community's custom",
+    "specify this circumstance: the practice of speaking"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

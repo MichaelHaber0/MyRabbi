@@ -1,0 +1,85 @@
+{
+  "candidate_id": "prayer-head-covering",
+  "topic": "prayer",
+  "canonical_question": "What do the sources say about covering the head during prayer and Torah study?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 91:3",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "30a153d321451f48e38e68b39a1d19b2654a833d2453912145357c47060bafb7",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 91:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 91:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "a68beef54548bc2b49a80ecebcd9174e566db14e50cea1531e640a3d52e9118c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 91:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 91:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b31ccf0657f99ca93b2c5584b901b1694e993e6110669ea1d5b480aeb4fd98cc",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 91:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 91:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "22be2e1383c6cbf3926dcf0d8614bf975ad17f3d9be5d173158f23d719a53c07",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 91:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 2:6",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7fd3c953bc971a706196f13b1a24955246d6a0bfb27f7af4ea0cfb25c42f5ca6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 2:6"
+    },
+    {
+      "ref": "Arukh HaShulchan, Orach Chaim 91:6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "151e83690f4a8750165c6c2b031ecbe8a693598c8e825387a3746a5dd19e8abb",
+      "retrieval_query": "covering head prayer"
+    },
+    {
+      "ref": "Idra Zuta 104",
+      "version_title": "Idra Zuta, The Small Gathering, trans. Michal Ricardo",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "23bb26925155362224292df10ed5ba76195901b14c3e49abce215c70464fcf05",
+      "retrieval_query": "covering head prayer"
+    },
+    {
+      "ref": "Mishnah Berurah 8:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8b815fd08388af5cd4fb38ef318a505e21806e9600c1a8fe87304dca1a11528a",
+      "retrieval_query": "covering head prayer"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the setting (prayer, study, meals, daily life)",
+    "specify this circumstance: the person asking",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

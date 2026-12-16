@@ -1,0 +1,141 @@
+{
+  "candidate_id": "brit-milah-timing",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about the timing of circumcision on the eighth day (this question does not cover health circumstances)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 262:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0d6430c1fe89dda3c3ac63fd47216fe983fc12b9f95ad13ebcee6029505561f5",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 262:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 266:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9425227e173cfc45d60f8dceda3346a454352543d827f9d136fa898e06ad5761",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 266:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 266:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c6fdf7fb408209594b1b0234afb74a09af34cc5bd1f732c951ab763b67a07514",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 266:1"
+    },
+    {
+      "ref": "Mishneh Torah, Circumcision 1:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "7d2060bbcb1441f3d05b272ef3957024043aab3e2006d2f0cc753e36ad1f0667",
+      "retrieval_query": "ref:Mishneh Torah, Circumcision 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "95b1f285ea5844eea9a87b08ae8eed89e1374cc345478dc6bff9d92c314784b4",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2fd482a0100721f25dab8bda31910c893ab4c1270dd64b1b904a11c2771db699",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "e6b1110927099fcc7af316c289c2a77001bb5ba8a827ff51364aa90fa210001c",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0ac61ccb4dc396930426d515503bda116c7b9a09838b1c26c5b6168f0e01afdd",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "d4c7df41632482dadfe8ded0ce2ae0706d78bf22df20f95a88803776a70f92c9",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "ff386bc298ef511468ef11a9bc109a731df220bf67efd51a9866367100539762",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f3f6fc7171848918448be51e11925aa8ad72fd52094e93eb119e01cc8ba91a8c",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Mishnah Shabbat 19:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4c25164e6f3b92582f81050e9be9a371773699f7846bfba7438c99a40f46f4bf",
+      "retrieval_query": "ref:Mishnah Shabbat 19:5"
+    },
+    {
+      "ref": "Daf Shevui to Megillah 17b:14",
+      "version_title": "Daf Shevui",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "99b21a5a032cf31284f011e64963a6e5e45caeeb2500f166aed8751e2f2d526e",
+      "retrieval_query": "circumcision eighth day"
+    },
+    {
+      "ref": "English Explanation of Mishnah Shabbat 19:5:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "0f6a5f8094031b9726e637b02c40dc02091f5bd92715f6d17809cb71b45a8483",
+      "retrieval_query": "circumcision eighth day"
+    },
+    {
+      "ref": "English Explanation of Mishnah Shabbat 19:5:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ddaeb3508e6e83716b00743d71298e898c7cf8511fb9df4138e4eecf132d39e5",
+      "retrieval_query": "circumcision eighth day"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the day and its conditions",
+    "specify this circumstance: the community's customs",
+    "specify this circumstance: health circumstances are excluded: those require a rabbi directly"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

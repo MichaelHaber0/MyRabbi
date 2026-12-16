@@ -1,0 +1,141 @@
+{
+  "candidate_id": "pesach-chametz-prohibition",
+  "topic": "holidays",
+  "canonical_question": "What is the prohibition of chametz on Passover and which grains are included?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ae97512f2777a85d146c20987f81963cf6776e7e2908c2457acc17311c73bb81",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 1:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f6cbfbcdf4f7b7f385e81a3e108e0444276733fac926b7994268be62854681a9",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 5:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "78af4a35d9777b3b333a7d1828a3a69e4c81449bf452766794afde524dd00f41",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 5:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 5:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "aeec56a3a5d09cdcc526087e9b9f5b45a6018d0df365721dab4fc319e8d7f94a",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 5:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 453:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "87e744fec6454276b7d187e663c451b251e60dcbb9b40878c4e129feb0cd510c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 453:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 453:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d5a924f6800130894ba35d1ebc14e971bd59a304616d396bd95875367d9c7f9b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 453:1"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "0f5105adbbb1e8526f3332226089eb9108be9a33cc70bc2de90c54b0c4446f91",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b87f7532de6accf44001e625210d026f3e1f51e181514d8629425483ff2c386a",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "33798cc286da9d82db7d0047cebb24a5142f0b149a5edc8a2dd6cd292f96dc64",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "caf5bcca2322106c77553f43514606d81d1b8a947fd0e228a8ddcdc380d056d3",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "940c9aa1eb311d5e0531fbbdbb3a171efcba10d8dad5cd6a08bc6f7e4f3a161b",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3a74044118f727392eb76fafddf0535e439e13ffa19deef64ad61c0ae4d664d0",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f16322790679bc04de9a147646e260ca4b513a498428b3efcf84af275d45e9d9",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "3c8e6174ffd1c1879e6de6e91277bf254852c137b4e92b25d213965a0cebac01",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    },
+    {
+      "ref": "Mishnah Pesachim 2:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "58cb66329c6fdea12afa187b66d1358b77e94dab575013d703afa467c2380c5e",
+      "retrieval_query": "ref:Mishnah Pesachim 2:5"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food and grain involved",
+    "specify this circumstance: whether eating, owning or deriving benefit is meant",
+    "specify this circumstance: the community's custom on borderline foods"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

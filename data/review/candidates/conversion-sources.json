@@ -1,0 +1,76 @@
+{
+  "candidate_id": "conversion-sources",
+  "topic": "everyday-practice",
+  "canonical_question": "Which traditional sources discuss the process of conversion to Judaism (this question is about the sources only and does not concern any individual)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 268:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "bbed0455c1bd835a541f1972f21fc9dfc10d3399bf88d507246d50f8dee194ce",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 268:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 268:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d823d0a74e7c4771d03e3244f2f19530d0d103aa8e74c2d0b87a6fa85b847222",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 268:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Intercourse 13:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "84cb307ffd76aa535b82bad54f34f59e318c946beb6b16d4aa4c557e8d5421a1",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Intercourse 13:1"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Intercourse 14:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5030213f076acdc1d3aee5fa2b013e005dc160d6d162a66138276a757431e5b4",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Intercourse 14:1"
+    },
+    {
+      "ref": "Yevamot 47a:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "eb2e6b859e79be1d09484d54523cc8dbcf4246e0de9de3e6ad0313f5a33f36ba",
+      "retrieval_query": "ref:Yevamot 47a:1"
+    },
+    {
+      "ref": "Yevamot 47a:1",
+      "version_title": "Talmud Bavli. German trans. by Lazarus Goldschmidt, 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "befdd72f2169d0920ddb19c48c1bd360b64ca3421a849bdba5a089796bfebede",
+      "retrieval_query": "ref:Yevamot 47a:1"
+    },
+    {
+      "ref": "Akeidat Yitzchak 99:1:4",
+      "version_title": "Akeydat Yitzchak by Eliyahu Munk",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "cd13c693391c7887675dfe4072f06042849b09918529ac1f4f1a3f903613ca18",
+      "retrieval_query": "conversion to Judaism sources"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the aspect (acceptance, circumcision, immersion, court)",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

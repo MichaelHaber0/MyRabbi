@@ -1,0 +1,61 @@
+{
+  "candidate_id": "pesach-sale-of-chametz",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about selling or transferring ownership of chametz before Passover?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 448:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "42003ca87c1f49c6617e49785b9fc4c8f985da7bd899f0bb3cd4c623344c87a5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 448:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 448:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "32beeeb7aecb2ccf3b835bc4d8c004323d429b5de1cb093d2b88fedc56dfdf7b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 448:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 443:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "81f28cfa5f96ccd76e3a376aa643d1d967dc8a19cb08c1ab28d47567110ae0e8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 443:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 443:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "da8a630c58ef722ecda8494900f8da7be5d5f768159c90198f38737854262b6c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 443:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 4:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d792e986c2512b7616962ee9a93397e5a2456b215cafc75f7ee3c92a7c971cd7",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 4:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the chametz and who owns it",
+    "specify this circumstance: the arrangement for the sale",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

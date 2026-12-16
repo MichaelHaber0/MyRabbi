@@ -1,0 +1,69 @@
+{
+  "candidate_id": "kashrut-kashering",
+  "topic": "kashrut",
+  "canonical_question": "What are the source principles for purging and kashering utensils?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 451:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "911fe0781dfc212496698de0005cfc543d51c9fef212645cb09b5f37c02f62ca",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 451:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 121:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b9cfd14482ae996d881827fa15ef266fc9fe76c696f9eaba2408b0164d894328",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 121:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 121:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "300d0a6969c2a9757dbee62dbc28ff7458d004bad6eea371423dd496cf6bdad5",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 121:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 121:2",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e2a87ede3a7aefcab6f8a413b9c4f90398a43d53d2352b3594543518e3e07ab7",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 121:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 121:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "912d92904f72e2a90b2d36b48ca691236c37e43f98f535bc900115218b9687e5",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 121:2"
+    },
+    {
+      "ref": "Mishneh Torah, Forbidden Foods 17:4",
+      "version_title": "Jad Haghasakkah, trans. by L. Mandelstamm. St. Petersburg, 1851. Corrected and edited by Igor Itkin - German [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "b15b068fbe9c2d3e4b8289858ddee5a0f31240bd892b3515e241dd4be06046e5",
+      "retrieval_query": "ref:Mishneh Torah, Forbidden Foods 17:4"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the utensil and its material",
+    "specify this circumstance: how it was used",
+    "specify this circumstance: the reviewer's tradition on methods"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

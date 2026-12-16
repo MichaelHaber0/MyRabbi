@@ -1,0 +1,69 @@
+{
+  "candidate_id": "three-weeks-customs",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about customs of the Three Weeks (music, haircuts, new clothing)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "4cadc82e7b7729a57a5259649d3bc864642da16f547b21d630a447547b186289",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1c194401434c42f70e964e8bfb4f3fbddcf863aa0e1c841260c0016163e554bf",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:3",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c0a6775f9fd91a4c0ef72d2d82c03c581e19711c7c2588eb06dd2c0d0c4dd142",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 551:3",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3b1eb39ea05f94461ffa3727f7c703d56cb62c9efef738a3a5bfe00e0b6ad4a5",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 551:3"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 549:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5d31cc09824cff27761b2051d1c4e0d62daefcdc777d9d2574a73944de61bd24",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 549:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 549:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "396cb55903b8f6caa21cbeb8f0fd230ce49da79c52be8f318d2950540dbd6483",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 549:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the activity in question",
+    "specify this circumstance: the community's customs and dates",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

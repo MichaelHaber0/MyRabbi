@@ -1,0 +1,101 @@
+{
+  "candidate_id": "shabbat-havdalah",
+  "topic": "shabbat",
+  "canonical_question": "What is Havdalah and when is it recited?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 296:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c2e7a4e67b5187fb0bab18d10a7266b544811779ef3b2630ae109b87823c30e8",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 296:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 296:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "81960c54a0399b6fc0e18f84b16f9fafbb8988214e01c4923db8d8ea073c9f27",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 296:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 299:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5168638c170764a0a7e5dd27752ef28aac89d40f6d07696982f612d5663f2974",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 299:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 299:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "6d866fa8bf5c15b9461c4d52990e8508182c7ede9a5e8077aa4bebe3514b44ce",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 299:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 294:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f5e7bea85385ff4e38150d3a8f655a84fd1f728266f9391601400d4bc397411f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 294:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 294:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "2d2c17aad8f3896c2265a0665950ea8f7028a6f2c338c80aa382c73a37365f67",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 294:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 29:29",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7273ecf8b93a32d508f01b8c5d79e8390a51fe9bed3a1c56497737c4842edf55",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 29:29"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 96:14",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "f5f4d301407fce558d84faf05c5a67a350986a870ff562d5c1bcba22f2f237f4",
+      "retrieval_query": "Havdalah recited"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 299:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b8481e19d00b43d4894c54b541c71f7a164ebd5a9487102599dd3ec6c97df02e",
+      "retrieval_query": "Havdalah recited"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 96:15",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d1172880d09743c883f9bf102128100a61f438c88eaf207554009a8247c47637",
+      "retrieval_query": "Havdalah recited"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the time (end of Shabbat or festival)",
+    "specify this circumstance: who recites",
+    "specify this circumstance: the community's practice"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

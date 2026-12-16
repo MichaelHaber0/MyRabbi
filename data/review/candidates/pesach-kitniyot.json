@@ -1,0 +1,53 @@
+{
+  "candidate_id": "pesach-kitniyot",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about legumes and similar foods (kitniyot) on Passover?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 453:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "87e744fec6454276b7d187e663c451b251e60dcbb9b40878c4e129feb0cd510c",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 453:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 453:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d5a924f6800130894ba35d1ebc14e971bd59a304616d396bd95875367d9c7f9b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 453:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 5:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "78af4a35d9777b3b333a7d1828a3a69e4c81449bf452766794afde524dd00f41",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 5:1"
+    },
+    {
+      "ref": "Mishneh Torah, Leavened and Unleavened Bread 5:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "aeec56a3a5d09cdcc526087e9b9f5b45a6018d0df365721dab4fc319e8d7f94a",
+      "retrieval_query": "ref:Mishneh Torah, Leavened and Unleavened Bread 5:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the food",
+    "specify this circumstance: the reviewer's tradition",
+    "specify this circumstance: whether the food is processed or in a mixture"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

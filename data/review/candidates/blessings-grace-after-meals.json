@@ -1,0 +1,165 @@
+{
+  "candidate_id": "blessings-grace-after-meals",
+  "topic": "blessings",
+  "canonical_question": "What is the obligation of Grace after Meals and what are its main parts?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 184:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d4f2bc3df531be775dfb7f107b32d360fd500639f4bf0f31d2535a99198e2b92",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 184:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 187:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5c67979ed305eab393a0d87d0290dc34104589882a4d501d4141a43bbf8c740e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 187:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 187:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "a83d136e1e3412e2e4b2ba2bee21420d137a0da7978c22689795316e145b9ccb",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 187:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 185:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9a0064e75853abd2713a35bd291f880925584fbc7930a79f3463530fbe1d76cb",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 185:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 185:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c6c49894664f0efb5bea3494e17c9a8935c2e8249725bcb7930974ac4fe9a1d6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 185:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 186:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "792e5a61f7bf42b035633f164f7d9003cc03174515c0883280dd827df9350abc",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 186:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 186:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "867eb15bf20ffffefe3694c5ce33f5ceed237ee353e2c4ba47068af15d542044",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 186:1"
+    },
+    {
+      "ref": "Mishneh Torah, Blessings 2:1",
+      "version_title": "The Mishneh Torah by Maimonides. trans. by Moses Hyamson, 1937-1949",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "c2e8190b54b4f54464bfbfa3ee3a020242633f4ca10e7cd8f90763933ba2c2c8",
+      "retrieval_query": "ref:Mishneh Torah, Blessings 2:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2a42299abf6c8afe887017a71293fcc778c0248d3993ccaa9fea06688a797cbd",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "5ab414bb4cfeb823520228492986cbd26bd3db96995825423b89de5b49deca4e",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "30e21bb6fa8463be346adfad5dcfc45b4cdab1827eeb89b6b2c233ee57f872ae",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "280469573e2133bc4a354305cec71e433bafd6715dc070764b926bb2ca222fc4",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "fc7782ecd907e5b33bdf0e5e1250aa87d99c55f48c97c13090115ca956dae58c",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "4ade958309143d35a928107812c9fd1370baa19ec66def90dab46cc2ba4e3eb2",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "Mishnah Berakhot 7:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5ec0f26a16015e7541e626351312dc9b88fe9164ee36c0bfd72e4a064c83c54b",
+      "retrieval_query": "ref:Mishnah Berakhot 7:1"
+    },
+    {
+      "ref": "English Explanation of Mishnah Sotah 7:1:7",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "b4edfac54d38b18d74be130212dcb202ece9b7f695bee5ae2a1934695b55f99b",
+      "retrieval_query": "grace after meals"
+    },
+    {
+      "ref": "Abraham Cohen Footnotes to the English Translation of Masechet Berakhot 16a:18",
+      "version_title": "Tractate Berakot by A. Cohen, Cambridge University Press, 1921",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bae24935e179dc47e97eef49873ddc17d4f5921865a481beb62c7646a615d9fa",
+      "retrieval_query": "grace after meals"
+    },
+    {
+      "ref": "Pesach Haggadah, Barech, Birkat Hamazon 1",
+      "version_title": "A. Alexander 1787",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "65660e99ac6993079747f1af00708693ac746eb336cbd1fbe136703a797d3d7c",
+      "retrieval_query": "grace after meals"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the meal (bread or other)",
+    "specify this circumstance: the quantity needed to be satisfied",
+    "specify this circumstance: the person (adult, minor, woman)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

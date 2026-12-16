@@ -1,0 +1,133 @@
+{
+  "candidate_id": "barmitzvah-age",
+  "topic": "everyday-practice",
+  "canonical_question": "At what age do the sources treat a boy as obligated in the commandments, and how is it described?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Niddah 5:6",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4c12f8e1d0a9022e4e182ce299d242572cfde0a8566549b46859cfe9d8110bc8",
+      "retrieval_query": "ref:Mishnah Niddah 5:6"
+    },
+    {
+      "ref": "Mishnah Niddah 5:6",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "1272570763d66725db20d977331a91075b2df886fea94618227b95c3c78467de",
+      "retrieval_query": "ref:Mishnah Niddah 5:6"
+    },
+    {
+      "ref": "Mishnah Niddah 5:6",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a2c71ba4e789252bd03daacb18f6afc5b6edec213a09bdcc9bf087eb1b3976ce",
+      "retrieval_query": "ref:Mishnah Niddah 5:6"
+    },
+    {
+      "ref": "Mishnah Niddah 5:6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d25b9d183b19f01c56ee81bf321f01a8d3f2a29e863c13600f0158e449ad6e0a",
+      "retrieval_query": "ref:Mishnah Niddah 5:6"
+    },
+    {
+      "ref": "Mishnah Niddah 5:6",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "9d0e6eea97937c810ec5322b29c39ae61131269a668999404ecde2e981e750e7",
+      "retrieval_query": "ref:Mishnah Niddah 5:6"
+    },
+    {
+      "ref": "Mishnah Niddah 6:11",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "fc6e7f89cd2fa9172f0876620942aa569be215727af80f4a9fb3c3b384a3b511",
+      "retrieval_query": "ref:Mishnah Niddah 6:11"
+    },
+    {
+      "ref": "Mishnah Niddah 6:11",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "2d6942d6e5586610e06e1de9b31756df570a1efec24864a85c6bbfa4ea500003",
+      "retrieval_query": "ref:Mishnah Niddah 6:11"
+    },
+    {
+      "ref": "Mishnah Niddah 6:11",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "3fe091d8fb733a7069f931ee37f9a39ea5317372ad5af5886ffa92d5a24387fb",
+      "retrieval_query": "ref:Mishnah Niddah 6:11"
+    },
+    {
+      "ref": "Mishnah Niddah 6:11",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "85316bd97dd4116c8acf5a487abf1aa076706a10c0ed5dc4709d3f81ee16a4de",
+      "retrieval_query": "ref:Mishnah Niddah 6:11"
+    },
+    {
+      "ref": "Mishnah Niddah 6:11",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "ad751fb1787d039b142e12d8d9d17ce52c0064db01ebe892f470a8723d90b95e",
+      "retrieval_query": "ref:Mishnah Niddah 6:11"
+    },
+    {
+      "ref": "Mishneh Torah, Marriage 2:10",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1eb6a64ee6218d1097e787a9aef0768b2a1c14e3c66a151e94f484793eb412c4",
+      "retrieval_query": "ref:Mishneh Torah, Marriage 2:10"
+    },
+    {
+      "ref": "Mishneh Torah, Marriage 2:11",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e701ac51706761954c2ae9e0ca1509a8e6977a2e1497781752b5eb4ef25c9628",
+      "retrieval_query": "ref:Mishneh Torah, Marriage 2:11"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 141:5",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "fa72162b71e5ce4cd9979d264d22043b69c7d055b3bbbecd814590e9c012f280",
+      "retrieval_query": "age of obligation boy thirteen"
+    },
+    {
+      "ref": "Bereshit Rabbah 91:3",
+      "version_title": "The Sefaria Midrash Rabbah, 2022",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "1715a0fff91e6e976938089f366d2dc80ba6b0701b830dd7432dff6e8643fff6",
+      "retrieval_query": "age of obligation boy thirteen"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the aspect (age, signs, customs)",
+    "specify this circumstance: the community's customs",
+    "specify this circumstance: the practice of marking the occasion"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

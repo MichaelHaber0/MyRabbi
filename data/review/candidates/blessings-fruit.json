@@ -106,9 +106,12 @@
     "which communities / traditions / authorities it applies to",
     "required and excluded circumstances, and exceptions",
     "which sources support it (select or replace the retrieved evidence)",
-    "whether the matter is disputed (then it must not be a single definitive answer)"
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of fruit and whether raw or cooked",
+    "specify this circumstance: whether it is eaten alone or as part of a meal",
+    "specify this circumstance: the community's custom for borderline fruits"
   ],
   "proposed_answer": null,
   "status": "UNAPPROVED-CANDIDATE",
-  "notes": "Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
 }

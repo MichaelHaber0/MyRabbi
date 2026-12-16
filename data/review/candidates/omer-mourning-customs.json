@@ -1,0 +1,61 @@
+{
+  "candidate_id": "omer-mourning-customs",
+  "topic": "holidays",
+  "canonical_question": "What customs of mourning during the Omer period are described in the sources?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 493:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f6255fa8360e0317aac1d4a2620a60ac197bdeac030b8c591e86f1f23ba5f41b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 493:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 493:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "d533dd4114d1977efda1a9bfbcb73d5f87ff06e9099f10925cf1b98a186ad4ff",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 493:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 493:2",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "88df10b0dd4849e93049b77a5e0158551ef439d18a069f9b610d3263c270e510",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 493:2"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 493:2",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0e638595b2cec402724ae7f2526e8fbae99356c1c7f997bd4bfe650927b881ec",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 493:2"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 120:6",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "31d9dd2b9cd0c172fde01c1b1b0e95cf044b920403290a49463c09d770c2f492",
+      "retrieval_query": "Omer mourning customs"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the activities in question",
+    "specify this circumstance: the dates the community keeps",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

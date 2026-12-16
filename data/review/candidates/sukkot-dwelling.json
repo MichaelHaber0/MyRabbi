@@ -1,0 +1,157 @@
+{
+  "candidate_id": "sukkot-dwelling",
+  "topic": "holidays",
+  "canonical_question": "What is the obligation to eat and dwell in the sukkah and who is exempt?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 639:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a6ee4ae4891179281cad046760aeed0b69c502faccdff6acea22eefbf1296525",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 639:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 639:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "5ea589c6c1d85c974f9d3222eb7a999ad4399f5c8a2939028f7472f40a94314d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 639:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 640:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "329791b61fda18983325050807abecefcbefe1b2bf42dbcbfea1e4ec4bca65e1",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 640:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 640:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0a1ff200e076ee9b8f00bc47da22596ff01b37ca9350678294cfa7d16fc43660",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 640:1"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 6:5",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "5c8fa6aea81b3a44f56ec79aff3839a66c90c063d3042e3862d48c8fc2ce9307",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 6:5"
+    },
+    {
+      "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 6:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "6aca58b2459b8afc329df5f213af81295c316fdbeb8187a25bc4efa9ecdcd78b",
+      "retrieval_query": "ref:Mishneh Torah, Shofar, Sukkah and Lulav 6:1"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bc961b4f50902ae9a44df5f75082d57bd47c54f5839d5b9f0d0dd2e7a5d381d9",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "a91769282cba1fe3d7d1af2733628d012245a0a7a3b6f665a74dbda6b1e8cd17",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2a410322800a5baddfc91ffa1a7726c28584e1ce256e30aa3f1e83b4cb19dac8",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3165885f392acf036156ca728acb3f58025f3a71df699e940cc0648694d873e5",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "b88fd0bdf026c25831e1bbf56cf02970168366958cc9e5cca20d5640fd86bca8",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "777f63fd559cc4f816905aa6ed4e9f259e5205c963f4e68012cc0b003e15d026",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "50e712f90250decafcd933200048ee94df5c4b80849aea81b612b43c946cb99a",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Mishnah Sukkah 2:9",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8d739f48f7e9fc5743aff2ad5c84a8e9fd621810ebe13a4784e8fb09eeab7961",
+      "retrieval_query": "ref:Mishnah Sukkah 2:9"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 135:18",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "ad5160481fe5d9606c33085217c50bff2f58f75e1b198648948dda543f1f4ce4",
+      "retrieval_query": "dwell eat sukkah exempt"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 135:12",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "a1120c5659a054819e357604394a675d307637737ff28fea78de07a392826de1",
+      "retrieval_query": "dwell eat sukkah exempt"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 135:1",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "8671ae54f287eda3a525ab6d14f2f239e2fc51caa8356115cb2668eb41e2ea0a",
+      "retrieval_query": "dwell eat sukkah exempt"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the activity (eating, sleeping, other)",
+    "specify this circumstance: the weather and location",
+    "specify this circumstance: the person (adult, minor, woman)"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

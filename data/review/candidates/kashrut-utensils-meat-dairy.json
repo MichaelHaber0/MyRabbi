@@ -1,0 +1,85 @@
+{
+  "candidate_id": "kashrut-utensils-meat-dairy",
+  "topic": "kashrut",
+  "canonical_question": "How do the sources treat separate utensils for meat and dairy?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 93:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "bf9a43816f0f5a97f7f521e9f889b8257461e01ec46d7f67c5d492006020d208",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 93:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 93:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3e666d037cc64ebd9f9f9d801f59245b0730f42779a8ed1fed6f536af54b146f",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 93:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 94:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c0cc66a1dad0f859651db410e1aa6785f2efd5f81becdee16541e09218e8264e",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 94:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 94:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "806ae981861f9eda26f39146a3fec62707ffe24da6de3add19b7572e3f61c4ce",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 94:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 95:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0fbe381ccf6229f838e7a51c7edb34493135c224f3e3b315cde1749d84a1a212",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 95:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 95:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "610152ee23fec2156b230a00b5ed79d8970f8ef444fe422c2a2422f0f7e10256",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 95:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 96:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "2549b8e59c667c33ef568e47e23968b7aeda19a50cdfb49817c7757aa5597085",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 96:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 96:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ee366d97cca72f27eacdb504b04b82a0a8b86e16e71c7a8a6fdc514e5dbb8c55",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 96:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the utensil and its material",
+    "specify this circumstance: whether used hot or cold, and how recently",
+    "specify this circumstance: the community's custom on dishwashing and storage"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,109 @@
+{
+  "candidate_id": "fast-days-minor",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about the minor fast days of the Jewish year (this question does not cover illness or other health circumstances)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 549:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "5d31cc09824cff27761b2051d1c4e0d62daefcdc777d9d2574a73944de61bd24",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 549:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 549:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "396cb55903b8f6caa21cbeb8f0fd230ce49da79c52be8f318d2950540dbd6483",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 549:1"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2f71641ac83ee94016a18423cbd394e279bf7a26a2c6ba439a5433fed027a621",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "a7580f8e743508a606e3ee02ea27ee9787bce161189c07822086b2a0e605aa7b",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "9b1ccc64f038b0190b7c073482abc5ec0b9c9d160c16ef8901017204b33289ed",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4e08f898e952002e861d7485abe9eb618c9acf3dd63ad627630aa98aa6641317",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "b243e278fec97d0b4af8127304080d843f1849898250454d72a38134b6449d2b",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "299551f1cb2bbb3ec1a047b5660d82f91b9491055319b7d0e0c0af67ced9365e",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "f77cbee705cf1f437399d153bec994182f568f2940a669259402ff4dc58ad4bb",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishnah Ta'anit 4:6",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "01325f9982c40573bd361406f6ca2c3c7754362abda5e8ef7d7571a7f4eb3e6f",
+      "retrieval_query": "ref:Mishnah Ta'anit 4:6"
+    },
+    {
+      "ref": "Mishneh Torah, Fasts 5:5",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "2fd13dfa9131ba11f3b458324b88d5493d3ae1e39eef66918dfdd017ce8cd10c",
+      "retrieval_query": "ref:Mishneh Torah, Fasts 5:5"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which fast day",
+    "specify this circumstance: the person (adult, minor)",
+    "specify this circumstance: health circumstances are excluded: those require a rabbi directly"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

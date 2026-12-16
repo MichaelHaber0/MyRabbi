@@ -1,0 +1,101 @@
+{
+  "candidate_id": "shabbat-candle-blessing",
+  "topic": "shabbat",
+  "canonical_question": "What blessing is said when lighting Shabbat candles, and does it come before or after lighting?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:5",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "6d34cee7ddaffa7188409694d4f9cbe8cd8ed412833f10825bab976de16dfbb4",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e8ae1696bc4e60cbd1824bbe248ec442e0cd8000a4f2dcf42a2f6ec73523cc9f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "631cb90558f4ba87437e262de08e41d0edad0e56f437d49a0ef703e73b799d08",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "72f12a4a40d7f3bdaf876f24ceca09ec413a3e3e9606bbb30891b9a858002da9",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:4",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d0bb458234ce2857aa0c2cfee808dfc6dda2c7a645a7e4a069ddbf7e082d4fd6",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 263:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "f97639d71ec4409283a8851e78c50f7daa85e75a8b855ce3fe56dd2c54fbfe5a",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 263:4"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 5:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "785ed9ac8593c0ccac7387270721c26afd4c8cbb015c43095d6702dd41aebff8",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 5:1"
+    },
+    {
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Noach 8:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "9c43bb147af801d60f1252ce9f3839c9c518377a97ef3c5333d1238d19b72614",
+      "retrieval_query": "blessing Shabbat candles"
+    },
+    {
+      "ref": "Ben Ish Hai, Halachot 2nd Year, Noach 2:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "92dabef114bbdba4c5d4521552c9ddbd8a1d58a3868e9e119a588835bbf7cd4d",
+      "retrieval_query": "blessing Shabbat candles"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 610:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "e235dbb21c340ae7ab49a5c69a4671a5381cbdac2ea4570ffccbda535d1f04ef",
+      "retrieval_query": "blessing Shabbat candles"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: who is lighting",
+    "specify this circumstance: the community's custom on covering the eyes and on the order",
+    "specify this circumstance: the wording the reviewer relies on"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

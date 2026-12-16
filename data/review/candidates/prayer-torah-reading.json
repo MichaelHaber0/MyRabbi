@@ -1,0 +1,133 @@
+{
+  "candidate_id": "prayer-torah-reading",
+  "topic": "prayer",
+  "canonical_question": "On which days is the Torah read in public and how many are called to the reading?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 135:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "34eb3a21dfbfa10a62e049a9f83865ff7561bb3f06d0bc43ac17de28a9775101",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 135:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 135:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "eb85f0f160160ca3c69de7d48ce6e7781dcd34f092ac77e156325f7a69e6957d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 135:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 282:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "350bc414c5bffbaf15fe7f8aa02cb49fbd5c2dfad40bdf9109050da4a3bdbde0",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 282:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 282:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "ffeba96bcd0972384c49d970f08448dc8b336b20a8013e4756b781c765d10e6e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 282:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 137:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "d137dc94c66d0596c321e83f85eab1cc33e608ee1907143c26cd60ac8eb111f2",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 137:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 137:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "891e56b87232d0518e0927a12c4e6b178020b3b27e152d748d54279502ff7d6e",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 137:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "530341c2ec3593cfa34abcd1b4cb5c3b9aca80918ab037b7ea17c87fcb006a3f",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "1a702fa97941b017f17e918a9bcdcc2b29ec20a296b1d65145f2f52512682763",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "347d5a3e9e89cd3a07d24010d3b2db765cad74cb97a9d83d17de3c1cf16976ce",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "47967e0ef54af5e1932664d97bf5bad64a600de02419991395209ffa6bc29468",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0f8b199999d4ccd322ff7da488f40712f7538c9c820215a8ed83a0b584274cd2",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "44fe09d5e042711d659ff3b977b348789949cfd514041196a74d7e239a16ca41",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "a24e4b2d0d2132afd6cd4c9bb12262321a4bdca8f6486e2f7d51bbf6cf2bbe49",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    },
+    {
+      "ref": "Mishnah Megillah 4:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3e108ca7e2dd7b4c852a8376cca5716478c61ad3fef221299b24cf2f0ce03fae",
+      "retrieval_query": "ref:Mishnah Megillah 4:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the day (Monday, Thursday, Shabbat, festival)",
+    "specify this circumstance: the community's cycle",
+    "specify this circumstance: who is called"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

@@ -1,0 +1,85 @@
+{
+  "candidate_id": "kashrut-milk-cheese-supervision",
+  "topic": "kashrut",
+  "canonical_question": "What do the sources say about milk and cheese produced without Jewish supervision?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 115:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "af9353544120ec81faca440c5eb534915b9477ea96b2f5dad1ab590ec5f01820",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 115:1"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:5",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "d49ba38899687818bc0a7f8ca0ccbf23776d419369bdabfa581125a084e39c45",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:5",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d7e7a3bdb468f4d0eb6ddf2a2534359d09da0abce805312e6189f6effec2f951",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:5",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "52e34623a915960f046f1c43b79075f89c2e15220a9095c29ad02d22ac5878fa",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:5",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "e041059ca15015c6eea259ec2f7d2a131846bc35f503e112494bdfb92cdc1ceb",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:5",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "55a79913f8b1fef4499d0bfc7b301ec3ac4133c816c44dbf667e2ec20671978d",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
+    },
+    {
+      "ref": "Mishnah Avodah Zarah 2:5",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "a3362637f80155e8d279c063afbf15b50c6ff66e7982092035dbd127db4192b7",
+      "retrieval_query": "ref:Mishnah Avodah Zarah 2:5"
+    },
+    {
+      "ref": "Kitzur Shulchan Arukh 38:13",
+      "version_title": "Kitzur Shulchan Aruch, trans. Rabbi Avrohom Davis, Metsudah Pub., 1996",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "fb1a5910bfe212224a5c520d217dea89899005030b6b5d5b42a59140cd6f4506",
+      "retrieval_query": "milk cheese non-Jewish supervision"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the product and its production",
+    "specify this circumstance: the supervision arrangement",
+    "specify this circumstance: the reviewer's tradition"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P3 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

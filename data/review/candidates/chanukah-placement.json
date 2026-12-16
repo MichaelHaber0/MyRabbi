@@ -1,0 +1,69 @@
+{
+  "candidate_id": "chanukah-placement",
+  "topic": "holidays",
+  "canonical_question": "Where are the Chanukah lights placed according to the sources?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 671:5",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "6018aaf6530f730aae893347b1afc17c601ad027f352ef50c03c19baba40bbb3",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 671:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 671:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "47c5f1a053854a4c586e1b52da5940251d82c4dbc9e5d8bef06f2df433a658de",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 671:5"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 671:7",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "1b1959bd970ed87825221014bae5e21eaa8511ed118f98253b6af1ffe258da0b",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 671:7"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 671:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "b35b9b8a1344273f5ebe0bef6a93955ed33c31fa1ddd911c3c21b2266647ed32",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 671:7"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 675:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "019f663e3a02ab8a776bc711b659fa4253930be9207f3a059e730a325d4f978d",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 675:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 675:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "3f55245ec5e0f368ae41bf7999a00d87c2170530658027943551ce609e3628ad",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 675:1"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the dwelling type",
+    "specify this circumstance: the community's custom (doorway or window)",
+    "specify this circumstance: who lights"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

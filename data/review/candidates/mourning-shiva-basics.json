@@ -1,0 +1,117 @@
+{
+  "candidate_id": "mourning-shiva-basics",
+  "topic": "everyday-practice",
+  "canonical_question": "What are the main practices of the seven days of mourning (shiva) described in the sources?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 375:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0c13df33f88b8694854d87dfa01fdc95f3cbee4e9d58637ebfa71e203297cb85",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 375:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 375:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "d5b9ee9d835eaf9ec67181c1d7f54b07f80c9a7942102b1099fcb2bbee3b4a2f",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 375:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 380:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "9b09b3d1f9211ddb5470a9f9935513a58350e16d7fa9089c4c123707aff2df55",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 380:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 380:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c1ab75bd9e0c4ba20ba602bc5ee4aa8d9a83e50ff29e78a570c01182e92a28a6",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 380:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 378:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "c015ecac9a431ec9d8f0d6c9916a99d1d721b8dbac806b441aa9bd662d665133",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 378:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 378:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "81417aaca35240c5604e846e1aaaf9ae7e0871487353258861c363da6f086a9b",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 378:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 378:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1377792e7bf82209591f50b2389f1872a4d33f971ee029e16704e54d0669754f",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 378:1"
+    },
+    {
+      "ref": "Mishneh Torah, Mourning 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "53d8ebf63401f0e259bf1f392bf14652701a88caa2a43c2b32a286bda8a99f7f",
+      "retrieval_query": "ref:Mishneh Torah, Mourning 1:1"
+    },
+    {
+      "ref": "Mishneh Torah, Mourning 4:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "c78f5c6d6d97f55f994729b63e6ce62f2a084069534954434995f796684c383a",
+      "retrieval_query": "ref:Mishneh Torah, Mourning 4:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 548:7",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "848af241b691430d351eeb1660dcc84d3480171025ebb8020a9b2913d6b94d2c",
+      "retrieval_query": "seven days of mourning practices"
+    },
+    {
+      "ref": "English Explanation of Mishnah Moed Katan 3:5:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "86b94162a12d2768f94d1f67aa36ef032054ec27a2d10e6919d49cbf7172360c",
+      "retrieval_query": "seven days of mourning practices"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 381:6",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "78753b8fd02414eadf2a590287bc56dfa9452fa7199d61bcc39766dcb3e6b0d3",
+      "retrieval_query": "seven days of mourning practices"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: which practice (seating, washing, work, greetings)",
+    "specify this circumstance: the community's customs",
+    "specify this circumstance: general source layer only: no individual cases"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

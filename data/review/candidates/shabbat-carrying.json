@@ -1,0 +1,157 @@
+{
+  "candidate_id": "shabbat-carrying",
+  "topic": "shabbat",
+  "canonical_question": "What are the source concepts behind the prohibition of carrying objects on Shabbat (domains and carrying out)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Le Talmud de Jérusalem, traduit par Moise Schwab, 1878-1890 [fr]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "712cdcbe2693e56e934f8011bf445889b7c4b52518e071e5245f9da608a25195",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Mischnajot mit deutscher Übersetzung und Erklärung. Berlin 1887-1933 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "2403cf39900eb83575862d28d87c6557b4594ad4de094d5286b872c6655e28cd",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "48e5ce4145024bc7b70f78519c60301409d038b779b7260c9c799034c8b549ad",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Mishnah based on the Kaufmann manuscript, edited by Dan Be'eri",
+      "language": "he",
+      "license_label": "PD",
+      "text_sha256": "a63c3083030ecc2375d1fc6e8601e2009ad89812e9f3aba3b1b72cbe976e79c7",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Mishnah, ed. Romm, Vilna 1913",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "f6ea6709991e4b3f02aa06c20b78357352432122b723e0489e998d08fc84ba46",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7915bbacefa7816cf488630a6a311b8b15b81b8d3a9fe210fe10b0069a3b9354",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "Talmud Bavli. German. Lazarus Goldschmidt. 1929 [de]",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "687120981ed531780f3920e00f76e088b846397d6c0a6718029b06d69725ed4e",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Mishnah Shabbat 1:1",
+      "version_title": "The Mishna with Obadiah Bartenura by Rabbi Shraga Silverstein",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "96d056734991c513d002d5bf0c2e083df2efdc9e6a27a2bf36aa965ae6b1ed43",
+      "retrieval_query": "ref:Mishnah Shabbat 1:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 345:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "7b9f2750224b917597106232975dcca3ffbfe20b078924fdea3c25a9505e0f78",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 345:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 345:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "296c0dd50865a8eaaf341cc8c405a46ab1223150c858827d63047d41d10b2405",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 345:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 301:1",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "a8154b22444d11f5ae39e493a8e536846ff07300fc1643d1ff043440c149c633",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 301:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 301:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "7e913ab1abfe928ad456550890507d3e6b8898e387d8484b4355df3d5956f45f",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 301:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 18:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "238126d1b4ea7b612b8b96917f33878ca645490533da07df1ec52f0f0639cdba",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 18:1"
+    },
+    {
+      "ref": "Mishneh Torah, Sabbath 18:1",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "cb7f60d17761014f2b1d309f9f5620480eb9d0e36c653c8a68e038a2e7f95011",
+      "retrieval_query": "ref:Mishneh Torah, Sabbath 18:1"
+    },
+    {
+      "ref": "English Explanation of Mishnah Shevuot 1:1:4",
+      "version_title": "Mishnah Yomit by Dr. Joshua Kulp",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "bb0f0a415a4c90c1a487d3745759dfa41568489d1772aac788e7d709bc073d27",
+      "retrieval_query": "carrying Sabbath public domain"
+    },
+    {
+      "ref": "Mishnah Eruvin 9:3",
+      "version_title": "Eighteen Treatises from the Mishna",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "10ed986575c9e7fe956493296a40fca47711e52a7a15eee08dee083e4e9b1f9e",
+      "retrieval_query": "carrying Sabbath public domain"
+    },
+    {
+      "ref": "Chizkuni, Numbers 15:32:3",
+      "version_title": "Chizkuni, translated and annotated by Eliyahu Munk",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "a2699922b98e2582ad700313393584610be503e37345c797f46297da5d9c9744",
+      "retrieval_query": "carrying Sabbath public domain"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the domain (private, public, other)",
+    "specify this circumstance: the object and manner of carrying",
+    "specify this circumstance: whether an eruv is relied on"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

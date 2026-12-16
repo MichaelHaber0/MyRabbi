@@ -1,0 +1,85 @@
+{
+  "candidate_id": "tzedakah-amount",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about how much to give to tzedakah, including a tenth or a fifth of income?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 249:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "df1f144998eaea9e472ccf00d90f796866ef04c85a77defea7ef1066950a2ce1",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 249:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 249:1",
+      "version_title": "Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "00d28e992e329cefc1b8720c07def5ae0d4747263d78fa5178de8dd5036df0c8",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 249:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 249:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "19a79ff194e5b7fb801893056109babe45e3a69a61b30150b57cfb52c845d2d1",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 249:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 250:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "cfb925ebbdad9b698d244f685a5ac9552c57241695a89005539cf3c33f7623bb",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 250:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 250:1",
+      "version_title": "Section on Charity, trans. Louis Feinberg. N.Y. School of Philanthropy, 1915",
+      "language": "en",
+      "license_label": "Public Domain",
+      "text_sha256": "bd676d3e345ca2c1267cc96651c68f8942d091d51c7a43b01d12bdbc7a601e56",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 250:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 250:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "975c063623e6bedce248b1402c136806bf4a516d05010628609b9a4d3076c17f",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 250:1"
+    },
+    {
+      "ref": "Mishneh Torah, Gifts to the Poor 7:5",
+      "version_title": "Gifts for the Poor, Trans. by Joseph B. Meszler, Williamsburg, Virginia, 2003",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "9447c76550727fa038fb5dbfccc642a19b848de177c9842a2a8e6d5b8815e443",
+      "retrieval_query": "ref:Mishneh Torah, Gifts to the Poor 7:5"
+    },
+    {
+      "ref": "Mishneh Torah, Gifts to the Poor 7:5",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "26a0fb6d678d8e9f139d036f98344d5752a8dff90345ca1603181e4741f51ae2",
+      "retrieval_query": "ref:Mishneh Torah, Gifts to the Poor 7:5"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the kind of income",
+    "specify this circumstance: the person's situation is not part of this question",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

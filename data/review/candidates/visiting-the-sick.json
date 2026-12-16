@@ -1,0 +1,92 @@
+{
+  "candidate_id": "visiting-the-sick",
+  "topic": "everyday-practice",
+  "canonical_question": "What do the sources say about the mitzvah of visiting the sick (this question does not concern medical decisions)?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 335:1",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "90d1fe9fe70bc2bb42cfa0fd5c982db83c546d110d18591d2893ca7dcb24e4c4",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 335:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 335:1",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "3fa169af8bcf2208ebc74e8efc956029d08b23fe5743f2882bfbd2456cdf85ad",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 335:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 335:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "1649dff59aa2b5cfe07d221c05be1ac6c2b9e0bfb0b9dae308b88b8b4aec7405",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 335:1"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 335:4",
+      "version_title": "Ashlei Ravrevei: Shulchan Aruch Yoreh Deah, Lemberg, 1888",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "93dda37dedb5c3bef8357a20052650014aba2584fa5e2862ac7cd7a374f1dda3",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 335:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 335:4",
+      "version_title": "Code of Hebrew Law by Chaim N. Denburg, Montreal, 1955",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "4d65052f1ee871825017d391db8f35f897915acb73718ac6b92e982f2808c58b",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 335:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Yoreh De'ah 335:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "8dc08b2752f5c200acb2e676bcd05408bc167d5beeb7b7ec5ba8bc7703229920",
+      "retrieval_query": "ref:Shulchan Arukh, Yoreh De'ah 335:4"
+    },
+    {
+      "ref": "Care of the Critically Ill, Responsa of Rav Moshe Feinstein, Iggeros Moshe, Choshen Mishpat II 73 9",
+      "version_title": "Responsa of Rav Moshe Feinstein, trans. by Moshe David Tendler; Vol. 1: Care of the Critically Ill, Hoboken, NJ: Ktav, 1996.",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "c565cdb95c3f29ff19665be8cfd452a7cd62e8d17d1c731eb3624dc4c0f1136b",
+      "retrieval_query": "visiting the sick mitzvah"
+    },
+    {
+      "ref": "Siftei Chakhamim, Genesis 18:1:1",
+      "version_title": "Sifsei Chachomim Chumash, Metsudah Publications, 2009",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "428be0012c19040608029369129d06ff37792ccffa38ed4b1d3279de795b5013",
+      "retrieval_query": "visiting the sick mitzvah"
+    },
+    {
+      "ref": "Bartenura on Mishnah Peah 1:1:5",
+      "version_title": "Bartenura on Mishnah, trans. by Rabbi Robert Alpert, 2020",
+      "language": "en",
+      "license_label": "CC-BY",
+      "text_sha256": "a38c3a29100df5dfbd517deed7b1c0f46c9a006621507134ab6692acb852561f",
+      "retrieval_query": "visiting the sick mitzvah"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the setting of the visit",
+    "specify this circumstance: the community's custom"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P1 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}

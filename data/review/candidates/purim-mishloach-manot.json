@@ -1,0 +1,53 @@
+{
+  "candidate_id": "purim-mishloach-manot",
+  "topic": "holidays",
+  "canonical_question": "What do the sources say about sending portions (mishloach manot) on Purim?",
+  "question_variants": [],
+  "retrieved_evidence": [
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 695:4",
+      "version_title": "Maginei Eretz: Shulchan Aruch Orach Chaim, Lemberg, 1893",
+      "language": "he",
+      "license_label": "Public Domain",
+      "text_sha256": "0d1216550bae216a285f24f8e9f58da4f7ad95cb328d4918e3719ed3e729a1f4",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 695:4"
+    },
+    {
+      "ref": "Shulchan Arukh, Orach Chayim 695:4",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "4dd810f29a140c9185c837a6ea9e31df6b584fa815a059744bb916627eb3d305",
+      "retrieval_query": "ref:Shulchan Arukh, Orach Chayim 695:4"
+    },
+    {
+      "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 2:15",
+      "version_title": "Sefaria Edition. Translated by R. Francis Nataf, 2019",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "0be0f8af80780d85f0c830c4c1f215f785b3d3320ec8a08ea01e45a297c0f1cd",
+      "retrieval_query": "ref:Mishneh Torah, Scroll of Esther and Hanukkah 2:15"
+    },
+    {
+      "ref": "Terumat HaDeshen, Part I 111:1",
+      "version_title": "Sefaria Community Translation",
+      "language": "en",
+      "license_label": "CC0",
+      "text_sha256": "745a6fbc0360a92588190f0d9fa9005c0d0bdb5da3524e6ef29a6bcae7485254",
+      "retrieval_query": "mishloach manot Purim portions"
+    }
+  ],
+  "reviewer_must_define": [
+    "wording of the answer (written by the reviewer)",
+    "which communities / traditions / authorities it applies to",
+    "required and excluded circumstances, and exceptions",
+    "which sources support it (select or replace the retrieved evidence)",
+    "whether the matter is disputed (then it must not be a single definitive answer)",
+    "specify this circumstance: the items sent and the number of recipients",
+    "specify this circumstance: the community's customs",
+    "specify this circumstance: the person"
+  ],
+  "proposed_answer": null,
+  "status": "UNAPPROVED-CANDIDATE",
+  "notes": "Priority P2 (engineer opinion, UNVERIFIED). Generated question and evidence suggestions only. NOT reviewed. NOT an answer."
+}
