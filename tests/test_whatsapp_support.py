@@ -20,7 +20,6 @@ from myrabbi.audit import AuditLog
 from myrabbi.privacy import UserIdHasher
 from myrabbi.transport.base import InboundMessage
 from myrabbi.transport.whatsapp import (
-    CostGuard,
     ErasableDeduper,
     ErasableRateLimiter,
     HttpRequest,
@@ -31,6 +30,7 @@ from myrabbi.transport.whatsapp import (
     SafeReplies,
     WhatsAppCloudTransport,
     WhatsAppConfig,
+    WhatsAppCostGuard,
     WhatsAppGateway,
     WhatsAppStateStore,
     compute_signature,
@@ -231,7 +231,7 @@ class Env:
     hasher: UserIdHasher
     sealer: Sealer
     state: WhatsAppStateStore
-    guard: CostGuard
+    guard: WhatsAppCostGuard
     replies: SafeReplies
     api: FakeCloudApi
     transport: WhatsAppCloudTransport
@@ -252,13 +252,14 @@ class Env:
     def open_window(self, number: str = USER_A) -> None:
         self.state.touch_inbound(self.uid(number), self.clock())
 
-    def seal(self, text: str) -> Any:
-        return self.sealer.seal_answer(text)
+    def seal(self, text: str, number: str = USER_A) -> Any:
+        """Answers are sealed FOR their recipient (B-028 item 1), as the authorizer does."""
+        return self.sealer.seal_answer(text, recipient=self.uid(number))
 
-    def use_cost_guard(self, **kw: Any) -> CostGuard:
-        """Swap in a CostGuard with different limits (closing the previous one)."""
+    def use_cost_guard(self, **kw: Any) -> WhatsAppCostGuard:
+        """Swap in a WhatsAppCostGuard with different limits (closing the previous one)."""
         self.guard.close()
-        self.guard = CostGuard(mode=self.cfg.mode, clock=self.clock, **kw)
+        self.guard = WhatsAppCostGuard(mode=self.cfg.mode, clock=self.clock, **kw)
         self.transport._guard = self.guard
         return self.guard
 
@@ -289,7 +290,7 @@ def make_env(
         allowlist=allow if mode is OperatingMode.TEST_SANDBOX else frozenset(),
         **(cfg_overrides or {}),
     )
-    replies = SafeReplies.build(sealer.dialog)
+    replies = SafeReplies.build(sealer.dialog, sealer.emergency_notice)
     state = WhatsAppStateStore(
         tmp_path / "wa.db",
         clock=clock,
@@ -297,7 +298,7 @@ def make_env(
         retry_codes=transport_kw.pop("retry_codes", frozenset({130429, 131056, 131016})),
         backoff=lambda a: min(60.0, 2.0 * (2 ** max(0, a - 1))),
     )
-    guard = CostGuard(tmp_path / "cost.db", mode=mode, clock=clock)
+    guard = WhatsAppCostGuard(tmp_path / "cost.db", mode=mode, clock=clock)
     api = FakeCloudApi()
     limiter = ErasableRateLimiter(
         tmp_path / "rl.db", per_user_burst=50, per_user_per_minute=600.0, clock=clock
@@ -324,7 +325,7 @@ def make_env(
             handler(env, msg)
             return
         env.handled.append(msg)
-        env.transport.send(msg.sender_id, env.seal(env.answer))
+        env.transport.send(msg.sender_id, env.seal(env.answer, msg.sender_id))
 
     gateway = WhatsAppGateway(
         config=cfg,

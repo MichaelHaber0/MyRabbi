@@ -14,7 +14,7 @@ Design:
   business-initiated templates.
 * A status webhook that reports a charge (``pricing.billable`` true or ``pricing.type`` ==
   ``regular``) trips a PERSISTENT kill switch: all further sends are refused until a human
-  clears it. This mirrors ``routing.cost.CostGuard`` (any reported charge halts everything).
+  clears it. This mirrors ``routing.cost.WhatsAppCostGuard`` (any reported charge halts everything).
 * Counters persist (SQLite) so a restart cannot reset the free-tier count. No user ids here.
 """
 
@@ -61,7 +61,7 @@ class Reservation:
     units: int
 
 
-class CostGuard:
+class WhatsAppCostGuard:
     def __init__(
         self,
         db_path: Path | str = ":memory:",

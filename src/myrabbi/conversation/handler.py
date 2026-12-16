@@ -10,6 +10,7 @@ from myrabbi.citations import Citation
 from myrabbi.classification.classes import QuestionClass
 from myrabbi.conversation import clarify, onboarding
 from myrabbi.conversation.consent import PROFILE_STORAGE, ConsentLedger
+from myrabbi.conversation.features import FeatureRouter, Resubmit
 from myrabbi.conversation.replies import DialogReply, Reroute
 from myrabbi.conversation.state import Session, SessionStore
 from myrabbi.graph import TorahGraph
@@ -48,7 +49,9 @@ class ConversationHandler:
         classifier: Classifier,
         graph: TorahGraph | None = None,
         needs: tuple[clarify.FactNeed, ...] = clarify.DRAFT_NEEDS,
+        features: FeatureRouter | None = None,
     ) -> None:
+        self._features = features
         self._profiles, self._data, self._consent = profiles, data, consent
         self._sessions, self._r, self._classifier = sessions, retriever, classifier
         self._graph, self._needs = graph, needs
@@ -60,11 +63,19 @@ class ConversationHandler:
         n = _n(text)
         if n in ("stop", "cancel", "never mind", "nevermind"):
             had = s.step or s.awaiting
+            if self._features is not None:
+                self._features.cancel(s)
             s.step = s.awaiting = None
             s.pending.clear()
             return DialogReply("admin.cancelled" if had else "admin.help")
         if s.awaiting == "delete":
             return self._confirm_delete(ctx, s, text)
+        if self._features is not None and (s.awaiting or "").startswith("feat:"):
+            fr = self._features.answer(ctx, s, text, self._needs)
+            if isinstance(fr, Resubmit):
+                return self._resubmit(ctx, s, fr.text)
+            if fr is not None:
+                return fr
         g = self._global_command(ctx, s, n)
         if g is not None:
             return g
@@ -83,10 +94,24 @@ class ConversationHandler:
         c = self._question_command(ctx, s, n)
         if c is not None:
             return c
+        if self._features is not None:
+            ft = self._features.try_handle(ctx, s, text, self._needs)
+            if isinstance(ft, Resubmit):
+                return self._resubmit(ctx, s, ft.text)
+            if ft is not None:
+                return ft
         if n in _GREETINGS and self._profiles.load(ctx) is None:
             return self._start_onboarding(ctx, s)
         if n in _GREETINGS:
             return DialogReply("admin.help")
+        return self._question(ctx, s, text)
+
+    def _resubmit(self, ctx: UserContext, s: Session, text: str) -> DialogReply | Reroute | None:
+        """The user chose one of several questions: handle it as a single message."""
+        if self._features is not None:
+            ft = self._features.try_handle(ctx, s, text, self._needs, multi=False)
+            if isinstance(ft, DialogReply):
+                return ft
         return self._question(ctx, s, text)
 
     # ---- global commands --------------------------------------------------------------------
@@ -362,6 +387,8 @@ class ConversationHandler:
 
     def _question(self, ctx: UserContext, s: Session, text: str) -> DialogReply | Reroute | None:
         qclass, _refs = self._classifier.classify(text)
+        if self._features is not None:
+            self._features.forget_topic(s)
         s.last_question, s.last_class = text, qclass
         s.circumstances.clear()
         s.asked.clear()

@@ -52,6 +52,9 @@ class DialogCategory(StrEnum):
     PROFILE = "profile"
     SOURCE_CATALOG = "source-catalog"  # reference names / recorded relationship labels only
     QUOTATION = "quotation"  # contains a VERIFIED source quotation
+    # Deterministic calendar/zmanim/learning-pointer facts from ``myrabbi.hebcal`` plus the user's
+    # own stored bookmarks/plans/settings. No religious explanation, no ruling.
+    CALENDAR = "calendar"
     # The next three can NEVER be sealed through dialog(); they have dedicated paths.
     EMERGENCY = "emergency"
     EXPLANATION = "explanation"
@@ -66,6 +69,7 @@ DIALOG_ALLOWED = frozenset(
         DialogCategory.PROFILE,
         DialogCategory.SOURCE_CATALOG,
         DialogCategory.QUOTATION,
+        DialogCategory.CALENDAR,
     }
 )
 
@@ -107,16 +111,23 @@ class DialogReply:
 # ---- template texts -----------------------------------------------------------------------------
 
 HELP = (
-    "I can help you research Torah sources. Try:\n"
+    "I can help you research Torah sources and look up calendar pointers. Try:\n"
     "- ask a question, or give a reference (e.g. a verse or page)\n"
     "- 'show source' / 'original Hebrew' / 'explain source'\n"
     "- 'what does my tradition say' / 'show different opinions'\n"
     "- 'quiz me on today's learning'\n"
-    "- 'prepare this question for my rabbi'\n"
+    "- 'prepare this question for my rabbi' / 'prep my question'\n"
+    "- calendar: 'parasha', 'daf yomi', 'today's learning', 'date', 'zmanim', 'when is Chanukah', "
+    "'upcoming holidays' (add 'tomorrow' or 'next week', or follow up with 'and tomorrow?')\n"
+    "- 'location Jerusalem' / 'convention ...' / 'my settings'\n"
+    "- 'remind me about the daf' (opt-in only; 'stop reminders' any time)\n"
+    "- 'bookmark this' / 'my bookmarks' / 'start a daf yomi plan' / 'done'\n"
     "- 'change preferences' / 'show my profile' / 'export my data'\n"
     "- 'add authority ...' / 'remove authority ...' / 'my rabbi is ...' / 'remove my rabbi'\n"
     "- 'delete my information' / 'withdraw consent'\n"
-    "I am not a rabbi and I don't give rulings. For a practical decision, ask your rabbi."
+    "I am not a rabbi. I don't give rulings or a personal psak, and when I can't be sure I say so "
+    "instead of guessing. For a practical decision, ask your rabbi.\n"
+    "In an emergency, call your local emergency number now - don't wait for me."
 )
 
 CONSENT_PROMPT = (
@@ -149,13 +160,14 @@ STEP_PROMPTS: dict[str, str] = {
     "style": "Would you like short answers or more detailed ones?",
 }
 
-_A, _O, _C, _P, _S, _Q = (
+_A, _O, _C, _P, _S, _Q, _K = (
     DialogCategory.ADMINISTRATIVE,
     DialogCategory.ONBOARDING,
     DialogCategory.CLARIFYING,
     DialogCategory.PROFILE,
     DialogCategory.SOURCE_CATALOG,
     DialogCategory.QUOTATION,
+    DialogCategory.CALENDAR,
 )
 
 
@@ -313,6 +325,401 @@ _LIST = [
         "catalog.relationships",
         _S,
         "Recorded relationships (not verified rulings unless marked RABBINIC_APPROVED):\n{lines}",
+        lines=Slot.BLOCK,
+    ),
+    # calendar / learning features (conversation/features.py) -----------------------------------
+    _t(
+        "feat.daily",
+        _K,
+        "Learning pointers for {date} ({basis}):\n{lines}\nThese are pointers only - not "
+        "teaching and not a ruling. Say 'bookmark this' to save them or 'start a plan'.",
+        date=Slot.ECHO,
+        basis=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.parasha",
+        _K,
+        "Torah portion for the Shabbat of {shabbat} ({calendar}): {name}.\nA calendar pointer "
+        "only - not teaching and not a ruling.",
+        shabbat=Slot.ECHO,
+        calendar=Slot.ECHO,
+        name=Slot.ECHO,
+    ),
+    _t(
+        "feat.parasha_diff",
+        _K,
+        "The Shabbat of {shabbat} is read differently in Israel and in the diaspora:\n{lines}\n"
+        "Say 'location <city>' and I will use yours. A calendar pointer only - not teaching and "
+        "not a ruling.",
+        shabbat=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.parasha_holiday",
+        _K,
+        "The Shabbat of {shabbat} ({calendar}) has a festival reading instead of a weekly Torah "
+        "portion. A calendar pointer only.",
+        shabbat=Slot.ECHO,
+        calendar=Slot.ECHO,
+    ),
+    _t(
+        "feat.daf",
+        _K,
+        "Daf Yomi (Bavli) for {date}: {daf}. Cycle {cycle}, day {day} of the cycle.\nA pointer to "
+        "the page only - not its content.",
+        date=Slot.ECHO,
+        daf=Slot.ECHO,
+        cycle=Slot.INT,
+        day=Slot.INT,
+    ),
+    _t(
+        "feat.daf_none",
+        _K,
+        "Daf Yomi began on 11 September 1923, so I have no daf for {date}.",
+        date=Slot.ECHO,
+    ),
+    _t(
+        "feat.date",
+        _K,
+        "{weekday} {gregorian} ({basis}) is {hebrew} by the Hebrew calendar.\nThe Hebrew day "
+        "begins at nightfall, so after dark it is already the next Hebrew date.\nHolidays and "
+        "fasts I track on this date ({calendar}):\n{lines}",
+        weekday=Slot.ECHO,
+        gregorian=Slot.ECHO,
+        basis=Slot.ECHO,
+        hebrew=Slot.ECHO,
+        calendar=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.holiday_next",
+        _K,
+        "{name}: begins on {date} ({weekday}), {hebrew}.\nThe Hebrew day begins the evening "
+        "before, so the observance starts at the preceding nightfall.\n{lines}",
+        name=Slot.ECHO,
+        date=Slot.ECHO,
+        weekday=Slot.ECHO,
+        hebrew=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.holiday_today",
+        _K,
+        "Today ({date}) is {name} ({calendar}).",
+        date=Slot.ECHO,
+        name=Slot.ECHO,
+        calendar=Slot.ECHO,
+    ),
+    _t(
+        "feat.holiday_none",
+        _K,
+        "I don't have a date for that in the next {days} days.",
+        days=Slot.INT,
+    ),
+    _t(
+        "feat.holiday_unknown",
+        _K,
+        "I couldn't tell which holiday you mean. I track:\n{lines}",
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.upcoming",
+        _K,
+        "Coming up in the next {days} days ({calendar}):\n{lines}\nThe Hebrew day begins the "
+        "evening before.",
+        days=Slot.INT,
+        calendar=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.holiday_diff",
+        _K,
+        "{name} falls differently in Israel and in the diaspora:\n{lines}\nSay 'location "
+        "<city>' and I will use yours. The Hebrew day begins the evening before.",
+        name=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.zmanim",
+        _K,
+        "Zmanim for {place} on {date}.\nConvention used: {convention}\n{details}\n{lines}\n"
+        "Times are computed by software from this convention and rounded to the minute in the "
+        "stricter direction (deadlines earlier, start times later). This is not a ruling: which "
+        "convention applies to you is for you and your rabbi to decide.",
+        place=Slot.ECHO,
+        date=Slot.ECHO,
+        convention=Slot.ECHO,
+        details=Slot.BLOCK,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.zmanim_unavailable",
+        _K,
+        "I could not compute those times reliably for that place and date, so I'm giving none.",
+    ),
+    _t("feat.unavailable", _K, "I couldn't work that out reliably, so I won't guess."),
+    _t(
+        "feat.ask_location",
+        _C,
+        "To answer for your place I need your location - I never guess it. Tell me a city "
+        "({cities}) like 'location Jerusalem', or send coordinates and a time zone like "
+        "'location 40.71 -74.00 America/New_York'.",
+        cities=Slot.ECHO,
+    ),
+    _t(
+        "feat.location_unknown",
+        _C,
+        "I don't know that place. I know: {cities}. For anywhere else send coordinates and a "
+        "time zone, like 'location 40.71 -74.00 America/New_York'.",
+        cities=Slot.ECHO,
+    ),
+    _t(
+        "feat.ask_convention",
+        _C,
+        "Zmanim depend on a convention: how dawn, nightfall, the halachic hour and candle "
+        "lighting are defined. I won't choose one for you. Reply with a number or a name:\n"
+        "{lines}\nThese are engineering drafts, not rulings. If you are unsure which applies to "
+        "you, ask your rabbi.",
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.convention_unknown",
+        _C,
+        "I don't have a convention by that name. Choose one:\n{lines}",
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.followup_none",
+        _C,
+        "I'm not sure what you are following up on. Ask the full question, for example 'what is "
+        "the parasha' or 'zmanim'.",
+    ),
+    _t(
+        "feat.multi_which",
+        _C,
+        "I see {n} separate questions. I'll take them one at a time - which first?\n{lines}\n"
+        "Reply with its number. Say 'next' afterwards to continue with the others.",
+        n=Slot.INT,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.multi_retry",
+        _C,
+        "Please reply with the number of the question to take first (1 to {n}).",
+        n=Slot.INT,
+    ),
+    _t(
+        "feat.remind_which",
+        _C,
+        "Which reminders would you like? Say for example 'remind me about the daf', 'remind me "
+        "about the parasha', 'remind me about candle lighting', 'remind me about holidays' or "
+        "'remind me about fasts'. Reminders are off unless you opt in.",
+    ),
+    _t(
+        "feat.remind_confirm",
+        _C,
+        "Reminders are strictly opt-in. Opt in to {category} reminders? At most {cap} a day, "
+        "around {time} {tz} local time, none during quiet hours or on Shabbat and Yom Tov. Reply "
+        "YES to opt in, or anything else to cancel. Say 'stop reminders' any time.",
+        category=Slot.ECHO,
+        cap=Slot.INT,
+        time=Slot.ECHO,
+        tz=Slot.ECHO,
+    ),
+    _t(
+        "feat.need_consent",
+        _A,
+        "To save that for you I need your OK to store details (private, deletable any time with "
+        "'delete my information'). Say 'change preferences' to give it. Until then I can still "
+        "answer one-off questions.",
+    ),
+    _t(
+        "feat.location_set",
+        _A,
+        "Location set to {place} and saved privately. Say 'forget my location' to remove it, or "
+        "'my settings' to see what I keep.",
+        place=Slot.ECHO,
+    ),
+    _t(
+        "feat.location_set_temp",
+        _A,
+        "Location set to {place} for this chat only (about 30 minutes); nothing was saved. "
+        "Coordinates you type are never saved.",
+        place=Slot.ECHO,
+    ),
+    _t("feat.location_forgotten", _A, "Done. I forgot your location."),
+    _t(
+        "feat.convention_set",
+        _A,
+        "Convention set to {name}:\n{lines}\nI will name it in every zmanim reply. Say 'my "
+        "settings' to see what I keep.",
+        name=Slot.ECHO,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.settings",
+        _A,
+        "What I hold for you:\n{lines}\nAnything saved is private to you; 'delete my "
+        "information' erases all of it.",
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.remind_on_plan",
+        _A,
+        "Opted in to {category} reminders. A plan for the next {days} days has {n} reminder(s). "
+        "This is a plan only: nothing is sent until the operator turns on a verified zero-cost "
+        "sending channel. Say 'stop reminders' any time.",
+        category=Slot.ECHO,
+        days=Slot.INT,
+        n=Slot.INT,
+    ),
+    _t(
+        "feat.remind_on_nochannel",
+        _A,
+        "Opted in to {category} reminders, but no verified zero-cost sending channel is enabled, "
+        "so nothing is planned or sent for now. Say 'stop reminders' any time.",
+        category=Slot.ECHO,
+    ),
+    _t("feat.remind_cancelled", _A, "Okay, no reminders were set up."),
+    _t("feat.remind_off", _A, "Done. {category} reminders are off.", category=Slot.ECHO),
+    _t("feat.remind_off_all", _A, "Done. All reminders are off."),
+    _t("feat.remind_none", _A, "You have no reminders on."),
+    _t(
+        "feat.remind_list",
+        _A,
+        "Reminders you opted in to:\n{lines}\nSay 'stop reminders' to turn them off.",
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.bookmark_added",
+        _A,
+        "Saved bookmark {id}: {label}.\nSay 'my bookmarks' to list them or 'remove bookmark {id}'.",
+        id=Slot.ECHO,
+        label=Slot.ECHO,
+    ),
+    _t(
+        "feat.bookmark_exists",
+        _A,
+        "That is already saved as {id}: {label}.",
+        id=Slot.ECHO,
+        label=Slot.ECHO,
+    ),
+    _t(
+        "feat.bookmark_none_to_save",
+        _A,
+        "There is nothing to bookmark yet. Ask for the parasha, the daf or a source first, then "
+        "say 'bookmark this'.",
+    ),
+    _t(
+        "feat.bookmark_full",
+        _A,
+        "You have the maximum of {n} bookmarks. Remove one first ('remove bookmark <id>').",
+        n=Slot.INT,
+    ),
+    _t("feat.bookmark_list", _A, "Your bookmarks:\n{lines}", lines=Slot.BLOCK),
+    _t("feat.bookmark_empty", _A, "You have no bookmarks."),
+    _t("feat.bookmark_removed", _A, "Removed bookmark {id}.", id=Slot.ECHO),
+    _t(
+        "feat.bookmark_missing",
+        _A,
+        "I have no bookmark with that id. Say 'my bookmarks' to see yours.",
+    ),
+    _t(
+        "feat.plan_ask_kind",
+        _A,
+        "Which plan: Daf Yomi (one page a day) or the weekly parasha? Say 'start a daf yomi "
+        "plan' or 'start a parasha plan'.",
+    ),
+    _t(
+        "feat.plan_started",
+        _A,
+        "Study plan {id} started: {kind}, from {date}. Say 'plan today' for today's pointer and "
+        "'done' when you've learned it. Pointers only - I don't teach or rule.",
+        id=Slot.ECHO,
+        kind=Slot.ECHO,
+        date=Slot.ECHO,
+    ),
+    _t(
+        "feat.plan_exists",
+        _A,
+        "You already have study plan {id}. Say 'stop plan' first if you want a different one.",
+        id=Slot.ECHO,
+    ),
+    _t(
+        "feat.plan_today",
+        _A,
+        "Plan {id} ({kind}) for {date}: {pointer}. Days marked done so far: {n}.",
+        id=Slot.ECHO,
+        kind=Slot.ECHO,
+        date=Slot.ECHO,
+        pointer=Slot.ECHO,
+        n=Slot.INT,
+    ),
+    _t(
+        "feat.plan_done",
+        _A,
+        "Marked {date} as done for plan {id}. Days marked done so far: {n}.",
+        date=Slot.ECHO,
+        id=Slot.ECHO,
+        n=Slot.INT,
+    ),
+    _t(
+        "feat.plan_done_again",
+        _A,
+        "{date} is already marked for plan {id}. Days marked done: {n}.",
+        date=Slot.ECHO,
+        id=Slot.ECHO,
+        n=Slot.INT,
+    ),
+    _t(
+        "feat.plan_status",
+        _A,
+        "Plan {id} ({kind}) started {date}. Days marked done: {n}. Last marked: {last}.",
+        id=Slot.ECHO,
+        kind=Slot.ECHO,
+        date=Slot.ECHO,
+        n=Slot.INT,
+        last=Slot.ECHO,
+    ),
+    _t(
+        "feat.plan_none",
+        _A,
+        "You have no study plan. Say 'start a daf yomi plan' or 'start a parasha plan'.",
+    ),
+    _t("feat.plan_stopped", _A, "Done. Plan {id} is deleted.", id=Slot.ECHO),
+    _t(
+        "feat.bookmarks_added",
+        _A,
+        "Saved {n} bookmark(s):\n{lines}\nSay 'my bookmarks' to list them.",
+        n=Slot.INT,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.multi",
+        _A,
+        "I found {n} separate questions:\n{lines}\nCalendar pointers only - not teaching and "
+        "not a ruling.",
+        n=Slot.INT,
+        lines=Slot.BLOCK,
+    ),
+    _t(
+        "feat.multi_too_many",
+        _C,
+        "That is more than {n} questions at once. Please send up to {n} at a time.",
+        n=Slot.INT,
+    ),
+    _t(
+        "feat.prep_need_question",
+        _A,
+        "Send me the question first, then say 'prep my question' and I'll ask only for the "
+        "details that are missing.",
+    ),
+    _t(
+        "feat.prep_done",
+        _C,
+        "Details noted so far:\n{lines}\nI make no ruling on this. Say 'prepare this question "
+        "for my rabbi' for a summary you can send.",
         lines=Slot.BLOCK,
     ),
     # quotation -----------------------------------------------------------------------------------

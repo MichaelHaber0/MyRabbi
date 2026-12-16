@@ -1,4 +1,4 @@
-"""CostGuard: zero-spend enforcement. Refuses by default; billable categories never pass."""
+"""WhatsAppCostGuard: zero-spend enforcement. Refuses by default; billable categories never pass."""
 
 from __future__ import annotations
 
@@ -8,10 +8,10 @@ from pathlib import Path
 import pytest
 
 from myrabbi.transport.whatsapp import (
-    CostGuard,
     CostRefusedError,
     MessageCategory,
     OperatingMode,
+    WhatsAppCostGuard,
 )
 from tests.test_whatsapp_support import Clock
 
@@ -26,7 +26,7 @@ BILLABLE = [
 
 
 def test_default_guard_refuses_everything() -> None:
-    g = CostGuard()
+    g = WhatsAppCostGuard()
     for cat in MessageCategory:
         with pytest.raises(CostRefusedError) as ei:
             g.authorize(cat)
@@ -40,7 +40,7 @@ def test_default_guard_refuses_everything() -> None:
 def test_billable_categories_refused_in_every_mode(
     category: MessageCategory, mode: OperatingMode
 ) -> None:
-    g = CostGuard(mode=mode)
+    g = WhatsAppCostGuard(mode=mode)
     with pytest.raises(CostRefusedError) as ei:
         g.authorize(category)
     assert ei.value.reason == "billable_category"
@@ -49,7 +49,7 @@ def test_billable_categories_refused_in_every_mode(
 
 
 def test_business_initiated_refused_in_production_allowed_only_in_sandbox() -> None:
-    prod, sandbox = CostGuard(mode=PROD), CostGuard(mode=SANDBOX)
+    prod, sandbox = WhatsAppCostGuard(mode=PROD), WhatsAppCostGuard(mode=SANDBOX)
     with pytest.raises(CostRefusedError):
         prod.authorize(MessageCategory.BUSINESS_INITIATED)
     sandbox.authorize(MessageCategory.BUSINESS_INITIATED)
@@ -58,7 +58,7 @@ def test_business_initiated_refused_in_production_allowed_only_in_sandbox() -> N
 
 
 def test_service_replies_allowed_and_counted_by_category() -> None:
-    g = CostGuard(mode=PROD)
+    g = WhatsAppCostGuard(mode=PROD)
     g.authorize(MessageCategory.SERVICE, 3)
     g.authorize(MessageCategory.SERVICE)
     assert g.counts() == {MessageCategory.SERVICE: 4}
@@ -66,7 +66,7 @@ def test_service_replies_allowed_and_counted_by_category() -> None:
 
 
 def test_free_tier_cap_is_enforced_with_safety_margin() -> None:
-    g = CostGuard(mode=PROD, free_service_per_month=100, safety_margin=10)
+    g = WhatsAppCostGuard(mode=PROD, free_service_per_month=100, safety_margin=10)
     g.authorize(MessageCategory.SERVICE, 90)
     assert g.remaining_free() == 0
     with pytest.raises(CostRefusedError) as ei:
@@ -76,7 +76,7 @@ def test_free_tier_cap_is_enforced_with_safety_margin() -> None:
 
 
 def test_multipart_reservation_is_all_or_nothing() -> None:
-    g = CostGuard(mode=PROD, free_service_per_month=10, safety_margin=1)
+    g = WhatsAppCostGuard(mode=PROD, free_service_per_month=10, safety_margin=1)
     g.authorize(MessageCategory.SERVICE, 7)
     with pytest.raises(CostRefusedError):
         g.authorize(MessageCategory.SERVICE, 3)  # 7+3 > 9
@@ -86,7 +86,7 @@ def test_multipart_reservation_is_all_or_nothing() -> None:
 
 def test_rolling_window_frees_capacity_after_31_days() -> None:
     clock = Clock(1_750_000_000.0)
-    g = CostGuard(mode=PROD, free_service_per_month=10, safety_margin=0, clock=clock)
+    g = WhatsAppCostGuard(mode=PROD, free_service_per_month=10, safety_margin=0, clock=clock)
     g.authorize(MessageCategory.SERVICE, 10)
     clock.advance(30 * 86400)
     with pytest.raises(CostRefusedError):
@@ -98,17 +98,17 @@ def test_rolling_window_frees_capacity_after_31_days() -> None:
 
 def test_counts_persist_across_restart(tmp_path: Path) -> None:
     db = tmp_path / "cost.db"
-    g1 = CostGuard(db, mode=PROD, free_service_per_month=10, safety_margin=0)
+    g1 = WhatsAppCostGuard(db, mode=PROD, free_service_per_month=10, safety_margin=0)
     g1.authorize(MessageCategory.SERVICE, 10)
     g1.close()
-    g2 = CostGuard(db, mode=PROD, free_service_per_month=10, safety_margin=0)
+    g2 = WhatsAppCostGuard(db, mode=PROD, free_service_per_month=10, safety_margin=0)
     with pytest.raises(CostRefusedError):
         g2.authorize(MessageCategory.SERVICE)
     g2.close()
 
 
 def test_release_gives_back_only_definitely_unsent_units() -> None:
-    g = CostGuard(mode=PROD, free_service_per_month=10, safety_margin=0)
+    g = WhatsAppCostGuard(mode=PROD, free_service_per_month=10, safety_margin=0)
     r = g.authorize(MessageCategory.SERVICE, 4)
     g.release(r, 3)
     assert g.counts() == {MessageCategory.SERVICE: 1}
@@ -121,8 +121,8 @@ def test_nonzero_budget_and_nonzero_estimated_cost_refused() -> None:
     from myrabbi.errors import BudgetExceededError
 
     with pytest.raises(BudgetExceededError):
-        CostGuard(mode=PROD, budget_usd=Decimal("0.01"))
-    g = CostGuard(mode=PROD)
+        WhatsAppCostGuard(mode=PROD, budget_usd=Decimal("0.01"))
+    g = WhatsAppCostGuard(mode=PROD)
     with pytest.raises(CostRefusedError) as ei:
         g.authorize(MessageCategory.SERVICE, est_cost_usd=Decimal("0.0053"))
     assert ei.value.reason == "budget_zero_exceeded"
@@ -130,7 +130,7 @@ def test_nonzero_budget_and_nonzero_estimated_cost_refused() -> None:
 
 
 def test_invalid_units_refused() -> None:
-    g = CostGuard(mode=PROD)
+    g = WhatsAppCostGuard(mode=PROD)
     for units in (0, -1):
         with pytest.raises(CostRefusedError):
             g.authorize(MessageCategory.SERVICE, units)
@@ -139,14 +139,14 @@ def test_invalid_units_refused() -> None:
 
 def test_reported_charge_trips_persistent_kill_switch(tmp_path: Path) -> None:
     db = tmp_path / "cost.db"
-    g = CostGuard(db, mode=PROD)
+    g = WhatsAppCostGuard(db, mode=PROD)
     assert g.observe_status_pricing(billable=True, pricing_type="regular", category="marketing")
     assert g.tripped
     with pytest.raises(CostRefusedError) as ei:
         g.authorize(MessageCategory.SERVICE)
     assert ei.value.reason == "kill_switch"
     g.close()
-    g2 = CostGuard(db, mode=PROD)  # survives restart
+    g2 = WhatsAppCostGuard(db, mode=PROD)  # survives restart
     assert g2.tripped
     g2.clear_kill_switch_by_human()
     g2.authorize(MessageCategory.SERVICE)
@@ -165,7 +165,7 @@ def test_reported_charge_trips_persistent_kill_switch(tmp_path: Path) -> None:
     ],
 )
 def test_pricing_observation_matrix(billable: bool | None, ptype: str | None, trips: bool) -> None:
-    g = CostGuard(mode=PROD)
+    g = WhatsAppCostGuard(mode=PROD)
     assert (
         g.observe_status_pricing(billable=billable, pricing_type=ptype, category="service") is trips
     )

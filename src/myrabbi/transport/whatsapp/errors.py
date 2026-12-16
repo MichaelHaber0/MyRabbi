@@ -32,7 +32,7 @@ class UnsplittableMessageError(FailClosedError):
 
 
 class CostRefusedError(FailClosedError):
-    """The CostGuard refused a send (billable category, free tier exhausted, kill switch)."""
+    """The cost guard refused a send (billable category, free tier exhausted, kill switch)."""
 
     def __init__(self, reason: str) -> None:
         super().__init__(reason)
@@ -46,7 +46,20 @@ class OutboundIdReuseError(FailClosedError):
 class SendNotCompletedError(FailClosedError):
     """A send did not complete (refused, failed, unresolved or rate limited)."""
 
+    #: True only when the transport can PROVE nothing reached the provider: refused before any
+    #: request, rate limited, or a permanent failure with no part accepted. Ambiguous outcomes
+    #: (unresolved) and partial deliveries are False. Read by ``MessageProcessor`` (B-028 item 6).
+    nothing_sent: bool
+
     def __init__(self, reason: str, report: object | None = None) -> None:
         super().__init__(reason)
         self.reason = reason
         self.report = report
+        status = str(getattr(report, "status", ""))
+        accepted = getattr(report, "parts_accepted", 1)
+        self.nothing_sent = status in (
+            "refused",
+            "rate-limited",
+            "suppressed-opt-out",
+            "suppressed-blocked",
+        ) or (status == "failed" and accepted == 0)

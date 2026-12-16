@@ -405,9 +405,10 @@ def _pipeline(
     with verify_env() as env:
         deduper = InboundDeduper()
         audit = AuditLog(tmp / "audit.jsonl")
-        transport = MockWhatsAppTransport(env.sealer.verifier())
+        hasher = UserIdHasher(_PEPPER)
+        transport = MockWhatsAppTransport(env.sealer.verifier(), hasher=hasher)
         proc = MessageProcessor(
-            hasher=UserIdHasher(_PEPPER),
+            hasher=hasher,
             deduper=deduper,
             verifier=env.stack.verifier,
             authorizer=env.stack.authorizer,

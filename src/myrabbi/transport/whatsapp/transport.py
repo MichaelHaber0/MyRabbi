@@ -12,8 +12,9 @@ I3  An outbound id is sent at most once per part. A part that reached SENDING (r
     resolved only by a status webhook carrying our ``biz_opaque_callback_data``.
 I4  Only definite non-delivery (429 / 500 / 502 / 503 / documented "try again" error codes) is
     retried, with bounded exponential backoff and ``max_attempts``.
-I5  Opted-out users receive nothing, except the single fixed confirmation.
-I6  The CostGuard authorises every send (all parts reserved up front); billable => refused.
+I5  Opted-out users receive nothing, except the single fixed confirmation and the FIXED emergency
+    notice (sealed purpose). A platform-blocked user receives nothing at all (B-028 item 8).
+I6  The WhatsAppCostGuard authorises every send (all parts reserved up front); billable => refused.
 I7  Raw phone numbers live only in memory (retry queue); state, logs and audit use hashed ids.
 
 Live Cloud API behaviour is UNVERIFIED: this class has only ever talked to a local fake.
@@ -39,7 +40,7 @@ from myrabbi.privacy.ids import UserIdHasher
 from myrabbi.transport.base import WhatsAppTransport
 from myrabbi.transport.ratelimit import RateDecision, RateLimiter
 from myrabbi.transport.whatsapp.config import OperatingMode, WhatsAppConfig
-from myrabbi.transport.whatsapp.cost import CostGuard, MessageCategory, Reservation
+from myrabbi.transport.whatsapp.cost import MessageCategory, Reservation, WhatsAppCostGuard
 from myrabbi.transport.whatsapp.errors import (
     CostRefusedError,
     HttpClientNotConfiguredError,
@@ -53,7 +54,7 @@ from myrabbi.transport.whatsapp.http import HttpClient, HttpRequest, HttpRespons
 from myrabbi.transport.whatsapp.safe_replies import SafeReplies
 from myrabbi.transport.whatsapp.splitter import TEXT_LIMIT_UTF16, TextPart, split_sealed_text
 from myrabbi.transport.whatsapp.state import PartState, WhatsAppStateStore
-from myrabbi.validation.outbound import OutboundMessage, SealVerifier
+from myrabbi.validation.outbound import EMERGENCY_PURPOSE, OutboundMessage, SealVerifier
 
 log = logging.getLogger("myrabbi.transport.whatsapp")
 
@@ -77,6 +78,7 @@ class SendStatus(StrEnum):
     SENT = "sent"
     DUPLICATE_SUPPRESSED = "duplicate-suppressed"
     SUPPRESSED_OPT_OUT = "suppressed-opt-out"
+    SUPPRESSED_BLOCKED = "suppressed-blocked"  # platform block: nothing is sent, ever
     RETRY_SCHEDULED = "retry-scheduled"
     REFUSED = "refused"
     FAILED = "failed"
@@ -140,7 +142,7 @@ class WhatsAppCloudTransport(WhatsAppTransport):
         verifier: SealVerifier,
         hasher: UserIdHasher,
         state: WhatsAppStateStore,
-        guard: CostGuard,
+        guard: WhatsAppCostGuard,
         replies: SafeReplies,
         http: HttpClient | None = None,
         limiter: RateLimiter | None = None,
@@ -154,7 +156,8 @@ class WhatsAppCloudTransport(WhatsAppTransport):
         inflight_ttl_s: float = 3600.0,
         inflight_max: int = 1000,
     ) -> None:
-        super().__init__(verifier)
+        # every answer must be sealed FOR its recipient (B-028 item 1); fixed notices may be unbound
+        super().__init__(verifier, hasher=hasher, require_bound_answers=True)
         replies.verify_all(verifier)  # fail closed at start-up, not at first use
         self._cfg, self._hasher, self._state, self._guard = config, hasher, state, guard
         self._replies = replies
@@ -222,7 +225,7 @@ class WhatsAppCloudTransport(WhatsAppTransport):
 
     def process_due_retries(self) -> list[SendReport]:
         """Run retries whose backoff has elapsed. Call from a scheduler/timer. Each retry is
-        re-verified (seal) and re-authorised (CostGuard, consent, window) like a first send."""
+        re-verified (seal) and re-authorised (cost guard, consent, window) like a first send."""
         reports: list[SendReport] = []
         with self._lock:
             self._expire_inflight()
@@ -282,9 +285,20 @@ class WhatsAppCloudTransport(WhatsAppTransport):
 
         existing = self._state.outbound(oid)
         consent = self._state.consent_of(user)
-        if consent.opted_out:
-            # The single post-opt-out confirmation is the only thing an opted-out user may get
-            # (once; a retry of that same outbound id is the same single confirmation).
+        # Emergency policy (B-028 item 8, docs/WHATSAPP_ADAPTER.md 6.1): the FIXED emergency
+        # notice (sealed purpose) may reach a user who sent STOP, but never a user the platform
+        # reports as blocking/unreachable.
+        emergency = (
+            intent is SendIntent.REPLY
+            and message.purpose == EMERGENCY_PURPOSE
+            and message.kind == "notice"
+            and not message.recipient
+        )
+        if consent.platform_blocked:
+            return self._done(oid, user, SendStatus.SUPPRESSED_BLOCKED, "platform_blocked")
+        if consent.opted_out and not emergency:
+            # The single post-opt-out confirmation is the only other thing an opted-out user may
+            # get (once; a retry of that same outbound id is the same single confirmation).
             if not (
                 text == self._replies.opt_out_confirmation.text
                 and (existing is not None or self._state.consume_confirmation(user))
@@ -310,7 +324,11 @@ class WhatsAppCloudTransport(WhatsAppTransport):
                 user, now, self._cfg.window_s
             ):
                 return self._done(oid, user, SendStatus.REFUSED, "window_closed")
-            if self._limiter is not None and self._limiter.check(user) is not RateDecision.ALLOW:
+            if (
+                self._limiter is not None
+                and not emergency  # a referral is never rate limited (cost guard still applies)
+                and self._limiter.check(user) is not RateDecision.ALLOW
+            ):
                 return self._done(oid, user, SendStatus.RATE_LIMITED, "rate_limited")
             pending = list(parts)
             reservation = self._authorize(category, len(pending))

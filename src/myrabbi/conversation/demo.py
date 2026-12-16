@@ -25,10 +25,12 @@ from myrabbi.citations import Citation
 from myrabbi.classification.classifier import RuleClassifier
 from myrabbi.conversation import clarify
 from myrabbi.conversation.consent import ConsentLedger
+from myrabbi.conversation.features import Clock, FeatureRouter
 from myrabbi.conversation.handler import ConversationHandler, SessionProfileProvider
 from myrabbi.conversation.responder import ResearchResponder
 from myrabbi.conversation.state import SessionStore
 from myrabbi.graph import TorahGraph
+from myrabbi.hebcal.reminders import make_budget_hook
 from myrabbi.library.collections import CORE_POLICY
 from myrabbi.library.models import (
     Collection,
@@ -61,6 +63,7 @@ PINS = VersionPins(
     constitution_version="constitution-demo",
     authority_policy_version="authority-policy-demo-1",
 )
+MOCK_TRANSPORT_ID = "mock-whatsapp"  # in-memory: genuinely zero cost (the demo budget hook)
 REVIEWER_ID = "human/SYNTHETIC-reviewer-1"
 RULE = "synthetic rule: the widget is permitted on weekdays"
 REVIEWED_QUESTION = "is it permitted to use a synthetic widget today"
@@ -148,7 +151,8 @@ class DemoWorld:
         )
 
 
-def build_world(tmp: Path | None = None) -> DemoWorld:
+def build_world(tmp: Path | None = None, *, clock: Clock | None = None) -> DemoWorld:
+    """``clock`` (timezone-aware) fixes "now" for the calendar features (sample documents)."""
     tmp = tmp or Path(tempfile.mkdtemp(prefix="myrabbi-demo-"))
     store = LibraryStore(policy=CORE_POLICY)
     for w in ("Synthetic Learning", "Synthetic Law", "Synthetic Commentary"):
@@ -227,6 +231,14 @@ def build_world(tmp: Path | None = None) -> DemoWorld:
     consent = ConsentLedger(tmp / "consent.jsonl")
     sessions = SessionStore()
     classifier = RuleClassifier(retriever)
+    features = FeatureRouter(
+        data=data,
+        consent=consent,
+        profiles=profiles,
+        clock=clock or (lambda: datetime.now(UTC)),
+        budget=make_budget_hook({MOCK_TRANSPORT_ID}),
+        transport_id=MOCK_TRANSPORT_ID,
+    )
     handler = ConversationHandler(
         profiles=profiles,
         data=data,
@@ -235,14 +247,16 @@ def build_world(tmp: Path | None = None) -> DemoWorld:
         retriever=retriever,
         classifier=classifier,
         graph=graph,
+        features=features,
     )
     provider = SessionProfileProvider(profiles, consent, sessions)
     responder = ResearchResponder(retriever, engine, sessions, provider)
-    transport = MockWhatsAppTransport(sealer.verifier())
+    hasher = UserIdHasher(SecretStr("d" * 40))
+    transport = MockWhatsAppTransport(sealer.verifier(), hasher=hasher)
     audit_path = tmp / "audit.jsonl"
     deduper = InboundDeduper()
     processor = MessageProcessor(
-        hasher=UserIdHasher(SecretStr("d" * 40)),
+        hasher=hasher,
         deduper=deduper,
         verifier=stack.verifier,
         authorizer=stack.authorizer,

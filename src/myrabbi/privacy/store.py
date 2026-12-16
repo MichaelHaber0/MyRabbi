@@ -41,6 +41,14 @@ class UserDataStore:
         ).fetchone()
         return None if row is None else str(row[0])
 
+    def delete(self, ctx: UserContext, key: str) -> bool:
+        """Delete one of THIS user's keys (``ctx`` is the only user it can name)."""
+        cur = self._conn.execute(
+            "DELETE FROM user_data WHERE user_id = ? AND key = ?", (ctx.user_id, key)
+        )
+        self._conn.commit()
+        return cur.rowcount > 0
+
     def read_as(self, ctx: UserContext, owner_user_id: str, key: str) -> str | None:
         """Read ``owner_user_id``'s data on behalf of ``ctx``. Only allowed for self."""
         if owner_user_id != ctx.user_id:

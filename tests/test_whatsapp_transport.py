@@ -188,7 +188,7 @@ def test_outbound_id_cannot_be_reused_for_different_text(env: Env) -> None:
 def test_outbound_id_cannot_be_reused_for_another_user(env: Env) -> None:
     env.open_window(USER_B)
     env.transport.send_idempotent(USER_A, env.seal("hello"), "reuse2")
-    report = env.transport.send_idempotent(USER_B, env.seal("hello"), "reuse2")
+    report = env.transport.send_idempotent(USER_B, env.seal("hello", USER_B), "reuse2")
     assert report.status is SendStatus.REFUSED and len(env.api.requests) == 1
 
 
@@ -365,7 +365,7 @@ def test_window_closed_refuses_reply_and_open_window_boundary(env: Env) -> None:
 
 
 def test_no_inbound_means_no_window(env: Env) -> None:
-    r = env.transport.send_idempotent(USER_B, env.seal("x"), "nowin")
+    r = env.transport.send_idempotent(USER_B, env.seal("x", USER_B), "nowin")
     assert r.status is SendStatus.REFUSED and env.api.requests == []
 
 
@@ -390,7 +390,7 @@ def test_sandbox_mode_only_sends_to_allowlisted_users(tmp_path: Path) -> None:
     e.open_window(USER_A)
     e.open_window(USER_B)
     assert e.transport.send_idempotent(USER_A, e.seal("a"), "sb1").status is SendStatus.SENT
-    r = e.transport.send_idempotent(USER_B, e.seal("b"), "sb2")
+    r = e.transport.send_idempotent(USER_B, e.seal("b", USER_B), "sb2")
     assert r.status is SendStatus.REFUSED and r.reason == "not_allowlisted"
     assert len(e.api.requests) == 1
     e.close()
@@ -468,8 +468,12 @@ def test_default_transport_without_http_client_cannot_send(tmp_path: Path) -> No
 def test_malformed_recipient_is_refused(env: Env) -> None:
     for bad in ("", "abc", "12", "1" * 40):
         assert (
-            env.transport.send_idempotent(bad, env.seal("x"), "badrcpt").reason == "bad_recipient"
+            env.transport.send_idempotent(bad, env.replies.error, "badrcpt").reason
+            == "bad_recipient"
         )
+        # a message sealed for a user cannot be sent to an unrecognisable recipient at all
+        with pytest.raises(UnverifiedOutboundError):
+            env.transport.send_idempotent(bad, env.seal("x"), "badrcpt2")
     assert env.api.requests == []
 
 

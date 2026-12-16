@@ -10,7 +10,7 @@ from myrabbi.transport.whatsapp.consent import (
     ConsentIntent,
     classify_consent_intent,
 )
-from myrabbi.transport.whatsapp.cost import CostGuard, MessageCategory
+from myrabbi.transport.whatsapp.cost import MessageCategory, WhatsAppCostGuard
 from myrabbi.transport.whatsapp.dedupe import ErasableDeduper
 from myrabbi.transport.whatsapp.errors import (
     CostRefusedError,
@@ -58,7 +58,6 @@ __all__ = [
     "OPT_OUT_KEYWORDS",
     "RESUME_KEYWORDS",
     "ConsentIntent",
-    "CostGuard",
     "CostRefusedError",
     "ErasableDeduper",
     "ErasableRateLimiter",
@@ -92,6 +91,7 @@ __all__ = [
     "WebhookSummary",
     "WhatsAppCloudTransport",
     "WhatsAppConfig",
+    "WhatsAppCostGuard",
     "WhatsAppGateway",
     "WhatsAppStateStore",
     "classify_consent_intent",

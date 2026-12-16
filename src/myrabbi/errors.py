@@ -37,7 +37,13 @@ class CitationError(FailClosedError):
 
 
 class UnverifiedOutboundError(FailClosedError):
-    """Something tried to send content that did not pass the outbound validator."""
+    """Something tried to send content that did not pass the outbound validator.
+
+    ``nothing_sent`` is the transport-neutral marker the pipeline reads (B-028 item 6): True only
+    when the error proves that no byte reached the provider, so the inbound message may be
+    recorded as a retry-safe failure instead of an ambiguous send."""
+
+    nothing_sent = True
 
 
 class PaidProviderBlockedError(FailClosedError):

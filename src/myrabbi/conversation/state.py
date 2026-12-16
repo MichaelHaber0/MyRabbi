@@ -34,6 +34,9 @@ class Session:
     asked: list[str] = field(default_factory=list)
     uncertain: list[str] = field(default_factory=list)
     intent: str | None = None  # 'hypothetical' | 'practical'
+    # calendar/learning features: opaque ids, ISO dates, preset names. NEVER message text, except the
+    # short-lived multi-question list the user is choosing from (in memory only, like last_question).
+    feat: dict[str, object] = field(default_factory=dict)
     # quiz
     quiz_answer: str | None = None
     updated: float = field(default_factory=time.time)

@@ -139,8 +139,8 @@ def hasher() -> UserIdHasher:
 
 
 @pytest.fixture
-def transport(sealer: Sealer) -> MockWhatsAppTransport:
-    return MockWhatsAppTransport(sealer.verifier())
+def transport(sealer: Sealer, hasher: UserIdHasher) -> MockWhatsAppTransport:
+    return MockWhatsAppTransport(sealer.verifier(), hasher=hasher)
 
 
 @pytest.fixture

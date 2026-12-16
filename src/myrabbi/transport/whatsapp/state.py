@@ -40,6 +40,10 @@ class ConsentState:
     opted_out: bool = False
     proactive_opt_in: bool = False
     confirmation_pending: bool = False
+    platform_blocked: bool = False
+    """The PLATFORM reports the number cannot be reached by us (user blocked the business, or a
+    block-class delivery error). Unlike ``opted_out`` (the user's own STOP keyword) nothing may be
+    sent while it holds, emergency referrals included (B-028 item 8)."""
 
 
 @dataclass(frozen=True, slots=True)
@@ -119,6 +123,11 @@ class WhatsAppStateStore:
         self._backoff = backoff or (lambda attempt: 0.0)
         for ddl in _SCHEMA:
             self._conn.execute(ddl)
+        cols = {r[1] for r in self._conn.execute("PRAGMA table_info(consent)")}
+        if "platform_blocked" not in cols:  # databases created before B-028 item 8
+            self._conn.execute(
+                "ALTER TABLE consent ADD COLUMN platform_blocked INTEGER NOT NULL DEFAULT 0"
+            )
 
     def close(self) -> None:
         with self._lock:
@@ -129,8 +138,8 @@ class WhatsAppStateStore:
     def consent_of(self, user_id: str) -> ConsentState:
         with self._lock:
             row = self._conn.execute(
-                "SELECT opted_out, proactive_opt_in, confirmation_pending FROM consent "
-                "WHERE user_id=?",
+                "SELECT opted_out, proactive_opt_in, confirmation_pending, platform_blocked "
+                "FROM consent WHERE user_id=?",
                 (user_id,),
             ).fetchone()
         return ConsentState() if row is None else ConsentState(*(bool(v) for v in row))
@@ -164,6 +173,30 @@ class WhatsAppStateStore:
             cur = self._conn.execute(
                 "UPDATE consent SET opted_out=0, confirmation_pending=0, updated_at=? "
                 "WHERE user_id=? AND opted_out=1",
+                (self._clock(), user_id),
+            )
+        return cur.rowcount == 1
+
+    def mark_platform_blocked(self, user_id: str) -> bool:
+        """Record that the platform reports this user as unreachable/blocking us. True if new."""
+        with self._lock:
+            prev = self._conn.execute(
+                "SELECT platform_blocked FROM consent WHERE user_id=?", (user_id,)
+            ).fetchone()
+            self._conn.execute(
+                "INSERT INTO consent(user_id, platform_blocked, updated_at) VALUES(?,1,?) "
+                "ON CONFLICT(user_id) DO UPDATE SET platform_blocked=1, "
+                "updated_at=excluded.updated_at",
+                (user_id, self._clock()),
+            )
+        return prev is None or not prev[0]
+
+    def clear_platform_block(self, user_id: str) -> bool:
+        """Clear the block flag (delivery proof for this user, or an operator). True if cleared."""
+        with self._lock:
+            cur = self._conn.execute(
+                "UPDATE consent SET platform_blocked=0, updated_at=? WHERE user_id=? "
+                "AND platform_blocked=1",
                 (self._clock(), user_id),
             )
         return cur.rowcount == 1

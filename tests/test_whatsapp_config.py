@@ -10,12 +10,12 @@ from pydantic import SecretStr
 
 from myrabbi.errors import ConfigError
 from myrabbi.transport.whatsapp import (
-    CostGuard,
     HttpClientNotConfiguredError,
     HttpRequest,
     NullHttpClient,
     OperatingMode,
     WhatsAppConfig,
+    WhatsAppCostGuard,
 )
 from myrabbi.transport.whatsapp.config import (
     ENV_ACCESS_TOKEN,
@@ -160,4 +160,4 @@ def test_cost_guard_budget_must_be_zero() -> None:
     from myrabbi.errors import BudgetExceededError
 
     with pytest.raises(BudgetExceededError):
-        CostGuard(budget_usd=Decimal("1"))
+        WhatsAppCostGuard(budget_usd=Decimal("1"))

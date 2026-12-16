@@ -46,6 +46,12 @@ RESUME_KEYWORDS: frozenset[str] = frozenset(
         "התחל מחדש",
     }
 )
+PLATFORM_BLOCK_CODES: frozenset[int] = frozenset({130403, 131050})
+"""Delivery error codes treated as "the platform will not deliver to this user" (the user blocked
+the business or stopped receiving our messages). DRAFT and UNVERIFIED: taken from the "do not
+retry" guidance on Meta's public error-codes page (see docs/WHATSAPP_ADAPTER.md section 2); live
+semantics were never observed. Over-inclusion is the safe direction: a user flagged here is sent
+NOTHING, emergency referral included, until a human clears the flag."""
 _MAX_NORMALISED_LEN = 40
 
 

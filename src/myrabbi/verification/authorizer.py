@@ -143,12 +143,15 @@ class OutboundAuthorizer:
         later rabbi-reviewed). A PROMPT slot is refused unless it is exactly one of these."""
         self._prompts = self._prompts | frozenset(prompts)
 
-    def dialog(self, reply: DialogReply) -> OutboundMessage:
+    def dialog(self, reply: DialogReply, *, recipient: str = "") -> OutboundMessage:
         """Seal a TYPED conversation reply (Phase 3). The text is rendered HERE from the trusted
         template registry; the caller supplies only a template id, bounded slot values and the
         quotations to verify. There is no way to submit free text, and the categories that carry
         religious substance (explanations, reviewed answers, emergency notices) cannot be sealed
         through this method at all.
+
+        ``recipient`` (the user's pseudonymous id) binds the sealed text to that user so it cannot
+        be delivered to anyone else (B-028 item 1); the conversation pipeline always passes it.
         """
         if not isinstance(reply, DialogReply):
             raise VerificationBindingError("dialog accepts only a typed DialogReply")
@@ -180,7 +183,7 @@ class OutboundAuthorizer:
             raise VerificationBindingError("dialog text empty or too long")
         if has_authority_claim(re.sub(r"“[^”]*”", "", text)):
             raise VerificationBindingError("dialog text claims rabbinic authority")
-        return self._sealer.dialog(text)
+        return self._sealer.dialog(text, recipient=recipient, purpose=f"dialog:{reply.template}")
 
     # ---- decision ---------------------------------------------------------------
 
@@ -364,7 +367,9 @@ class OutboundAuthorizer:
             route=report.route,
             verdicts=(*ordered, l12),
             reasons=reasons,
-            message=self._sealer.seal_answer(text),
+            message=self._sealer.seal_answer(
+                text, recipient=req.user_hash, purpose=f"release:{level.value}"
+            ),
         )
 
     # ---- helpers -------------------------------------------------------------------

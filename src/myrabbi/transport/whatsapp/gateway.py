@@ -21,17 +21,23 @@ from datetime import UTC, datetime
 from typing import Any
 
 from myrabbi.audit import AuditEvent, AuditLog
+from myrabbi.emergency import detect_emergency
 from myrabbi.errors import FailClosedError
 from myrabbi.privacy.ids import UserContext, UserIdHasher
 from myrabbi.transport.base import InboundMessage
 from myrabbi.transport.whatsapp.config import WhatsAppConfig
-from myrabbi.transport.whatsapp.consent import ConsentIntent, classify_consent_intent
-from myrabbi.transport.whatsapp.cost import CostGuard
+from myrabbi.transport.whatsapp.consent import (
+    PLATFORM_BLOCK_CODES,
+    ConsentIntent,
+    classify_consent_intent,
+)
+from myrabbi.transport.whatsapp.cost import WhatsAppCostGuard
 from myrabbi.transport.whatsapp.dedupe import ErasableDeduper
 from myrabbi.transport.whatsapp.errors import WebhookRejectedError
 from myrabbi.transport.whatsapp.payload import (
     SILENT_KINDS,
     ParsedWebhook,
+    ReceiptStatus,
     StatusEvent,
     UnsupportedInbound,
     UnsupportedKind,
@@ -75,6 +81,8 @@ class WebhookSummary:
     dropped_stale: int = 0
     errors: int = 0
     charges_reported: int = 0
+    platform_blocks: int = 0
+    emergency_referrals: int = 0
 
 
 @dataclass(frozen=True, slots=True)
@@ -94,13 +102,15 @@ class WhatsAppGateway:
         state: WhatsAppStateStore,
         deduper: ErasableDeduper,
         transport: WhatsAppCloudTransport,
-        guard: CostGuard,
+        guard: WhatsAppCostGuard,
         replies: SafeReplies,
         handler: InboundHandler,
         audit: AuditLog | None = None,
         erasable_limiters: Sequence[SupportsForget] = (),
+        platform_block_codes: frozenset[int] = PLATFORM_BLOCK_CODES,
         clock: Callable[[], float] = time.time,
     ) -> None:
+        self._block_codes = platform_block_codes
         self._cfg, self._hasher, self._state, self._deduper = config, hasher, state, deduper
         self._transport, self._guard, self._replies = transport, guard, replies
         self._handler, self._audit, self._limiters = handler, audit, tuple(erasable_limiters)
@@ -195,6 +205,16 @@ class WhatsAppGateway:
                 user_id = self._hasher.context_for(ev.recipient_id).user_id
             except FailClosedError:
                 user_id = None
+        # The platform says it will not deliver to this user: from now on NOTHING is sent to them
+        # (emergency referral included) until a human clears the flag (B-028 item 8).
+        if (
+            user_id is not None
+            and ev.status is ReceiptStatus.FAILED
+            and ev.error_code in self._block_codes
+            and self._state.mark_platform_blocked(user_id)
+        ):
+            summary.platform_blocks += 1
+            self._audit_event("wa_consent", user_id, "platform-block", code=ev.error_code or 0)
         applied = self._state.apply_status(ev, user_id)
         if applied.recorded:
             summary.statuses_recorded += 1
@@ -215,7 +235,7 @@ class WhatsAppGateway:
             summary.dropped_malformed += 1
             return
         mid = msg.provider_message_id
-        if not self._deduper.claim(mid):
+        if not self._deduper.claim(mid, ctx.user_id):
             summary.duplicates += 1
             self._audit_event("wa_inbound", ctx.user_id, "duplicate")
             return
@@ -231,6 +251,8 @@ class WhatsAppGateway:
         if consent.opted_out:
             summary.suppressed += 1
             self._audit_event("wa_inbound", ctx.user_id, "suppressed-opt-out")
+            if not consent.platform_blocked:
+                self._emergency_referral(msg, ctx, summary)
             self._deduper.complete(mid)
             return
         self._touch_window(ctx, msg)
@@ -239,6 +261,29 @@ class WhatsAppGateway:
             self._handler(msg)
         self._deduper.complete(mid)
         summary.processed += 1
+
+    def _emergency_referral(
+        self, msg: InboundMessage, ctx: UserContext, summary: WebhookSummary
+    ) -> None:
+        """A user who sent STOP (and is NOT platform-blocked) writes something that looks like an
+        emergency: answer with the FIXED emergency notice only (docs/WHATSAPP_ADAPTER.md 6.1).
+        Nothing else about the message is processed, stored or answered. Any failure here means
+        silence (the STOP stands); the detector is pure and the notice is pre-sealed."""
+        mid = msg.provider_message_id
+        try:
+            det = detect_emergency(msg.text)
+            notice = self._replies.emergency_for(det.lang) if det is not None else None
+        except Exception:  # detector bug: STOP stands, nothing is sent
+            return
+        if notice is None:
+            return
+        self._touch_window(ctx, msg)
+        self._deduper.mark_sending(mid)
+        report = self._transport.send_idempotent(
+            msg.sender_id, notice, derive_outbound_id(mid, 0), intent=SendIntent.REPLY
+        )
+        summary.emergency_referrals += 1
+        self._audit_event("wa_emergency_referral", ctx.user_id, report.status.value)
 
     def _on_opt_out(self, msg: InboundMessage, ctx: UserContext, summary: WebhookSummary) -> None:
         mid = msg.provider_message_id
@@ -269,7 +314,7 @@ class WhatsAppGateway:
             summary.dropped_malformed += 1
             return
         mid = un.provider_message_id
-        if not self._deduper.claim(mid):
+        if not self._deduper.claim(mid, ctx.user_id):
             summary.duplicates += 1
             return
         self._state.index_inbound(mid, ctx.user_id)
@@ -315,7 +360,7 @@ class WhatsAppGateway:
         window, receipts, outbound state, inbound-id index, webhook de-dup rows, rate-limit
         buckets, in-memory retry material). Idempotent."""
         ids: Iterable[str] = self._state.inbound_ids_of(ctx.user_id)
-        dedupe_rows = self._deduper.forget(ids)
+        dedupe_rows = self._deduper.forget(ids) + self._deduper.forget_user(ctx.user_id)
         rows = self._state.erase_user(ctx.user_id)
         buckets = sum(lim.forget(ctx.user_id) for lim in self._limiters)
         retries = self._transport.forget_user(ctx.user_id)

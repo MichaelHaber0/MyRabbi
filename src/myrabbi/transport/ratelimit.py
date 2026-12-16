@@ -3,12 +3,14 @@
 Fails closed: a limited request is not processed. To avoid amplification, the user gets the
 fixed "slow down" notice at most once per ``notice_every_s``; further excess is dropped silently.
 Limitation: this base class is per process and resets on restart; production uses
-``PersistentRateLimiter`` below.
+``PersistentRateLimiter`` below. All state is guarded by a lock (thread-safe) and ``forget``
+erases one user's bucket (B-028 items 3-4).
 """
 
 from __future__ import annotations
 
 import sqlite3
+import threading
 import time
 from collections.abc import Callable
 from dataclasses import dataclass
@@ -50,6 +52,7 @@ class RateLimiter:
         self._u = (float(per_user_burst), per_user_per_minute / 60.0)
         self._g = (float(global_burst), global_per_minute / 60.0)
         self._notice_every, self._max_users, self._clock = notice_every_s, max_users, clock
+        self._lock = threading.RLock()
         self._users: dict[str, _Bucket] = {}
         now = clock()
         self._global = _Bucket(self._g[0], now)
@@ -61,6 +64,15 @@ class RateLimiter:
         b.updated = now
 
     def check(self, user_id: str) -> RateDecision:
+        with self._lock:
+            return self._check(user_id)
+
+    def forget(self, user_id: str) -> int:
+        """Erase this user's bucket (right to erasure, C10). Returns how many records went."""
+        with self._lock:
+            return 1 if self._users.pop(user_id, None) is not None else 0
+
+    def _check(self, user_id: str) -> RateDecision:
         now = self._clock()
         if len(self._users) >= self._max_users and user_id not in self._users:
             self._evict(now)
@@ -127,18 +139,27 @@ class PersistentRateLimiter(RateLimiter):
         )
 
     def check(self, user_id: str) -> RateDecision:
-        try:
-            if user_id not in self._users:
-                b = self._load(user_id)
-                if b is not None:
-                    self._users[user_id] = b
-            decision = super().check(user_id)
-            if user_id in self._users:
-                self._save(user_id, self._users[user_id])
-            self._save(self._GLOBAL, self._global)
-            return decision
-        except sqlite3.Error:
-            return RateDecision.LIMITED_SILENT  # fail closed
+        with self._lock:
+            try:
+                if user_id not in self._users:
+                    b = self._load(user_id)
+                    if b is not None:
+                        self._users[user_id] = b
+                decision = self._check(user_id)
+                if user_id in self._users:
+                    self._save(user_id, self._users[user_id])
+                self._save(self._GLOBAL, self._global)
+                return decision
+            except sqlite3.Error:
+                return RateDecision.LIMITED_SILENT  # fail closed
+
+    def forget(self, user_id: str) -> int:
+        """Erase this user's bucket from memory AND the database."""
+        with self._lock:
+            n = super().forget(user_id)
+            cur = self._db.execute("DELETE FROM buckets WHERE user=?", (user_id,))
+            return n + max(cur.rowcount, 0)
 
     def close(self) -> None:
-        self._db.close()
+        with self._lock:
+            self._db.close()

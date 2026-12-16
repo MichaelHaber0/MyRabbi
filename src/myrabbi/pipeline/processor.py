@@ -127,9 +127,20 @@ class MessageProcessor:
         self._profiles: ProfileProvider = profiles or NoProfiles()
 
     def _send(self, message_id: str, recipient: str, message: OutboundMessage) -> None:
-        """Record SENDING before the transport call so a crash here is never re-sent."""
+        """Record SENDING before the transport call so a crash here is never re-sent.
+
+        If the transport raises, the inbound id gets a terminal state instead of staying SENDING
+        by accident (B-028 item 6): FAILED when the error PROVES nothing was sent
+        (``nothing_sent``), otherwise it stays SENDING because the outcome is unknown. Either
+        way a redelivery is a duplicate, so a message is never sent twice automatically."""
         self._deduper.mark_sending(message_id)
-        self._transport.send(recipient, message)
+        try:
+            self._transport.send(recipient, message)
+        except BaseException as exc:
+            if getattr(exc, "nothing_sent", False) is True:
+                with contextlib.suppress(Exception):
+                    self._deduper.mark_failed(message_id)
+            raise
         self._deduper.complete(message_id)
 
     def _notice(self, message_id: str, recipient: str, kind: NoticeKind) -> None:
@@ -149,6 +160,8 @@ class MessageProcessor:
                 pass
         with contextlib.suppress(Exception):
             ctx = self._hasher.context_for(sender)
+            with contextlib.suppress(Exception):
+                self._deduper.attach_user(mid, ctx.user_id)
             self._audit.append(
                 AuditEvent(
                     kind="inbound",
@@ -161,7 +174,13 @@ class MessageProcessor:
         message = self._authorizer.emergency_notice(det.lang)
         with contextlib.suppress(Exception):
             self._deduper.mark_sending(mid)
-        self._transport.send(sender, message)
+        try:
+            self._transport.send(sender, message)
+        except BaseException as exc:
+            if getattr(exc, "nothing_sent", False) is True:
+                with contextlib.suppress(Exception):
+                    self._deduper.mark_failed(mid)
+            raise
         with contextlib.suppress(Exception):
             self._deduper.complete(mid)
         return Outcome.EMERGENCY
@@ -195,7 +214,7 @@ class MessageProcessor:
             load_constitution()  # C12: re-verify the pinned constitution before acting
             ctx = self._hasher.context_for(sender)
 
-            if not self._deduper.claim(inbound.provider_message_id):
+            if not self._deduper.claim(inbound.provider_message_id, ctx.user_id):
                 self._audit.append(
                     AuditEvent(kind="inbound", user_hash=ctx.user_id, outcome="duplicate")
                 )
@@ -239,7 +258,7 @@ class MessageProcessor:
                             detail={"template": reply.template},
                         )
                     )
-                    self._send(mid, sender, self._authorizer.dialog(reply))
+                    self._send(mid, sender, self._authorizer.dialog(reply, recipient=ctx.user_id))
                     return Outcome.DIALOG
                 if isinstance(reply, Reroute):
                     text = reply.text  # system-generated text, re-enters the verified path

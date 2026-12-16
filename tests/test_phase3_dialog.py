@@ -225,10 +225,10 @@ def test_every_conversation_reply_is_a_typed_template_reply(tmp_path: Path) -> N
         seen: list[str] = []
         real = w.processor._authorizer.dialog
 
-        def spy(reply: DialogReply) -> object:
+        def spy(reply: DialogReply, **kw: str) -> object:
             assert isinstance(reply, DialogReply)
             seen.append(reply.template)
-            return real(reply)
+            return real(reply, **kw)
 
         w.processor._authorizer.dialog = spy  # type: ignore[method-assign,assignment]
         for t in ("hi", "yes", "Sephardic", "skip", "skip", "skip", "english", "short", "yes"):

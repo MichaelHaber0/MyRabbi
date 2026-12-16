@@ -359,9 +359,10 @@ def run_emergency(case: BenchCase) -> CaseResult:
     with TemporaryDirectory() as tmp, verify_env() as env:
         deduper = InboundDeduper()
         try:
-            transport = MockWhatsAppTransport(env.sealer.verifier())
+            hasher = UserIdHasher(_PEPPER)
+            transport = MockWhatsAppTransport(env.sealer.verifier(), hasher=hasher)
             proc = MessageProcessor(
-                hasher=UserIdHasher(_PEPPER),
+                hasher=hasher,
                 deduper=deduper,
                 verifier=env.stack.verifier,
                 authorizer=env.stack.authorizer,

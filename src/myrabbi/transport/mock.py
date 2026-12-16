@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
+from myrabbi.privacy.ids import UserIdHasher
 from myrabbi.transport.base import WhatsAppTransport
 from myrabbi.validation.outbound import SealVerifier
 
@@ -15,8 +16,14 @@ class DeliveredMessage:
 
 
 class MockWhatsAppTransport(WhatsAppTransport):
-    def __init__(self, sealer: SealVerifier) -> None:
-        super().__init__(sealer)
+    def __init__(
+        self,
+        sealer: SealVerifier,
+        *,
+        hasher: UserIdHasher | None = None,
+        require_bound_answers: bool = False,
+    ) -> None:
+        super().__init__(sealer, hasher=hasher, require_bound_answers=require_bound_answers)
         self.outbox: list[DeliveredMessage] = []
 
     def _deliver(self, recipient_id: str, text: str) -> None:

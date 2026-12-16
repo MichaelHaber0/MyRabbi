@@ -21,7 +21,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import UTC, datetime
 from enum import StrEnum
 from typing import Any
@@ -84,7 +84,7 @@ class ReceiptStatus(StrEnum):
 @dataclass(frozen=True, slots=True)
 class UnsupportedInbound:
     provider_message_id: str
-    sender_id: str
+    sender_id: str = field(repr=False)  # raw number: never in repr/logs (B-028 item 5)
     kind: UnsupportedKind
     received_at: datetime
 
@@ -94,7 +94,7 @@ class StatusEvent:
     provider_message_id: str
     status: ReceiptStatus
     timestamp: datetime
-    recipient_id: str | None
+    recipient_id: str | None = field(repr=False)  # raw number: never in repr/logs
     callback_data: str | None
     error_code: int | None
     pricing_billable: bool | None

@@ -1,6 +1,5 @@
-"""Rate limiters with per-user erasure. Thin subclasses of ``transport.ratelimit``: they add a
-``forget`` hook only (the base classes have no erase path). Subclassing is used rather than
-editing ``transport/ratelimit.py``."""
+"""Rate limiters with per-user erasure. ``forget`` now lives on the base classes in
+``transport.ratelimit`` (B-028 item 4); these subclasses are kept for existing imports."""
 
 from __future__ import annotations
 
@@ -14,12 +13,8 @@ class SupportsForget(Protocol):
 
 
 class ErasableRateLimiter(PersistentRateLimiter):
-    def forget(self, user_id: str) -> int:
-        n = 1 if self._users.pop(user_id, None) is not None else 0
-        cur = self._db.execute("DELETE FROM buckets WHERE user=?", (user_id,))
-        return n + max(cur.rowcount, 0)
+    """Alias of :class:`PersistentRateLimiter` (which is itself erasable)."""
 
 
 class InMemoryErasableRateLimiter(RateLimiter):
-    def forget(self, user_id: str) -> int:
-        return 1 if self._users.pop(user_id, None) is not None else 0
+    """Alias of :class:`RateLimiter` (which is itself erasable)."""
