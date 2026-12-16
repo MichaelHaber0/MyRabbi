@@ -1,0 +1,36 @@
+{
+ "format": "myrabbi-review-package-v1",
+ "package_id": "demo-hebrew-question",
+ "topic": "demo-topic",
+ "language": "he",
+ "question": "האם מותר להשתמש בווידג'ט סינתטי היום? (שאלה להדגמה בלבד)",
+ "sources": [
+  {
+   "ref": "Synthetic Demo Law 2:1",
+   "version_title": "Synthetic Demo Edition HE",
+   "language": "he",
+   "license_label": "Public Domain (synthetic)",
+   "text": "כלל סינתטי להדגמה בלבד: מותר להשתמש בווידג'ט בימי חול, ואסור ביום המנוחה הסינתטי."
+  }
+ ],
+ "draft_components": [
+  {
+   "kind": "summary",
+   "origin": "model",
+   "generator": "demo-model (synthetic)",
+   "text": "טיוטה סינתטית: לפי הכלל הסינתטי מותר להשתמש בווידג'ט בימי חול."
+  }
+ ],
+ "proposed_scope": {
+  "communities": [
+   "synthetic-community-b"
+  ],
+  "authority_policy_version": "authority-policy-demo-1"
+ },
+ "reviewer_must_define": [
+  "נוסח התשובה (נכתב בידי הרב)",
+  "לאילו קהילות ופוסקים היא חלה"
+ ],
+ "synthetic": true,
+ "notes": "חבילת הדגמה. תוכן סינתטי בלבד."
+}

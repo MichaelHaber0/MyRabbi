@@ -162,6 +162,14 @@ class ReviewedAnswerLibrary:
     def __len__(self) -> int:
         return len(self._entries)
 
+    def entries(self) -> tuple[ReviewedAnswer, ...]:
+        """Every stored version, ordered by (answer_id, version). Read-only (for reviewer UIs)."""
+        return tuple(sorted(self._entries.values(), key=lambda e: (e.answer_id, e.version)))
+
+    def revocations(self) -> tuple[Revocation, ...]:
+        """Every recorded revocation, in order. Read-only (for reviewer UIs)."""
+        return tuple(self._revocations)
+
     def is_revoked(self, answer_id: str, version: int) -> bool:
         return any(
             r.answer_id == answer_id and (r.version is None or r.version == version)

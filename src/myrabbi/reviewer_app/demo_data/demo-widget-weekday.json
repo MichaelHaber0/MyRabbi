@@ -1,0 +1,64 @@
+{
+ "format": "myrabbi-review-package-v1",
+ "package_id": "demo-widget-weekday",
+ "topic": "demo-topic",
+ "language": "en",
+ "question": "DEMO: is it permitted to use a synthetic widget today?",
+ "question_variants": [
+  "DEMO: may a synthetic widget be used on a weekday?"
+ ],
+ "sources": [
+  {
+   "ref": "Synthetic Demo Law 1:1",
+   "version_title": "Synthetic Demo Edition A",
+   "language": "en",
+   "license_label": "Public Domain (synthetic)",
+   "text": "Synthetic rule: the widget is permitted on weekdays and forbidden on the synthetic rest day."
+  },
+  {
+   "ref": "Synthetic Demo Law 1:1",
+   "version_title": "Synthetic Demo Edition B",
+   "language": "en",
+   "license_label": "Public Domain (synthetic)",
+   "text": "Synthetic rule: the widget is permitted on weekdays (variant wording), subject to the synthetic exception for storms."
+  }
+ ],
+ "draft_components": [
+  {
+   "kind": "summary",
+   "origin": "model",
+   "generator": "demo-model (synthetic)",
+   "text": "The synthetic widget may be used on weekdays according to the synthetic rule."
+  },
+  {
+   "kind": "caveat",
+   "origin": "engineering",
+   "generator": "demo-engineering",
+   "text": "Edition B mentions a storm exception that Edition A does not."
+  }
+ ],
+ "proposed_scope": {
+  "communities": [
+   "synthetic-community-a"
+  ],
+  "primary_authorities": [
+   "synthetic-posek-a"
+  ],
+  "exceptions": [
+   {
+    "key": "storm",
+    "value": "yes",
+    "note": "synthetic storm exception",
+    "must_ask": true
+   }
+  ],
+  "authority_policy_version": "authority-policy-demo-1"
+ },
+ "reviewer_must_define": [
+  "wording of the answer (written by the reviewer)",
+  "which communities / authorities it applies to",
+  "exceptions"
+ ],
+ "synthetic": true,
+ "notes": "DEMO package. Synthetic content only."
+}

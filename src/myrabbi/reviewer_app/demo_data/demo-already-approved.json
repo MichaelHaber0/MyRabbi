@@ -1,0 +1,32 @@
+{
+ "format": "myrabbi-review-package-v1",
+ "package_id": "demo-already-approved",
+ "topic": "demo-topic",
+ "language": "en",
+ "question": "DEMO: may a synthetic gadget be stored in the synthetic cellar?",
+ "sources": [
+  {
+   "ref": "Synthetic Demo Law 4:1",
+   "version_title": "Synthetic Demo Edition A",
+   "language": "en",
+   "license_label": "Public Domain (synthetic)",
+   "text": "Synthetic rule: a gadget may be stored in the cellar if the cellar is dry."
+  }
+ ],
+ "draft_components": [
+  {
+   "kind": "summary",
+   "origin": "model",
+   "generator": "demo-model (synthetic)",
+   "text": "A synthetic gadget may be stored in a dry synthetic cellar."
+  }
+ ],
+ "proposed_scope": {
+  "communities": [
+   "synthetic-community-a"
+  ],
+  "authority_policy_version": "authority-policy-demo-1"
+ },
+ "synthetic": true,
+ "notes": "DEMO package; signed by the synthetic demo reviewer when the demo workspace is built."
+}
