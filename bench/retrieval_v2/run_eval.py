@@ -38,6 +38,7 @@ OFF = dict(
     commentary_base=False,
     followup=False,
     authority=False,
+    quote_pin=False,
 )
 CONFIGS: dict[str, NLConfig] = {
     "or_raw": NLConfig(**OFF),  # plain OR of all tokens, bm25 order (the V1 'any_term' baseline)

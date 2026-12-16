@@ -79,16 +79,29 @@ Peak RSS of the retriever process: 69.3 MB; extra index: `lex.db` 82 MB; the cor
 | topical_he | 29 | 0.03 | 0.03 | 0.21 | 0.21 |
 | translit | 48 | 0.04 | 0.04 | 0.40 | 0.42 |
 
+
+## 3b. Verbatim-quote pin (added after the tables above; final default configuration)
+
+After the per-category dev table showed regressions on verbatim-quote queries, a **quote pin** was added (`NLConfig.quote_pin`, `RankParams.quote_pin`): for queries of at least 5 tokens, a candidate segment that contains at least 80% of the query's token sequence as one contiguous run receives a bonus. It is a generic check (the query is a near-verbatim quotation of the segment), not tuned to a benchmark id. It changes only candidates that contain the quotation. Results (`results/dev_quotepin.json`, `results/heldout_quotepin.json`; the pre-pin files are kept as `*_before_quotepin.json`):
+
+| Config | S@1 | S@5 | S@10 | anyS@10 | MRR | p50 ms | p95 ms |
+|---|---|---|---|---|---|---|---|
+| full + quote pin, dev (n=772) | 0.316 | 0.506 | 0.562 | 0.635 | 0.404 | 388.3 | 1756.4 |
+| full + quote pin, held-out (n=168) | 0.333 | 0.500 | 0.548 | 0.613 | 0.411 | 361.4 | 1529.5 |
+
+Per category (dev, S@10 before to after): quote_en 0.88 to 0.90 (S@1 0.70 to 0.90), quote_halacha_en 0.80 to 0.93 (S@1 0.53 to 0.88), quote_mishnah_en 0.80 to 0.89 (S@1 0.53 to 0.80); no other category changed by more than 0.005. **Disclosure:** the held-out split was therefore run twice (before and after the pin); the pin was designed from dev results only, and the held-out numbers are reported for both runs. Held-out S@10 0.518 to 0.548, S@1 0.238 to 0.333. The remaining quote misses are 4-7 token fragments of very common phrases (for example "In that day shall there be a") whose gold verse is one arbitrary occurrence among many; plain OR scores higher on those only because of bm25 length effects. They are not fixable without inventing a preference.
+
 ## 4. Honest reading
 
-* **Improvement is real but modest and uneven.** Dev S@10 0.408 (plain OR) to 0.548, S@5 0.369 to 0.483; held-out agrees (0.429 to 0.518 against `or_stop`). Natural-language, multi-source, derived-commentary, authority-derived, halacha and transliteration categories improve most (e.g. translit 0.04 to 0.40, multi_source 0.08 to 0.58, authority_derived 0.11 to 0.52).
-* **Regressions.** Verbatim-quote queries and Gemara/Aramaic categories got worse than plain OR (quote_en 0.99 to 0.88, quote_mishnah_en 0.91 to 0.80, gemara_en 0.47 to 0.20, aramaic_gemara 0.92 to 0.75, talmud_en 0.17 to 0.00; the last categories have very small n). Stopword removal and concept reweighting hurt exact-phrase queries. A phrase-match pin for verbatim quotes is the obvious next fix and is NOT done.
+* **Improvement is real but modest and uneven.** Dev S@10 0.408 (plain OR) to 0.548 (0.562 with the quote pin), S@5 0.369 to 0.483 (0.506); held-out agrees (0.429 for `or_stop` to 0.518, 0.548 with the pin). Natural-language, multi-source, derived-commentary, authority-derived, halacha and transliteration categories improve most (e.g. translit 0.04 to 0.40, multi_source 0.08 to 0.58, authority_derived 0.11 to 0.52).
+* **Regressions.** Verbatim-quote queries and Gemara/Aramaic categories got worse than plain OR (quote_en 0.99 to 0.88, quote_mishnah_en 0.91 to 0.80, gemara_en 0.47 to 0.20, aramaic_gemara 0.92 to 0.75, talmud_en 0.17 to 0.00; the last categories have very small n). Stopword removal and concept reweighting hurt exact-phrase queries. A quote pin was added afterwards (section 3b) and recovers most of it; Gemara categories still regress.
 * **Expansion without rescoring hurts**: `+translit` (lexicon + morphology + transliteration, unscored) falls to 0.273; the gain only appears once concept-coverage scoring, routing and commentary-base proposals are in.
 * **Natural-language topical questions remain poor** (topical_en 0.22, topical_he 0.21, en_nl 0.23, he_nl 0.14): lexical matching cannot bridge question words to verse-level text. Dense retrieval was not run on the full index (a full embedding index does not fit this machine: ~5 GB free disk, 4 CPUs); Phase 2 measured bge-m3 only on a subset.
 * **Rank fusion was tested and rejected**: RRF of `or_raw` and `full` gave S@10 0.483 against 0.548 for `full` (S@1 +0.012, S@5 -0.079); latency doubles. Not adopted.
 * **Weight tuning was tried and abandoned**: a dev-only grid search over ranking weights improved dev S@10 by about 0.006, which is within noise; defaults were left unchanged to avoid overfitting.
 * **Abstention signal is weak**: AUROC of top-coverage for answerable vs unanswerable queries is 0.63-0.66. It is exposed as `Evidence` for the research agent but MUST NOT be used as a gate (D-060 stands).
 * **Dense / local rerank / hybrid with embeddings: NOT re-evaluated in Phase 3** beyond the Phase 2 results (RETRIEVAL_BENCH_V1.md: hybrid and rerank 0.30-0.34 on a small subset, bge-m3 0.582 on a different subset); those numbers are not comparable to this table.
+* Remaining weak areas: Gemara/Aramaic categories (gemara_en 0.20, talmud_en 0.00, small n) and all natural-language topical questions.
 * 90% S@10 on an independently reviewed benchmark is NOT claimed. Labels are engineering-authored; a rabbi-reviewed gold set is still needed (B-027).
 
 ## 5. Reproduce

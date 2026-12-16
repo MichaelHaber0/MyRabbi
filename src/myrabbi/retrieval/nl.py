@@ -50,6 +50,7 @@ class RankParams:
     link_factor: float = 0.97
     base_factor: float = 0.9
     base_support: float = 0.08
+    quote_pin: float = 1.0
 
 
 @dataclass(frozen=True)
@@ -64,6 +65,9 @@ class NLConfig:
     commentary_base: bool = True
     followup: bool = True
     authority: bool = True
+    quote_pin: bool = True
+    quote_min_tokens: int = 5
+    quote_min_share: float = 0.8
     per_scope_limit: int = 60
     pool: int = 2500
     max_terms: int = 140
@@ -107,6 +111,7 @@ class Raw:
     matched: tuple[str, ...]
     work_id: str
     language: str
+    quote: float = 0.0  # share of the query's token sequence found contiguously in the segment
 
 
 @dataclass
@@ -206,6 +211,21 @@ _ROUTES: dict[QType, dict[str, float]] = {
     },
     QType.AUTHORITY: {"text": 0.8, "tcomm": 0.8, "halacha": 0.8, "talmud": 0.6, "mishnah": 0.6},
 }
+
+
+def _longest_run(q: list[str], doc: list[str]) -> int:
+    """Length of the longest contiguous run of ``q`` tokens that appears in ``doc``."""
+    best = 0
+    prev = [0] * (len(doc) + 1)
+    for qt in q:
+        cur = [0] * (len(doc) + 1)
+        for j, dt in enumerate(doc, 1):
+            if dt == qt:
+                cur[j] = prev[j - 1] + 1
+                if cur[j] > best:
+                    best = cur[j]
+        prev = cur
+    return best
 
 
 def _merge(ranges: list[tuple[int, int]]) -> list[tuple[int, int]]:
@@ -385,6 +405,11 @@ class NLRetriever:
             if cfg.phrase_bonus
             else []
         )
+        qtoks: list[str] = []
+        if cfg.quote_pin:
+            qtoks = search_form(query).split()
+            if len(qtoks) < cfg.quote_min_tokens:
+                qtoks = []
         per_set: dict[str, list[tuple[int, int]]] = {}
         for gidx, (rowid, _bm) in enumerate(self._pool(match, cfg.pool)):
             sc = self._lex.scope_of(rowid)
@@ -406,10 +431,13 @@ class NLRetriever:
                 ).fetchone()
                 if sc is None or row is None:
                     continue
-                cov, bonus = 0.0, 0.0
+                cov, bonus, quote = 0.0, 0.0, 0.0
                 matched: tuple[str, ...] = ()
-                if cfg.coverage:
+                if cfg.coverage or qtoks:
                     doc = search_form(row[1]).split()
+                    if qtoks:
+                        quote = _longest_run(qtoks, doc) / len(qtoks)
+                if cfg.coverage:
                     dset = set(doc)
                     got = [c for c in concepts if c.match_terms & dset]
                     cov = sum(c.weight for c in got) / total_w
@@ -418,7 +446,18 @@ class NLRetriever:
                         bonus = sum(1 for x, y in pairs if f" {x} {y} " in padded) / len(pairs)
                     matched = tuple(c.label for c in got)
                 raws.append(
-                    Raw(rowid, row[0], name, idx, cov, bonus, matched, sc.work_id, sc.language)
+                    Raw(
+                        rowid,
+                        row[0],
+                        name,
+                        idx,
+                        cov,
+                        bonus,
+                        matched,
+                        sc.work_id,
+                        sc.language,
+                        quote,
+                    )
                 )
         links: dict[str, list[tuple[int, str, str, str]]] = {}
         if cfg.authority and a.authority_prefixes:
@@ -460,6 +499,8 @@ class NLRetriever:
                 score = (p.w_cov * r.cov + p.w_prior * prior + p.w_bonus * r.bonus) * w
             else:
                 score = prior * w
+            if cfg.quote_pin and r.quote >= cfg.quote_min_share:
+                score += p.quote_pin * r.quote  # a near-verbatim quotation of the question
             cand = Candidate(
                 r.ref,
                 score,

@@ -215,3 +215,31 @@ def test_followup_context_adds_down_weighted_concepts(make: Callable[..., NLRetr
     r = make()
     res = r.search("and what happened to him?", ("Who was swallowed by a great fish?",))
     assert any(c.ctx for c in res.concepts)
+
+
+def test_longest_run_counts_contiguous_tokens() -> None:
+    from myrabbi.retrieval.nl import _longest_run
+
+    assert _longest_run(["a", "b", "c", "d"], ["x", "a", "b", "c", "y"]) == 3
+    assert _longest_run(["a", "b"], ["b", "a"]) == 1
+    assert _longest_run(["a"], []) == 0
+
+
+def test_quote_pin_prefers_the_verbatim_segment(make: Callable[..., NLRetriever]) -> None:
+    r = make()
+    q = "the earth was waste and void and darkness was upon the face of the deep"
+    res = r.search(q)
+    assert res.refs()[0] == "Genesis 1:2"
+    pinned = res.candidates[0].score
+    r.config = NLConfig(quote_pin=False)
+    unpinned = r.search(q).candidates[0].score
+    assert pinned > unpinned
+
+
+def test_quote_pin_ignores_short_queries(make: Callable[..., NLRetriever]) -> None:
+    r = make()
+    short = r.search("the earth was waste")  # 4 tokens: below quote_min_tokens
+    r.config = NLConfig(quote_pin=False)
+    assert short.candidates[0].score == pytest.approx(
+        r.search("the earth was waste").candidates[0].score
+    )

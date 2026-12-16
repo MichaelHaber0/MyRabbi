@@ -1,0 +1,6993 @@
+{
+ "n_queries": 829,
+ "split": "dev",
+ "configs": {
+  "full": {
+   "n_answerable": 772,
+   "n_abstain": 57,
+   "overall": {
+    "success_any@1": 0.4404,
+    "success_primary@1": 0.3161,
+    "success_any@3": 0.5311,
+    "success_primary@3": 0.4547,
+    "success_any@5": 0.5803,
+    "success_primary@5": 0.5065,
+    "success_any@10": 0.6347,
+    "success_primary@10": 0.5622,
+    "success_any@20": 0.6917,
+    "success_primary@20": 0.6179,
+    "recall_primary@10": 0.5205,
+    "recall_all@10": 0.5069,
+    "recall_primary@20": 0.573,
+    "recall_all@20": 0.5492,
+    "mrr_primary": 0.4035,
+    "ndcg@10": 0.435
+   },
+   "by_category": {
+    "aramaic_gemara": {
+     "n": 12,
+     "success_any@1": 0.25,
+     "success_primary@1": 0.25,
+     "success_any@3": 0.4167,
+     "success_primary@3": 0.4167,
+     "success_any@5": 0.6667,
+     "success_primary@5": 0.6667,
+     "success_any@10": 0.75,
+     "success_primary@10": 0.75,
+     "success_any@20": 0.9167,
+     "success_primary@20": 0.8333,
+     "recall_primary@10": 0.75,
+     "recall_all@10": 0.5833,
+     "recall_primary@20": 0.8333,
+     "recall_all@20": 0.7292,
+     "mrr_primary": 0.4043,
+     "ndcg@10": 0.454
+    },
+    "authority_derived": {
+     "n": 106,
+     "success_any@1": 0.6038,
+     "success_primary@1": 0.0094,
+     "success_any@3": 0.6604,
+     "success_primary@3": 0.434,
+     "success_any@5": 0.6792,
+     "success_primary@5": 0.4906,
+     "success_any@10": 0.7358,
+     "success_primary@10": 0.5189,
+     "success_any@20": 0.8019,
+     "success_primary@20": 0.5755,
+     "recall_primary@10": 0.5189,
+     "recall_all@10": 0.6226,
+     "recall_primary@20": 0.5755,
+     "recall_all@20": 0.684,
+     "mrr_primary": 0.2381,
+     "ndcg@10": 0.4329
+    },
+    "authority_en": {
+     "n": 13,
+     "success_any@1": 0.4615,
+     "success_primary@1": 0.0,
+     "success_any@3": 0.6154,
+     "success_primary@3": 0.0769,
+     "success_any@5": 0.6154,
+     "success_primary@5": 0.0769,
+     "success_any@10": 0.7692,
+     "success_primary@10": 0.3077,
+     "success_any@20": 0.7692,
+     "success_primary@20": 0.3846,
+     "recall_primary@10": 0.3077,
+     "recall_all@10": 0.4615,
+     "recall_primary@20": 0.3846,
+     "recall_all@20": 0.5,
+     "mrr_primary": 0.0698,
+     "ndcg@10": 0.2432
+    },
+    "conflicting": {
+     "n": 18,
+     "success_any@1": 0.1667,
+     "success_primary@1": 0.1667,
+     "success_any@3": 0.4444,
+     "success_primary@3": 0.4444,
+     "success_any@5": 0.6111,
+     "success_primary@5": 0.6111,
+     "success_any@10": 0.7222,
+     "success_primary@10": 0.7222,
+     "success_any@20": 0.7778,
+     "success_primary@20": 0.7778,
+     "recall_primary@10": 0.7222,
+     "recall_all@10": 0.7222,
+     "recall_primary@20": 0.7778,
+     "recall_all@20": 0.7778,
+     "mrr_primary": 0.3293,
+     "ndcg@10": 0.4171
+    },
+    "context": {
+     "n": 17,
+     "success_any@1": 0.0588,
+     "success_primary@1": 0.0588,
+     "success_any@3": 0.1765,
+     "success_primary@3": 0.1176,
+     "success_any@5": 0.2941,
+     "success_primary@5": 0.2353,
+     "success_any@10": 0.2941,
+     "success_primary@10": 0.2353,
+     "success_any@20": 0.3529,
+     "success_primary@20": 0.2941,
+     "recall_primary@10": 0.2353,
+     "recall_all@10": 0.1588,
+     "recall_primary@20": 0.2941,
+     "recall_all@20": 0.1882,
+     "mrr_primary": 0.1103,
+     "ndcg@10": 0.1212
+    },
+    "contradictory_sources": {
+     "n": 12,
+     "success_any@1": 0.25,
+     "success_primary@1": 0.0833,
+     "success_any@3": 0.3333,
+     "success_primary@3": 0.0833,
+     "success_any@5": 0.5,
+     "success_primary@5": 0.3333,
+     "success_any@10": 0.5,
+     "success_primary@10": 0.5,
+     "success_any@20": 0.6667,
+     "success_primary@20": 0.5833,
+     "recall_primary@10": 0.3194,
+     "recall_all@10": 0.2708,
+     "recall_primary@20": 0.4028,
+     "recall_all@20": 0.3611,
+     "mrr_primary": 0.166,
+     "ndcg@10": 0.2038
+    },
+    "conv_followup": {
+     "n": 12,
+     "success_any@1": 0.1667,
+     "success_primary@1": 0.0833,
+     "success_any@3": 0.25,
+     "success_primary@3": 0.0833,
+     "success_any@5": 0.3333,
+     "success_primary@5": 0.25,
+     "success_any@10": 0.3333,
+     "success_primary@10": 0.3333,
+     "success_any@20": 0.5833,
+     "success_primary@20": 0.4167,
+     "recall_primary@10": 0.2361,
+     "recall_all@10": 0.1944,
+     "recall_primary@20": 0.3611,
+     "recall_all@20": 0.3194,
+     "mrr_primary": 0.1347,
+     "ndcg@10": 0.143
+    },
+    "derived_commentary": {
+     "n": 31,
+     "success_any@1": 0.7419,
+     "success_primary@1": 0.0323,
+     "success_any@3": 0.871,
+     "success_primary@3": 0.5161,
+     "success_any@5": 0.9677,
+     "success_primary@5": 0.5806,
+     "success_any@10": 0.9677,
+     "success_primary@10": 0.5806,
+     "success_any@20": 0.9677,
+     "success_primary@20": 0.6452,
+     "recall_primary@10": 0.5806,
+     "recall_all@10": 0.7097,
+     "recall_primary@20": 0.6452,
+     "recall_all@20": 0.7419,
+     "mrr_primary": 0.2751,
+     "ndcg@10": 0.5037
+    },
+    "en_nl": {
+     "n": 31,
+     "success_any@1": 0.129,
+     "success_primary@1": 0.129,
+     "success_any@3": 0.1935,
+     "success_primary@3": 0.1613,
+     "success_any@5": 0.2258,
+     "success_primary@5": 0.2258,
+     "success_any@10": 0.2581,
+     "success_primary@10": 0.2258,
+     "success_any@20": 0.4516,
+     "success_primary@20": 0.4194,
+     "recall_primary@10": 0.1935,
+     "recall_all@10": 0.1272,
+     "recall_primary@20": 0.371,
+     "recall_all@20": 0.2224,
+     "mrr_primary": 0.1735,
+     "ndcg@10": 0.1295
+    },
+    "gemara_en": {
+     "n": 15,
+     "success_any@1": 0.0,
+     "success_primary@1": 0.0,
+     "success_any@3": 0.1333,
+     "success_primary@3": 0.0667,
+     "success_any@5": 0.2667,
+     "success_primary@5": 0.2,
+     "success_any@10": 0.3333,
+     "success_primary@10": 0.2,
+     "success_any@20": 0.5333,
+     "success_primary@20": 0.5333,
+     "recall_primary@10": 0.2,
+     "recall_all@10": 0.1556,
+     "recall_primary@20": 0.4667,
+     "recall_all@20": 0.3333,
+     "mrr_primary": 0.0861,
+     "ndcg@10": 0.0905
+    },
+    "halacha_en": {
+     "n": 21,
+     "success_any@1": 0.1905,
+     "success_primary@1": 0.1429,
+     "success_any@3": 0.381,
+     "success_primary@3": 0.3333,
+     "success_any@5": 0.4286,
+     "success_primary@5": 0.381,
+     "success_any@10": 0.5238,
+     "success_primary@10": 0.4762,
+     "success_any@20": 0.619,
+     "success_primary@20": 0.5238,
+     "recall_primary@10": 0.2698,
+     "recall_all@10": 0.2222,
+     "recall_primary@20": 0.3413,
+     "recall_all@20": 0.3016,
+     "mrr_primary": 0.2418,
+     "ndcg@10": 0.1843
+    },
+    "halakhic_text": {
+     "n": 12,
+     "success_any@1": 0.0,
+     "success_primary@1": 0.0,
+     "success_any@3": 0.1667,
+     "success_primary@3": 0.1667,
+     "success_any@5": 0.25,
+     "success_primary@5": 0.25,
+     "success_any@10": 0.3333,
+     "success_primary@10": 0.3333,
+     "success_any@20": 0.3333,
+     "success_primary@20": 0.3333,
+     "recall_primary@10": 0.3333,
+     "recall_all@10": 0.3333,
+     "recall_primary@20": 0.3333,
+     "recall_all@20": 0.3333,
+     "mrr_primary": 0.0907,
+     "ndcg@10": 0.1433
+    },
+    "he_nl": {
+     "n": 22,
+     "success_any@1": 0.0,
+     "success_primary@1": 0.0,
+     "success_any@3": 0.0909,
+     "success_primary@3": 0.0455,
+     "success_any@5": 0.1364,
+     "success_primary@5": 0.0909,
+     "success_any@10": 0.1818,
+     "success_primary@10": 0.1364,
+     "success_any@20": 0.2273,
+     "success_primary@20": 0.2273,
+     "recall_primary@10": 0.1136,
+     "recall_all@10": 0.0722,
+     "recall_primary@20": 0.2045,
+     "recall_all@20": 0.09,
+     "mrr_primary": 0.0383,
+     "ndcg@10": 0.0434
+    },
+    "hebrew_terms": {
+     "n": 14,
+     "success_any@1": 0.1429,
+     "success_primary@1": 0.0714,
+     "success_any@3": 0.2143,
+     "success_primary@3": 0.1429,
+     "success_any@5": 0.2143,
+     "success_primary@5": 0.1429,
+     "success_any@10": 0.2857,
+     "success_primary@10": 0.2143,
+     "success_any@20": 0.2857,
+     "success_primary@20": 0.2143,
+     "recall_primary@10": 0.1429,
+     "recall_all@10": 0.1786,
+     "recall_primary@20": 0.1429,
+     "recall_all@20": 0.1786,
+     "mrr_primary": 0.1173,
+     "ndcg@10": 0.1213
+    },
+    "indirect": {
+     "n": 22,
+     "success_any@1": 0.4091,
+     "success_primary@1": 0.4091,
+     "success_any@3": 0.7273,
+     "success_primary@3": 0.5455,
+     "success_any@5": 0.8182,
+     "success_primary@5": 0.5909,
+     "success_any@10": 0.9091,
+     "success_primary@10": 0.8182,
+     "success_any@20": 0.9091,
+     "success_primary@20": 0.8182,
+     "recall_primary@10": 0.7955,
+     "recall_all@10": 0.4432,
+     "recall_primary@20": 0.7955,
+     "recall_all@20": 0.4735,
+     "mrr_primary": 0.5127,
+     "ndcg@10": 0.4705
+    },
+    "minhag_prayer": {
+     "n": 12,
+     "success_any@1": 0.0,
+     "success_primary@1": 0.0,
+     "success_any@3": 0.0833,
+     "success_primary@3": 0.0833,
+     "success_any@5": 0.1667,
+     "success_primary@5": 0.1667,
+     "success_any@10": 0.3333,
+     "success_primary@10": 0.3333,
+     "success_any@20": 0.4167,
+     "success_primary@20": 0.4167,
+     "recall_primary@10": 0.2917,
+     "recall_all@10": 0.1806,
+     "recall_primary@20": 0.375,
+     "recall_all@20": 0.2639,
+     "mrr_primary": 0.0876,
+     "ndcg@10": 0.1146
+    },
+    "multi_source": {
+     "n": 36,
+     "success_any@1": 0.2222,
+     "success_primary@1": 0.2222,
+     "success_any@3": 0.4167,
+     "success_primary@3": 0.3889,
+     "success_any@5": 0.4722,
+     "success_primary@5": 0.4167,
+     "success_any@10": 0.6389,
+     "success_primary@10": 0.5833,
+     "success_any@20": 0.7222,
+     "success_primary@20": 0.6389,
+     "recall_primary@10": 0.2685,
+     "recall_all@10": 0.2175,
+     "recall_primary@20": 0.3102,
+     "recall_all@20": 0.2561,
+     "mrr_primary": 0.3319,
+     "ndcg@10": 0.2032
+    },
+    "paraphrase": {
+     "n": 22,
+     "success_any@1": 0.2273,
+     "success_primary@1": 0.2273,
+     "success_any@3": 0.2727,
+     "success_primary@3": 0.2273,
+     "success_any@5": 0.3636,
+     "success_primary@5": 0.2727,
+     "success_any@10": 0.4091,
+     "success_primary@10": 0.3182,
+     "success_any@20": 0.4545,
+     "success_primary@20": 0.4091,
+     "recall_primary@10": 0.2197,
+     "recall_all@10": 0.1977,
+     "recall_primary@20": 0.3409,
+     "recall_all@20": 0.2497,
+     "mrr_primary": 0.2496,
+     "ndcg@10": 0.1744
+    },
+    "quote_en": {
+     "n": 73,
+     "success_any@1": 0.9041,
+     "success_primary@1": 0.9041,
+     "success_any@3": 0.9041,
+     "success_primary@3": 0.9041,
+     "success_any@5": 0.9041,
+     "success_primary@5": 0.9041,
+     "success_any@10": 0.9041,
+     "success_primary@10": 0.9041,
+     "success_any@20": 0.9041,
+     "success_primary@20": 0.9041,
+     "recall_primary@10": 0.8995,
+     "recall_all@10": 0.8995,
+     "recall_primary@20": 0.8995,
+     "recall_all@20": 0.8995,
+     "mrr_primary": 0.9041,
+     "ndcg@10": 0.9009
+    },
+    "quote_halacha_en": {
+     "n": 40,
+     "success_any@1": 0.875,
+     "success_primary@1": 0.875,
+     "success_any@3": 0.9,
+     "success_primary@3": 0.9,
+     "success_any@5": 0.925,
+     "success_primary@5": 0.925,
+     "success_any@10": 0.925,
+     "success_primary@10": 0.925,
+     "success_any@20": 0.925,
+     "success_primary@20": 0.925,
+     "recall_primary@10": 0.925,
+     "recall_all@10": 0.925,
+     "recall_primary@20": 0.925,
+     "recall_all@20": 0.925,
+     "mrr_primary": 0.8938,
+     "ndcg@10": 0.9015
+    },
+    "quote_he": {
+     "n": 71,
+     "success_any@1": 0.7746,
+     "success_primary@1": 0.7746,
+     "success_any@3": 0.8592,
+     "success_primary@3": 0.8592,
+     "success_any@5": 0.8592,
+     "success_primary@5": 0.8592,
+     "success_any@10": 0.9296,
+     "success_primary@10": 0.9296,
+     "success_any@20": 0.9296,
+     "success_primary@20": 0.9296,
+     "recall_primary@10": 0.9225,
+     "recall_all@10": 0.9225,
+     "recall_primary@20": 0.9296,
+     "recall_all@20": 0.9296,
+     "mrr_primary": 0.8183,
+     "ndcg@10": 0.843
+    },
+    "quote_mishnah_en": {
+     "n": 45,
+     "success_any@1": 0.8,
+     "success_primary@1": 0.8,
+     "success_any@3": 0.8889,
+     "success_primary@3": 0.8889,
+     "success_any@5": 0.8889,
+     "success_primary@5": 0.8889,
+     "success_any@10": 0.8889,
+     "success_primary@10": 0.8889,
+     "success_any@20": 0.8889,
+     "success_primary@20": 0.8889,
+     "recall_primary@10": 0.8889,
+     "recall_all@10": 0.8889,
+     "recall_primary@20": 0.8889,
+     "recall_all@20": 0.8889,
+     "mrr_primary": 0.8444,
+     "ndcg@10": 0.8561
+    },
+    "talmud_en": {
+     "n": 6,
+     "success_any@1": 0.0,
+     "success_primary@1": 0.0,
+     "success_any@3": 0.0,
+     "success_primary@3": 0.0,
+     "success_any@5": 0.0,
+     "success_primary@5": 0.0,
+     "success_any@10": 0.0,
+     "success_primary@10": 0.0,
+     "success_any@20": 0.1667,
+     "success_primary@20": 0.1667,
+     "recall_primary@10": 0.0,
+     "recall_all@10": 0.0,
+     "recall_primary@20": 0.1667,
+     "recall_all@20": 0.0833,
+     "mrr_primary": 0.0083,
+     "ndcg@10": 0.0
+    },
+    "topical_en": {
+     "n": 32,
+     "success_any@1": 0.125,
+     "success_primary@1": 0.125,
+     "success_any@3": 0.1875,
+     "success_primary@3": 0.1875,
+     "success_any@5": 0.25,
+     "success_primary@5": 0.2188,
+     "success_any@10": 0.25,
+     "success_primary@10": 0.2188,
+     "success_any@20": 0.3438,
+     "success_primary@20": 0.3125,
+     "recall_primary@10": 0.125,
+     "recall_all@10": 0.0938,
+     "recall_primary@20": 0.1823,
+     "recall_all@20": 0.1328,
+     "mrr_primary": 0.1653,
+     "ndcg@10": 0.1068
+    },
+    "topical_he": {
+     "n": 29,
+     "success_any@1": 0.0345,
+     "success_primary@1": 0.0345,
+     "success_any@3": 0.069,
+     "success_primary@3": 0.069,
+     "success_any@5": 0.1034,
+     "success_primary@5": 0.1034,
+     "success_any@10": 0.2069,
+     "success_primary@10": 0.2069,
+     "success_any@20": 0.3448,
+     "success_primary@20": 0.3103,
+     "recall_primary@10": 0.1322,
+     "recall_all@10": 0.0954,
+     "recall_primary@20": 0.1839,
+     "recall_all@20": 0.1471,
+     "mrr_primary": 0.0837,
+     "ndcg@10": 0.0642
+    },
+    "translit": {
+     "n": 48,
+     "success_any@1": 0.125,
+     "success_primary@1": 0.125,
+     "success_any@3": 0.2083,
+     "success_primary@3": 0.2083,
+     "success_any@5": 0.3125,
+     "success_primary@5": 0.3125,
+     "success_any@10": 0.4167,
+     "success_primary@10": 0.3958,
+     "success_any@20": 0.4792,
+     "success_primary@20": 0.4583,
+     "recall_primary@10": 0.3646,
+     "recall_all@10": 0.25,
+     "recall_primary@20": 0.4271,
+     "recall_all@20": 0.316,
+     "mrr_primary": 0.2053,
+     "ndcg@10": 0.2089
+    }
+   },
+   "latency_ms": {
+    "p50": 388.3,
+    "p95": 1756.4,
+    "mean": 578.4
+   },
+   "abstention_auroc_top_coverage": 0.634,
+   "rss_mb": 61.7,
+   "failures": [
+    {
+     "id": "en_nl-003",
+     "category": "en_nl",
+     "query": "How many years did Adam live before he died?",
+     "top5": [
+      "Tze'enah Ure'enah, Bereshit 88",
+      "Ramban on Genesis 5:4:1",
+      "Tze'enah Ure'enah, Noach 61",
+      "Genesis 11:32",
+      "Kli Yakar on Genesis 46:30:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 5:5"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-004",
+     "category": "en_nl",
+     "query": "What did God say on the first day of creation?",
+     "top5": [
+      "Bereshit Rabbah 3:9",
+      "Bamidbar Rabbah 13:6",
+      "Siftei Chakhamim, Genesis 2:2:5",
+      "Bereshit Rabbah 9:14",
+      "Bereshit Rabbah 12:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 1:3"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 1:3:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-005",
+     "category": "en_nl",
+     "query": "Why did God decide to bring the flood?",
+     "top5": [
+      "Siftei Chakhamim, Genesis 9:9:1",
+      "From David to Destruction, Malchei Yehudah; Achaz, Chizkiyahu, and Menashe, Chizkiyahu Requests a Sign 7",
+      "Tze'enah Ure'enah, Noach 20",
+      "English Explanation of Pirkei Avot 5:2:2",
+      "Aggadat Bereshit 1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 6:5"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 6:11"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 6:13"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-006",
+     "category": "en_nl",
+     "query": "What was the sign of God's promise to Noah never to flood the earth again?",
+     "top5": [
+      "Siftei Chakhamim, Genesis 9:9:1",
+      "Rashi on Genesis 9:9:1",
+      "Legends of the Jews 1:4:58",
+      "Genesis 9:9",
+      "From David to Destruction, Malchei Yehudah; Achaz, Chizkiyahu, and Menashe, Chizkiyahu Requests a Sign 7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 9:13"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 9:12"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 9:16"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-008",
+     "category": "en_nl",
+     "query": "What did Abraham answer when Isaac asked where the lamb for the offering was?",
+     "top5": [
+      "Rabbeinu Bahya, Bereshit 22:7:2",
+      "Midrash Tanchuma, Vayera 23:3",
+      "Rabbeinu Bahya, Bereshit 22:2:5",
+      "Legends of the Jews 1:5:232",
+      "Rabbeinu Bahya, Bereshit 22:10:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 22:8"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 22:7"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 22:8:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-009",
+     "category": "en_nl",
+     "query": "Why did Esau lose his birthright?",
+     "top5": [
+      "Tur HaArokh, Genesis 25:34:1",
+      "Rabbeinu Bahya, Bereshit 25:34:1",
+      "Chizkuni, Genesis 25:34:1",
+      "Chizkuni, Genesis 27:2:1",
+      "Beit HaLevi on Torah, Toldot 8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 25:33"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 25:34"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 25:33:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-010",
+     "category": "en_nl",
+     "query": "How did Joseph's brothers get rid of him?",
+     "top5": [
+      "Genesis 42:3",
+      "Chizkuni, Genesis 41:42:1",
+      "Tze'enah Ure'enah, Miketz 57",
+      "Tze'enah Ure'enah, Miketz 47",
+      "Rabbeinu Bahya, Bereshit 42:3:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 37:28"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 37:24"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 37:28:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-011",
+     "category": "en_nl",
+     "query": "What did Joseph say to his brothers when he revealed who he was?",
+     "top5": [
+      "Genesis 45:1",
+      "Or HaChaim on Genesis 45:1:2",
+      "Rabbeinu Bahya, Bereshit 45:3:2",
+      "Chizkuni, Genesis 37:5:1",
+      "Rabbeinu Bahya, Bereshit 44:18:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 45:3"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 45:3:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-012",
+     "category": "en_nl",
+     "query": "What name did God reveal to Moses when Moses asked who is sending him?",
+     "top5": [
+      "Siftei Chakhamim, Exodus 6:9:5",
+      "Siftei Chakhamim, Exodus 6:5:1",
+      "Siftei Chakhamim, Exodus 6:9:4",
+      "Shemot Rabbah 3:16",
+      "Rashi on Joshua 1:2:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 3:14"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 3:15"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 3:14:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-013",
+     "category": "en_nl",
+     "query": "How did the Israelites cross the sea when Pharaoh's army chased them?",
+     "top5": [
+      "Or HaChaim on Exodus 3:18:8",
+      "Exodus 3:18",
+      "Tur HaArokh, Exodus 14:29:1",
+      "Exodus 14:29",
+      "Ibn Ezra on Exodus 14:29:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 14:21"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 14:22"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 14:21:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-017",
+     "category": "en_nl",
+     "query": "What are the words of the priestly blessing?",
+     "top5": [
+      "Numbers 6:23",
+      "Ben Ish Hai, Halachot 1st Year, Tetzaveh 5:1",
+      "Siddur Edot HaMizrach, Weekday Shacharit, Amida 54",
+      "Mishneh Torah, Prayer and the Priestly Blessing 14:9",
+      "Mishneh Torah, Prayer and the Priestly Blessing 14:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 6:24"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 6:25"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 6:26"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-019",
+     "category": "en_nl",
+     "query": "What happened to Korah and his followers?",
+     "top5": [
+      "Sefer HaYashar 6:26",
+      "Legends of the Jews 3:5:25",
+      "Kitzur Shulchan Arukh 197:8",
+      "Or HaChaim on Leviticus 16:1:22",
+      "Legends of the Jews 3:5:21"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 16:32"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 16:31"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Numbers 16:32:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-020",
+     "category": "en_nl",
+     "query": "What did Balaam's donkey say to him?",
+     "top5": [
+      "Rabbeinu Bahya, Bamidbar 22:23:2",
+      "Tze'enah Ure'enah, Balak 9",
+      "Numbers 22:27",
+      "Numbers 22:22",
+      "Rabbeinu Bahya, Bamidbar 22:29:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 22:28"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 22:30"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Numbers 22:28:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-021",
+     "category": "en_nl",
+     "query": "What is the Shema and what does it declare?",
+     "top5": [
+      "Mishnah Berakhot 2:1",
+      "Kitzur Ba'al HaTurim on Deuteronomy 26:17:1",
+      "Deuteronomy 26:17",
+      "Rashi on Ecclesiastes 12:11:1",
+      "Kol Bo 10:45"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:4"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 6:4:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Deuteronomy 6:4:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-022",
+     "category": "en_nl",
+     "query": "How did Moses die?",
+     "top5": [
+      "From David to Destruction, Eliyahu HaNavi Ascends, The Splitting of the Yarden; Was This Miracle Necessary? 9",
+      "Numbers 3:1",
+      "Deuteronomy 4:44",
+      "Exodus 34:35",
+      "Deuteronomy 4:45"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 34:5"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 34:6"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 34:5:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-023",
+     "category": "en_nl",
+     "query": "How did David kill Goliath?",
+     "top5": [
+      "Or HaChaim on Genesis 34:25:2",
+      "Sforno on Genesis 20:4:1",
+      "Genesis 34:25",
+      "Tze'enah Ure'enah, Masei 19",
+      "Genesis 20:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:49"
+      },
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:50"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-024",
+     "category": "en_nl",
+     "query": "What did Ruth say to Naomi when Naomi urged her to go back?",
+     "top5": [
+      "Tze'enah Ure'enah, Megillot, Ruth 1:24",
+      "Tze'enah Ure'enah, Megillot, Ruth 1:12",
+      "Redeeming Relevance; Exodus, CHAPTER 5 Yitro; The First Other 27",
+      "Tze'enah Ure'enah, Megillot, Ruth 1:25",
+      "Ruth Rabbah (Lerner) 2:22:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ruth 1:16"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-025",
+     "category": "en_nl",
+     "query": "What did Job say after losing his children and possessions?",
+     "top5": [
+      "Malbim on Job 2:9:1",
+      "Job 2:9",
+      "Malbim on Job 42:10:1",
+      "Malbim on Job 2:4:1",
+      "Malbim on Job 1:12:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Job 1:21"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-027",
+     "category": "en_nl",
+     "query": "What does the Bible say about the Sabbatical year for the land?",
+     "top5": [
+      "Sifra, Behar, Section 2 2",
+      "Tze'enah Ure'enah, Haftarot, Bechukotai 8",
+      "Siftei Chakhamim, Leviticus 25:8:1",
+      "Siftei Chakhamim, Leviticus 25:28:2",
+      "Leviticus 26:34"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 25:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 25:2"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 25:4:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-028",
+     "category": "en_nl",
+     "query": "Which animals are permitted to eat, according to the Torah?",
+     "top5": [
+      "Chizkuni, Genesis 9:4:1",
+      "Leviticus 11:40",
+      "Shulchan Arukh, Yoreh De'ah 89:1",
+      "English Explanation of Mishnah Chullin 7:6:2",
+      "Minchat Chinukh 3:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 11:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 14:6"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 11:3:"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-030",
+     "category": "en_nl",
+     "query": "What will happen in the end of days according to Isaiah regarding weapons?",
+     "top5": [
+      "Tur HaArokh, Leviticus 23:2:2",
+      "Rashbam on Deuteronomy 24:8:2",
+      "Malbim on Jonah 3:4:2",
+      "Deuteronomy 24:8",
+      "English Explanation of Mishnah Taanit 2:10:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 2:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Micah 4:3"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-031",
+     "category": "en_nl",
+     "query": "What did the prophet Micah say God requires of a person?",
+     "top5": [
+      "Da'at Zekenim on Numbers 12:6:1",
+      "Tze'enah Ure'enah, Haftarot, Balak 14",
+      "Numbers 12:6",
+      "Tze'enah Ure'enah, Tzav 8",
+      "Tur HaArokh, Deuteronomy 18:12:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Micah 6:8"
+      }
+     ]
+    },
+    {
+     "id": "en_nl-032",
+     "category": "en_nl",
+     "query": "Why did Moses break the tablets?",
+     "top5": [
+      "Tze'enah Ure'enah, Ki Tisa 41",
+      "Exodus 32:16",
+      "Tze'enah Ure'enah, Ki Tisa 40",
+      "Exodus 34:1",
+      "Ramban on Exodus 32:16:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 32:19"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 32:15"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 32:19:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-001",
+     "category": "he_nl",
+     "query": "מי נבלע על ידי דג גדול?",
+     "top5": [
+      "Esther 3:7",
+      "Yesha Elohim on Esther 3:7:5",
+      "Torah, Leviticus 11:9",
+      "Chullin 112b:3",
+      "Leviticus 11:9"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Jonah 2:1"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-003",
+     "category": "he_nl",
+     "query": "מה אמר אלהים ביום הראשון של הבריאה?",
+     "top5": [
+      "Torah, Genesis 1:1",
+      "Alshekh on Torah, Deuteronomy 16:8:1",
+      "Abarbanel on Torah, Genesis 1:1:14",
+      "Mechokekei Yehudah; Karnei Ohr, Genesis 1:3:1",
+      "Shadal on Genesis 1:1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 1:3"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 1:3:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-005",
+     "category": "he_nl",
+     "query": "מה היה האות לברית בין אלהים לנח?",
+     "top5": [
+      "Rabbeinu Bahya, Bereshit 9:13:6",
+      "Megalleh Amukkot on Torah, Noach 4",
+      "Midrash Lekach Tov, Genesis 9:17:1",
+      "Siftei Kohen on Torah, Genesis 9:13:2",
+      "Abarbanel on Torah, Genesis 6:9:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 9:13"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 9:12"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 9:12:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-008",
+     "category": "he_nl",
+     "query": "מה אמר יוסף לאחיו כשהתוודע אליהם?",
+     "top5": [
+      "Levush HaOrah, Genesis 45:1:1",
+      "Shem MiShmuel, Vayigash 8:26",
+      "Midrash Sekhel Tov, Bereshit 45:1:4",
+      "Etz Yosef on Bereishit Rabbah 91:7:10",
+      "Shem MiShmuel, Vayigash 9:17"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 45:3"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 45:3:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-009",
+     "category": "he_nl",
+     "query": "איזה שם גילה ה' למשה בסנה?",
+     "top5": [
+      "Megalleh Amukkot on Torah, Shemot 35",
+      "Exodus 3:2",
+      "Rabbeinu Bahya, Shemot 7:3:4",
+      "Ibn Ezra on Exodus 3:2:2",
+      "Deuteronomy 33:16"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 3:14"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 3:14:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-010",
+     "category": "he_nl",
+     "query": "כיצד נבקע ים סוף?",
+     "top5": [
+      "Rashi on II Samuel 22:16:1",
+      "Pirkei Avot 5:4",
+      "Bartenura on Torah, Exodus 18:1:1",
+      "Radak on Psalms 77:17:1",
+      "Or HaChaim on Exodus 14:21:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 14:21"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 14:22"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 14:21:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-011",
+     "category": "he_nl",
+     "query": "מהו נוסח ברכת כהנים?",
+     "top5": [
+      "Torah, Numbers 6:23",
+      "Torah, Numbers 6:27",
+      "Torah Temimah on Torah, Numbers 6:23:2",
+      "Numbers 6:23",
+      "Torah Temimah on Torah, Numbers 6:27:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 6:24"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 6:25"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 6:26"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-012",
+     "category": "he_nl",
+     "query": "איזה פסוק מצווה לאהוב את הרע כמוך?",
+     "top5": [
+      "Psalms 50:21",
+      "Metzudat David on Psalms 50:21:1",
+      "Midrash Pinchas 7:16",
+      "Mishnah Berakhot 2:2",
+      "Birkat Asher on Torah, Exodus 23:13:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 19:18"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 19:18:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Leviticus 19:18:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-013",
+     "category": "he_nl",
+     "query": "מה כתוב בתורה על יום הכיפורים?",
+     "top5": [
+      "Tur HaArokh, Exodus 18:13:1",
+      "Beur HaRadal on Pirkei DeRabbi Eliezer 50:43",
+      "Ibn Ezra HaKatzar on Exodus 35:3:1",
+      "Midrash Lekach Tov, Leviticus 23:15:1",
+      "Rabbeinu Bahya, Devarim 31:1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 16:29"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 23:27"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 16:30"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-015",
+     "category": "he_nl",
+     "query": "מה כתוב בעשרת הדברות על שמירת השבת?",
+     "top5": [
+      "Aderet Eliyahu (Rabbi Yosef Chaim), Vayeilech 6",
+      "Maskil LeDavid, Deuteronomy 5:12:1",
+      "Ben Ish Hai, Drashot, Kedoshim 4",
+      "Shem MiShmuel, Korach 8:10",
+      "Midrash Lekach Tov, Exodus 16:23:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 20:8"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 5:12"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 20:10"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-016",
+     "category": "he_nl",
+     "query": "היכן מסופר על מות משה רבנו?",
+     "top5": [
+      "Perush Maharzu on Vayikra Rabbah 1:3:12",
+      "Mishnat Eretz Yisrael on Mishnah Megillah 4:10:6",
+      "Bereshit Rabbah 96:3",
+      "Mishnat Eretz Yisrael on Mishnah Gittin 5:1:51",
+      "Vayikra Rabbah 1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 34:5"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 34:6"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 34:5:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-017",
+     "category": "he_nl",
+     "query": "איך הרג דוד את גלית?",
+     "top5": [
+      "Vayikra Rabbah 21:2",
+      "Etz Yosef on Vayikra Rabbah 21:2:16",
+      "Perush Maharzu on Ruth Rabbah 2:2:2",
+      "Malbim on II Samuel 21:19:1",
+      "Esther Rabbah 9:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:49"
+      },
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:50"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-019",
+     "category": "he_nl",
+     "query": "מה אמרה רות לנעמי?",
+     "top5": [
+      "Ruth 1:22",
+      "Ruth 4:17",
+      "Iggeret Shmuel on Ruth 2:20:6",
+      "Ruth 2:20",
+      "Midrash Lekach Tov on Ruth 4:17:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ruth 1:16"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-020",
+     "category": "he_nl",
+     "query": "מהו הפסוק הראשון בספר תהלים?",
+     "top5": [
+      "Radak on Psalms 145:1:1",
+      "Psalms 145:1",
+      "Rabbeinu Bahya, Bamidbar 11:29:2",
+      "Perush Maharzu on Bamidbar Rabbah 12:16:1",
+      "Siftei Kohen on Torah, Numbers 36:12:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Psalms 1:1"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-021",
+     "category": "he_nl",
+     "query": "מה אמר ישעיהו על חרבות וחניתות באחרית הימים?",
+     "top5": [
+      "Job 41:18",
+      "Metzudat Zion on Jeremiah 37:10:1",
+      "Metzudat Zion on Jeremiah 51:4:1",
+      "Rashi on Job 41:18:2",
+      "Perush Maharzu on Ruth Rabbah 4:1:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 2:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Micah 4:3"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-022",
+     "category": "he_nl",
+     "query": "מה אומר פסוק שמע ישראל?",
+     "top5": [
+      "Torah, Deuteronomy 7:7",
+      "Rabbeinu Bahya, Devarim 6:4:5",
+      "Ben Yehoyada on Berakhot 15b:2",
+      "Birkat Asher on Torah, Deuteronomy 7:7:25",
+      "Kitzur Shulchan Arukh 14:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:4"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 6:4:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Deuteronomy 6:4:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-024",
+     "category": "he_nl",
+     "query": "מה אומרת התורה על שנת השמיטה?",
+     "top5": [
+      "Torah Temimah on Torah, Deuteronomy 31:10:1",
+      "Torah, Deuteronomy 31:10",
+      "Meshekh Chokhmah, Behar 16",
+      "Shulchan Arukh, Choshen Mishpat 67",
+      "Torah, Deuteronomy 15:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 25:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 25:2"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 25:4:"
+      }
+     ]
+    },
+    {
+     "id": "he_nl-026",
+     "category": "he_nl",
+     "query": "מה קרה לסדום ועמורה?",
+     "top5": [
+      "Tur HaArokh, Genesis 14:10:1",
+      "Deuteronomy 32:32",
+      "Rashbam on Deuteronomy 32:32:1",
+      "Tur HaArokh, Genesis 18:20:2",
+      "Pirkei DeRabbi Eliezer 27"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 19:24"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 19:24:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 19:24:"
+      }
+     ]
+    },
+    {
+     "id": "translit-002",
+     "category": "translit",
+     "query": "shema yisrael adonai eloheinu adonai echad",
+     "top5": [
+      "Siddur Edot HaMizrach, Weekday Shacharit, The Shema 10",
+      "Siddur Edot HaMizrach, Weekday Arvit, The Shema 4",
+      "Siddur Edot HaMizrach, Shabbat Arvit, The Shema 4",
+      "Siddur Edot HaMizrach, Shabbat Shacharit, The Shema 15",
+      "Kitzur Shulchan Arukh 76:13"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:4"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 6:4:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Deuteronomy 6:4:"
+      }
+     ]
+    },
+    {
+     "id": "translit-008",
+     "category": "translit",
+     "query": "mah tovu ohalecha ya'akov mishkenotecha yisrael",
+     "top5": [
+      "Redeeming Relevance; Genesis 5:34",
+      "Chizkuni, Genesis 25:24:1",
+      "Meshekh Chokhmah, Vayetze 26",
+      "Recanati on the Torah, Vayetzei 35",
+      "Yefeh To'ar on Vayikra Rabbah 35:2:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 24:5"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Numbers 24:5:"
+      }
+     ]
+    },
+    {
+     "id": "translit-010",
+     "category": "translit",
+     "query": "ki mitzion tetzei torah ud'var adonai miyerushalayim",
+     "top5": [
+      "Torah, Genesis 1:1",
+      "From David to Destruction, Eliyahu HaNavi and the Drought of Faith, Eliyahu HaNavi Performs Techiyat HaMeitim 4",
+      "Genesis 24:3",
+      "Siddur Edot HaMizrach, Nissan, Learning of the Day 81",
+      "Abarbanel on Torah, Genesis 1:1:15"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 2:3"
+      }
+     ]
+    },
+    {
+     "id": "translit-011",
+     "category": "translit",
+     "query": "lo yisa goy el goy cherev",
+     "top5": [
+      "Deuteronomy 6:5",
+      "Seder Olam Zutta 4:2",
+      "Seder Olam Zutta 9:2",
+      "Malbim Beur Hamilot on Ezekiel 28:23:1",
+      "Berakhot 21b:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 2:4"
+      },
+      {
+       "grade": 2,
+       "ref": "Micah 4:3"
+      }
+     ]
+    },
+    {
+     "id": "translit-012",
+     "category": "translit",
+     "query": "adonai ro'i lo echsar",
+     "top5": [
+      "Torah, Genesis 1:1",
+      "Toledot Yitzchak on Torah, Genesis 1:1:3",
+      "Tzror HaMor on Torah, Genesis 28:20:2",
+      "Genesis 24:3",
+      "Abarbanel on Torah, Genesis 1:1:15"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Psalms 23:1"
+      }
+     ]
+    },
+    {
+     "id": "translit-014",
+     "category": "translit",
+     "query": "esa einai el heharim me'ayin yavo ezri",
+     "top5": [
+      "Job 34:36",
+      "II Samuel 14:22",
+      "Ezekiel 41:7",
+      "II Samuel 18:12",
+      "Siftei Kohen on Torah, Leviticus 15:31:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Psalms 121:1"
+      }
+     ]
+    },
+    {
+     "id": "translit-015",
+     "category": "translit",
+     "query": "eshet chayil mi yimtza",
+     "top5": [
+      "Tze'enah Ure'enah, Haftarot, Ki Tavo 15",
+      "Levush HaOrah, Numbers 8:2:2",
+      "Rosh David, Kedoshim 11",
+      "Torah Temimah on Torah, Leviticus 18:18:5",
+      "Perush Maharzu on Shemot Rabbah 1:24:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Proverbs 31:10"
+      }
+     ]
+    },
+    {
+     "id": "translit-018",
+     "category": "translit",
+     "query": "uvacharta bachayim lema'an tichyeh",
+     "top5": [
+      "Metzudat David on Ezekiel 44:22:2",
+      "Meshekh Chokhmah, Bamidbar 11",
+      "Rosh on Torah, Exodus 9:14:1",
+      "Ezekiel 38:16",
+      "Midrash Lekach Tov, Deuteronomy 31:19:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 30:19"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 30:19:"
+      }
+     ]
+    },
+    {
+     "id": "translit-020",
+     "category": "translit",
+     "query": "vayomer elohim yehi or vayehi or",
+     "top5": [
+      "Tzror HaMor on Torah, Genesis 28:20:2",
+      "Toledot Yitzchak on Torah, Genesis 1:1:3",
+      "Torah, Genesis 28:20",
+      "Torah, Genesis 1:1",
+      "I Kings 18:36"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 1:3"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 1:3:"
+      }
+     ]
+    },
+    {
+     "id": "translit-024",
+     "category": "translit",
+     "query": "ha'olam omed al shlosha devarim al hatorah ve'al ha'avodah ve'al gemilut chasadim",
+     "top5": [
+      "Pirkei DeRabbi Eliezer 16:1",
+      "Avot 1:2",
+      "Ohr Chadash 1:13:12",
+      "Rabbeinu Bahya, Devarim 30:14:1",
+      "Alshekh on Torah, Genesis 12:10:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Pirkei Avot 1:2"
+      }
+     ]
+    },
+    {
+     "id": "translit-025",
+     "category": "translit",
+     "query": "im ein ani li mi li",
+     "top5": [
+      "Isaiah 43:24",
+      "Genesis 21:26",
+      "I Samuel 28:15",
+      "Genesis 21:23",
+      "II Kings 17:35"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Pirkei Avot 1:14"
+      }
+     ]
+    },
+    {
+     "id": "translit-026",
+     "category": "translit",
+     "query": "mi hu ha'ish she'avak im ya'akov ba'laila",
+     "top5": [
+      "German Commentary on Mishnah Oholot 15:4:12",
+      "Gur Aryeh on Bereishit 30:25:1",
+      "Mishnah Oholot 4:3",
+      "Perush Maharzu on Bereshit Rabbah 94:9:3",
+      "Ohr Zarua, Volume III, Piskei Bava Batra 210:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 32:25"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 32:29"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 32:25:"
+      }
+     ]
+    },
+    {
+     "id": "translit-028",
+     "category": "translit",
+     "query": "mi harag et golyat",
+     "top5": [
+      "Or HaChaim on Exodus 21:13:2",
+      "Malbim on II Samuel 21:19:1",
+      "Exodus 21:13",
+      "Hadar Zekenim on Torah, Exodus 21:13:1",
+      "Arukh HaShulchan, Choshen Mishpat 425:44"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:50"
+      },
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:49"
+      }
+     ]
+    },
+    {
+     "id": "translit-029",
+     "category": "translit",
+     "query": "mah amar moshe lifnei par'oh shalach et ami",
+     "top5": [
+      "Tur HaArokh, Exodus 4:10:1",
+      "Chizkuni, Exodus 11:4:1",
+      "Siftei Kohen on Torah, Exodus 7:10:1",
+      "Ibn Ezra on Exodus 7:15:1",
+      "Siftei Kohen on Torah, Exodus 4:8:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 5:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 7:16"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 5:1:"
+      }
+     ]
+    },
+    {
+     "id": "translit-031",
+     "category": "translit",
+     "query": "ma hadin besukkah",
+     "top5": [
+      "Pirkei Avot 1:8",
+      "Etz Yosef on Shemot Rabbah 15:22:46",
+      "Zohar, Balak 29:7",
+      "Jerusalem Talmud Sanhedrin 3:1:2",
+      "Arukh HaShulchan HeAtid, Laws of Zeraim 46:9"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 23:42"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 23:42:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Leviticus 23:42:"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-001",
+     "category": "paraphrase",
+     "query": "A giant sea creature gobbled up the prophet who fled from God",
+     "top5": [
+      "Legends of the Jews 1:1:72",
+      "Pesach Haggadah, Magid, First Half of Hallel 4",
+      "Ramban on Leviticus 11:10:1",
+      "Shadal on Genesis 1:9:1",
+      "Siftei Chakhamim, Genesis 6:4:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Jonah 2:1"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-005",
+     "category": "paraphrase",
+     "query": "A stairway reaching up to the sky appeared to Jacob while he slept",
+     "top5": [
+      "Or HaChaim on Genesis 29:25:4",
+      "Tur HaArokh, Genesis 31:23:1",
+      "Genesis 29:25",
+      "Ramban on Genesis 31:23:1",
+      "Torah, Genesis 35:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 28:12"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 28:12:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 28:12:"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-006",
+     "category": "paraphrase",
+     "query": "The infant Moses was hidden in a floating basket among the reeds",
+     "top5": [
+      "Rashbam on Exodus 2:6:1",
+      "Rabbeinu Bahya, Bamidbar 20:2:1",
+      "Exodus 2:6",
+      "Numbers 17:21",
+      "Ezekiel 42"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 2:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 2:5"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 2:3:"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-007",
+     "category": "paraphrase",
+     "query": "The people were fed bread that fell from the sky in the wilderness",
+     "top5": [
+      "Chizkuni, Numbers 21:5:1",
+      "Pesach Haggadah, Magid, Dayenu 11",
+      "Kos Eliyahu on Pesach Haggadah, Magid, Dayenu 11:1",
+      "Pesach Haggadah, Magid, Ha Lachma Anya 3",
+      "Bereshit Rabbah 15:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 16:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 16:14"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 16:4:"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-009",
+     "category": "paraphrase",
+     "query": "The people fashioned a golden bull while Moses was away on the mountain",
+     "top5": [
+      "Tur HaArokh, Exodus 32:11:1",
+      "Tur HaArokh, Deuteronomy 9:26:1",
+      "Sforno on Exodus 24:18:1",
+      "Rabbeinu Bahya, Shemot 32:15:1",
+      "Tze'enah Ure'enah, Ki Tisa 31"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 32:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 32:1"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 32:4:"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-014",
+     "category": "paraphrase",
+     "query": "The strongman pushed the pillars apart and brought the building down on himself and his enemies",
+     "top5": [
+      "From David to Destruction, The Rise and Fall of Shlomo HaMelech, David HaMelech's Last Instructions 15",
+      "Siftei Chakhamim, Exodus 27:10:1",
+      "Legends of the Jews 4:5:96",
+      "II Kings 10:26",
+      "Sefer HaYashar (midrash), Book of Genesis, Noach 7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Judges 16:30"
+      },
+      {
+       "grade": 1,
+       "ref": "Judges 16:29"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-017",
+     "category": "paraphrase",
+     "query": "Act fairly, be kind and live modestly before God",
+     "top5": [
+      "Iggeret HaRamban 5",
+      "Genesis 24:12",
+      "Sha'arei Kedusha, Part 1 3:7",
+      "Sha'arei Orah, Third and Fourth Gates, Seventh and Eight Sefirah 4",
+      "Kitzur Shulchan Arukh 162:10"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Micah 6:8"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-018",
+     "category": "paraphrase",
+     "query": "God cares more about compassion than about animal offerings",
+     "top5": [
+      "Mishnah Chullin 5:1",
+      "Leviticus 1:3",
+      "Tze'enah Ure'enah, Pinchas 25",
+      "Rashi on Leviticus 1:3:3",
+      "Leviticus 1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Hosea 6:6"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-020",
+     "category": "paraphrase",
+     "query": "Reverence for God is where wisdom starts",
+     "top5": [
+      "Mishneh Torah, Torah Study 5:1",
+      "Midrash Aggadah, Genesis 1:1:2",
+      "Sefer Chasidim 159:1",
+      "Rashi on Proverbs 1:20:1",
+      "Genesis 24:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Proverbs 1:7"
+      },
+      {
+       "grade": 2,
+       "ref": "Proverbs 9:10"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-022",
+     "category": "paraphrase",
+     "query": "The person content with his lot is the truly wealthy one",
+     "top5": [
+      "Pirkei DeRabbi Eliezer 27:1",
+      "Malbim on Proverbs 14:24:2",
+      "Kli Yakar on Genesis 33:9:1",
+      "Proverbs 14:24",
+      "Daf Shevui to Kiddushin 42a:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Pirkei Avot 4:1"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-026",
+     "category": "paraphrase",
+     "query": "Leave the edges of your field unharvested for poor people",
+     "top5": [
+      "Tur HaArokh, Exodus 23:11:1",
+      "Weekday Siddur Sefard Linear, The Morning Prayers, Blessings of the Torah 38",
+      "Shabbat Siddur Sefard Linear, The Morning Prayers, Blessings of the Torah 38",
+      "Machzor Yom Kippur Ashkenaz Linear, The Morning Prayers, Blessings of the Torah 32",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Sefer Vayikra, Torah Ohr, Kedoshim 35"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 19:9"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 23:22"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 19:10"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-027",
+     "category": "paraphrase",
+     "query": "Judges must be impartial and must not accept payoffs",
+     "top5": [
+      "Chizkuni, Deuteronomy 16:19:2",
+      "Sforno on Genesis 43:11:4",
+      "Ruth 1:1",
+      "Teshuvot HaRi Migash 114:4",
+      "Ibn Ezra on Ruth 1:1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 16:19"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 16:19:"
+      }
+     ]
+    },
+    {
+     "id": "paraphrase-028",
+     "category": "paraphrase",
+     "query": "If you find your countryman's wandering cow, bring it home to him",
+     "top5": [
+      "Tze'enah Ure'enah, Mishpatim 45",
+      "Tur HaArokh, Genesis 20:13:1",
+      "I Samuel 6",
+      "Vayikra Rabbah 34:13",
+      "Rashi on II Chronicles 21:9:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 23:4"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 22:1:"
+      }
+     ]
+    },
+    {
+     "id": "indirect-004",
+     "category": "indirect",
+     "query": "the source verse for the prohibition of tattoos",
+     "top5": [
+      "Leviticus 11:3",
+      "Ramban on Leviticus 11:3:1",
+      "Siftei Chakhamim, Leviticus 18:6:1",
+      "Ezra ben Solomon on Song of Songs 1:2:1",
+      "Siftei Chakhamim, Numbers 5:13:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 19:28"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 19:28:"
+      }
+     ]
+    },
+    {
+     "id": "indirect-028",
+     "category": "indirect",
+     "query": "הפסוק שאומרים פעמיים ביום על אחדות ה'",
+     "top5": [
+      "HaKtav VeHaKabalah, Postscript 2",
+      "Rashi on Sukkah 55a:11:1",
+      "Mishnat Eretz Yisrael on Mishnah Taanit 4:3:9",
+      "Genesis 1:14",
+      "Perush Maharzu on Bamidbar Rabbah 11:2:21"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:4"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 6:4:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Deuteronomy 6:4:"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-002",
+     "category": "multi_source",
+     "query": "Where does the Torah forbid murder?",
+     "top5": [
+      "Numbers 35:6",
+      "Numbers 35:11",
+      "Chizkuni, Deuteronomy 21:8:1",
+      "Rabbeinu Bahya, Devarim 21:1:2",
+      "Chizkuni, Deuteronomy 21:7:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 20:13"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 5:17"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 9:6"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-004",
+     "category": "multi_source",
+     "query": "Which verses describe the Passover lamb and when it is eaten?",
+     "top5": [
+      "Deuteronomy 16:2",
+      "Tur HaArokh, Exodus 12:6:1",
+      "Rashi on Deuteronomy 16:2:2",
+      "Siftei Chakhamim, Leviticus 7:19:3",
+      "Chizkuni, Leviticus 21:14:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 12:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 12:6"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 23:5"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-008",
+     "category": "multi_source",
+     "query": "Compare how Rashi and Ramban explain the first verse of the Torah",
+     "top5": [
+      "Rashbam on Exodus 15:6:3",
+      "Chizkuni, Leviticus 8:2:1",
+      "Rashi on II Samuel 12:4:1",
+      "Rashbam on Numbers 8:13:1",
+      "Or HaChaim on Numbers 11:24:1"
+     ],
+     "gold": [
+      {
+       "grade": 1,
+       "ref": "Genesis 1:1"
+      },
+      {
+       "grade": 2,
+       "prefix": "Rashi on Genesis 1:1:"
+      },
+      {
+       "grade": 2,
+       "prefix": "Ramban on Genesis 1:1:"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-009",
+     "category": "multi_source",
+     "query": "What are the biblical sources for wearing tzitzit and how does Rashi explain the verse?",
+     "top5": [
+      "Numbers 15:39",
+      "Ibn Ezra on Numbers 15:39:1",
+      "Midrash Tanchuma, Noach 15:1",
+      "Rabbeinu Bahya, Bamidbar 15:38:5",
+      "Torah, Numbers 15:38"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 15:38"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:12"
+      },
+      {
+       "grade": 2,
+       "prefix": "Rashi on Numbers 15:38:"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-010",
+     "category": "multi_source",
+     "query": "Where does the Torah discuss cities of refuge for accidental killers?",
+     "top5": [
+      "Tze'enah Ure'enah, Vaetchanan 11",
+      "Siftei Chakhamim, Numbers 35:14:1",
+      "Tze'enah Ure'enah, Masei 13",
+      "English Explanation of Mishnah Makkot 2:1:1",
+      "English Explanation of Mishnah Makkot 2:6:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 35:11"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 19:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 21:13"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-012",
+     "category": "multi_source",
+     "query": "What are the sources for reciting the Shema in the evening and the morning, in the Torah and the Mishnah?",
+     "top5": [
+      "Berakhot 2a",
+      "Machzor Yom Kippur Ashkenaz Linear, The Morning Prayers, Reader's Repetition of the Amidah 402",
+      "Pesach Haggadah, Magid, Story of the Five Rabbis 1",
+      "Yismach Yisrael on Pesach Haggadah, Magid, Story of the Five Rabbis 1:3",
+      "Mishneh Torah, Prayer and the Priestly Blessing 3:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:7"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 1:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishnah Berakhot 1:2"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-013",
+     "category": "multi_source",
+     "query": "What is the source in the Mishnah for the thirty-nine categories of forbidden work on Shabbat and what does the Torah say about work on the Sabbath?",
+     "top5": [
+      "Mishnah Keritot 3:10",
+      "English Explanation of Mishnah Shabbat 7:1:4",
+      "Tur HaArokh, Exodus 35:3:1",
+      "Bartenura on Mishnah Keritot 3:10:2",
+      "Exodus 35:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Shabbat 7:2"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 20:10"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 35:2"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-015",
+     "category": "multi_source",
+     "query": "Where does the Torah command circumcision?",
+     "top5": [
+      "Siftei Chakhamim, Deuteronomy 25:18:3",
+      "Siftei Chakhamim, Genesis 18:1:1",
+      "Siftei Chakhamim, Genesis 1:1:3",
+      "Rashbam on Genesis 26:5:2",
+      "Genesis 26:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 17:10"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 17:12"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 12:3"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-016",
+     "category": "multi_source",
+     "query": "Where does the Torah tell parents to teach their children about the Exodus and about its commandments?",
+     "top5": [
+      "Or HaChaim on Exodus 1:1:1",
+      "Tze'enah Ure'enah, Nitzavim 11",
+      "Aggadat Bereshit 17:2",
+      "Chizkuni, Leviticus 19:3:2",
+      "Exodus 1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 13:8"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:7"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 12:26"
+      }
+     ]
+    },
+    {
+     "id": "multi_source-022",
+     "category": "multi_source",
+     "query": "מה כתוב בשתי גרסאות עשרת הדברות על כיבוד אב ואם?",
+     "top5": [
+      "Mishnah Peah, Preface 9",
+      "Mishnat Eretz Yisrael on Mishnah Peah, Preface 9:6",
+      "Leviticus 19:3",
+      "Ohr Chadash 9:25:6",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Yitro, Torah Ohr 1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 20:12"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 5:16"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 20:12:"
+      }
+     ]
+    },
+    {
+     "id": "conflicting-002",
+     "category": "conflicting",
+     "query": "What is the dispute between the schools of Shammai and Hillel about an egg laid on a festival?",
+     "top5": [
+      "English Explanation of Mishnah Eduyot 4:2:2",
+      "Ein Yaakov (Glick Edition), Shabbat 2:2",
+      "Pirkei DeRabbi Eliezer 18:1",
+      "Pirkei Avot 5:17",
+      "Mishnah Beitzah 1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Beitzah 1:1"
+      }
+     ]
+    },
+    {
+     "id": "conflicting-005",
+     "category": "conflicting",
+     "query": "What do Shammai and Hillel disagree about regarding the minimum amount of dough that requires hallah?",
+     "top5": [
+      "Bartenura on Mishnah Eduyot 4:1:2",
+      "Mishnah Eduyot 4:1",
+      "Rashi on Exodus 16:36:1",
+      "Maaseh Rav 38:1",
+      "English Explanation of Mishnah Challah 4:1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Eduyot 1:2"
+      }
+     ]
+    },
+    {
+     "id": "conflicting-006",
+     "category": "conflicting",
+     "query": "What is the disagreement about the rival wives of a deceased brother in levirate marriage?",
+     "top5": [
+      "Mishnah Yevamot 1:2",
+      "English Explanation of Mishnah Eduyot 4:8:2",
+      "Mishnah Eduyot 4:8",
+      "Tosefta Yevamot 1:1",
+      "Mishnah Yevamot 1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Yevamot 1:4"
+      }
+     ]
+    },
+    {
+     "id": "conflicting-013",
+     "category": "conflicting",
+     "query": "What do Shammai and Hillel say about the grounds for divorce?",
+     "top5": [
+      "English Explanation of Mishnah Gittin 8:4:2",
+      "English Explanation of Mishnah Gittin 8:9:2",
+      "English Explanation of Mishnah Gittin 8:8:3",
+      "The Jewish Spiritual Heroes, Volume I; The Creators of the Mishna, Shammai, Hillel's Colleague 27",
+      "Mishnah Eduyot 4:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Gittin 9:10"
+      }
+     ]
+    },
+    {
+     "id": "conflicting-014",
+     "category": "conflicting",
+     "query": "Where do the schools disagree about exchanging second-tithe money into gold dinars?",
+     "top5": [
+      "Tosefta Maaser Sheni (Lieberman) 3:3",
+      "Mishnah Eduyot 1:9",
+      "Tosefta Demai 4:15",
+      "Mishnah Eduyot 1:10",
+      "Tosefta Demai 4:14"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Maaser Sheni 2:7"
+      }
+     ]
+    },
+    {
+     "id": "context-004",
+     "category": "context",
+     "query": "Who is rich?",
+     "top5": [
+      "Sefer Daniel; Opportunity in Exile, Glossary 117",
+      "Kitzur Shulchan Arukh 124:5",
+      "From David to Destruction, The Failures of Beit Achav, Two Tales of Yehoshafat 17",
+      "Siddur Edot HaMizrach, Mishna Study for Shabbat, Pirkei Avot 1",
+      "Leviticus 26:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Pirkei Avot 4:1"
+      }
+     ]
+    },
+    {
+     "id": "context-005",
+     "category": "context",
+     "query": "Which one is about parents?",
+     "top5": [
+      "Leviticus 19:3",
+      "Chizkuni, Leviticus 19:3:2",
+      "Rashbam on Leviticus 19:3:1",
+      "Tur HaArokh, Exodus 20:13:1",
+      "Rabbeinu Bahya, Devarim 1:5:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 20:12"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 5:16"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 20:12:"
+      }
+     ]
+    },
+    {
+     "id": "context-009",
+     "category": "context",
+     "query": "What did the brothers do to him first?",
+     "top5": [
+      "Sefer HaYashar (midrash), Book of Genesis, Miketz 21",
+      "Rabbeinu Bahya, Bereshit 37:17:1",
+      "Tze'enah Ure'enah, Megillot, Song of Songs 8:1",
+      "Genesis 42:3",
+      "Tur HaArokh, Genesis 45:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 37:24"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 37:23"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 37:24:"
+      }
+     ]
+    },
+    {
+     "id": "context-010",
+     "category": "context",
+     "query": "Where does it say to put it on the doorposts?",
+     "top5": [
+      "Exodus 21:6",
+      "Rashi on Exodus 21:6:2",
+      "Tze'enah Ure'enah, Haftarot, Parashat HaChodesh 4",
+      "Kitzur Shulchan Arukh 11:11",
+      "Tze'enah Ure'enah, Vaetchanan 24"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:9"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 6:9:"
+      }
+     ]
+    },
+    {
+     "id": "context-011",
+     "category": "context",
+     "query": "What did the people of Nineveh do when they heard?",
+     "top5": [
+      "Rabbeinu Bahya, Bamidbar 24:11:1",
+      "Legends of the Jews 3:1:55",
+      "Depths of Yonah 1:1:5",
+      "Redeeming Relevance; Deuteronomy, Introduction 4",
+      "Jonah 1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Jonah 3:5"
+      },
+      {
+       "grade": 1,
+       "ref": "Jonah 3:6"
+      }
+     ]
+    },
+    {
+     "id": "context-014",
+     "category": "context",
+     "query": "What is the second line?",
+     "top5": [
+      "Sforno on Genesis 27:23:1",
+      "Bamidbar Rabbah 11:8",
+      "Numbers 6:23",
+      "Genesis 27:23",
+      "Rabbeinu Bahya, Bereshit 49:9:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 6:25"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Numbers 6:25:"
+      }
+     ]
+    },
+    {
+     "id": "context-015",
+     "category": "context",
+     "query": "What do Beit Shammai say?",
+     "top5": [
+      "Rashi on Eruvin 13b:11:2",
+      "Bartenura on Mishnah Terumot 1:6:3",
+      "Berakhot 2a",
+      "Eruvin 13b:11",
+      "English Explanation of Mishnah Berakhot 8:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 1:3"
+      }
+     ]
+    },
+    {
+     "id": "context-016",
+     "category": "context",
+     "query": "What did he dream?",
+     "top5": [
+      "Kli Yakar on Genesis 28:10:1",
+      "Ramban on Genesis 28:17:1",
+      "Genesis 23:2",
+      "Ramban on Genesis 23:2:1",
+      "Genesis 28:10"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 28:12"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 28:12:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 28:12:"
+      }
+     ]
+    },
+    {
+     "id": "context-017",
+     "category": "context",
+     "query": "What was the first sign he was given?",
+     "top5": [
+      "Midrash Tanchuma, Shemot 24:1",
+      "Tur HaArokh, Exodus 8:6:1",
+      "Ramban on Exodus 4:21:1",
+      "Pesach Haggadah, Magid, First Fruits Declaration 23",
+      "Pesach Haggadah, Magid, The Ten Plagues 17"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 4:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 4:2"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 4:3:"
+      }
+     ]
+    },
+    {
+     "id": "context-018",
+     "category": "context",
+     "query": "What happened to Haman?",
+     "top5": [
+      "Tze'enah Ure'enah, Megillot, Megillat Esther 4:7",
+      "Radak on Genesis 24:55:1",
+      "Tze'enah Ure'enah, Tetzaveh 33",
+      "Tze'enah Ure'enah, Megillot, Megillat Esther 7:6",
+      "Esther 6:14"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Esther 7:10"
+      }
+     ]
+    },
+    {
+     "id": "context-019",
+     "category": "context",
+     "query": "What did she tell her mother-in-law?",
+     "top5": [
+      "Redeeming Relevance; Exodus, CHAPTER 5 Yitro; The First Other 27",
+      "Ruth 1:14",
+      "Tze'enah Ure'enah, Megillot, Ruth 3:9",
+      "Tze'enah Ure'enah, Megillot, Ruth 1:12",
+      "Ruth Rabbah 5:11"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ruth 1:16"
+      }
+     ]
+    },
+    {
+     "id": "context-022",
+     "category": "context",
+     "query": "How long did it last?",
+     "top5": [
+      "Tur HaArokh, Exodus 9:12:1",
+      "Chizkuni, Deuteronomy 28:59:1",
+      "Midrash Tanchuma, Vaera 13:3",
+      "Tze'enah Ure'enah, Bo 16",
+      "Exodus 9:14"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 10:22"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 10:22:"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-004",
+     "category": "halakhic_text",
+     "query": "Which categories of work are forbidden on Shabbat and carry liability?",
+     "top5": [
+      "Tur HaArokh, Exodus 35:3:1",
+      "English Explanation of Mishnah Shabbat 7:1:4",
+      "English Explanation of Mishnah Shevuot 1:1:4",
+      "Rabbeinu Bahya, Shemot 35:2:2",
+      "Mishneh Torah, Sabbath 24:13"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 7:1"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-006",
+     "category": "halakhic_text",
+     "query": "When should one light the Shabbat candles?",
+     "top5": [
+      "Ben Ish Hai, Halachot 2nd Year, Noach 8:1",
+      "Mishnah Tamid 3:9",
+      "Arukh HaShulchan, Orach Chaim 679:1",
+      "Ben Ish Hai, Halachot 2nd Year, Noach 2:1",
+      "Kitzur Shulchan Arukh 75:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 261:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 263:4"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-007",
+     "category": "halakhic_text",
+     "query": "What does the Sefer HaChinukh say about the commandment to love fellow Jews?",
+     "top5": [
+      "Flames of Faith, Acknowledgements 14",
+      "Sha'arei Kedusha, Part 1 4:13",
+      "Sha'arei Kedusha, Part 1 4:7",
+      "Leviticus 19:18",
+      "Sha'arei Kedusha, Part 3 4:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Sefer HaChinukh 243:1"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-010",
+     "category": "halakhic_text",
+     "query": "What is repentance according to Maimonides?",
+     "top5": [
+      "Depths of Yonah 3:4:19",
+      "Depths of Yonah 1:4:16",
+      "Radak on Jonah 3:7:1",
+      "Depths of Yonah 1:2:10",
+      "Nehemiah 9:35"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Repentance 2:2"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-011",
+     "category": "halakhic_text",
+     "query": "Who is obligated to have a mezuzah on their door?",
+     "top5": [
+      "Torah, Deuteronomy 6:9",
+      "Kitzur Shulchan Arukh 11:16",
+      "Sefer Hamitzvot of Rasag, Positive Commandments 8",
+      "Teshuvot Maharam, Cremona Edition 108:1",
+      "Chayyei Adam 15:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 5:10"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishneh Torah, Tefillin, Mezuzah and the Torah Scroll 6:8"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-012",
+     "category": "halakhic_text",
+     "query": "How many times a day must the Shema be read according to the Mishneh Torah?",
+     "top5": [
+      "Berakhot 2a",
+      "Shulchan Arukh, Orach Chayim 70:5",
+      "Shulchan Arukh, Orach Chayim 669:1",
+      "Mishneh Torah, Reading the Shema 1:13",
+      "Pesach Haggadah, Magid, Story of the Five Rabbis 2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Reading the Shema 1:1"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-014",
+     "category": "halakhic_text",
+     "query": "מתי מדליקים נרות שבת?",
+     "top5": [
+      "Shabbat 22b",
+      "Abudarham, Chanukah 14",
+      "Melammed Lehoil Part I 46:1",
+      "Shoel uMeshiv Mahadura II 2:23:4",
+      "Kitzur Shulchan Arukh 131:14"
+     ],
+     "gold": [
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 261:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 263:4"
+      }
+     ]
+    },
+    {
+     "id": "halakhic_text-015",
+     "category": "halakhic_text",
+     "query": "מהי מצוות אהבת ישראל בספר החינוך?",
+     "top5": [
+      "Torah, Deuteronomy 25:17",
+      "Birkat Asher on Torah, Deuteronomy 25:17:3",
+      "Mishneh Torah, Human Dispositions 6:4",
+      "Mishnah Berakhot 1:4",
+      "Shem MiShmuel, Achrei Mot 1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Sefer HaChinukh 243:1"
+      }
+     ]
+    },
+    {
+     "id": "talmud_en-001",
+     "category": "talmud_en",
+     "query": "What does the Talmud say God does in prayer, in connection with tefillin?",
+     "top5": [
+      "Noam Elimelekh, Sefer Bereshit, Bereshit 1:3",
+      "Terumat HaDeshen, Part I 15:2",
+      "Mishnat Eretz Yisrael on Mishnah Taanit 2:3:3",
+      "Pirkei Avot 3:2",
+      "Mishnah Yoma 7:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 6a:17"
+      }
+     ]
+    },
+    {
+     "id": "talmud_en-002",
+     "category": "talmud_en",
+     "query": "How does the Talmud describe the world to come?",
+     "top5": [
+      "English Explanation of Mishnah Sanhedrin 10:1:1",
+      "English Explanation of Mishnah Sotah 2:2:1",
+      "Daf Shevui to Kiddushin 69a:19",
+      "Daf Shevui to Sukkah 55b:14",
+      "English Explanation of Mishnah Tamid 3:6:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 17a:12"
+      }
+     ]
+    },
+    {
+     "id": "talmud_en-003",
+     "category": "talmud_en",
+     "query": "What did Beruriah tell her husband about praying for the wicked neighbors to die?",
+     "top5": [
+      "Mishnah Yoma 7:1",
+      "Etz Yosef on Devarim Rabbah 8:1:1",
+      "Shulchan Arukh, Orach Chayim 108",
+      "Exodus 11:2",
+      "Leviticus 6:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 10a:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Berakhot 10a:3"
+      }
+     ]
+    },
+    {
+     "id": "talmud_en-005",
+     "category": "talmud_en",
+     "query": "How did Rabbi Akiva die, according to the Talmud, and what was he reciting?",
+     "top5": [
+      "Tosefta Rosh Hashanah 2:9",
+      "Tosefta Rosh Hashanah (Lieberman) 2:11",
+      "English Explanation of Mishnah Berakhot 6:8:1",
+      "English Explanation of Mishnah Rosh Hashanah 4:5:3",
+      "English Explanation of Mishnah Berakhot 7:3:10"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 61b:9"
+      }
+     ]
+    },
+    {
+     "id": "talmud_en-006",
+     "category": "talmud_en",
+     "query": "Which dreams does the Talmud say come true?",
+     "top5": [
+      "Genesis 40:5",
+      "Legends of the Jews 2:1:152",
+      "Or HaChaim on Genesis 37:5:5",
+      "Tur HaArokh, Genesis 42:9:1",
+      "Radak on Genesis 41:37:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 55b:20"
+      }
+     ]
+    },
+    {
+     "id": "talmud_en-007",
+     "category": "talmud_en",
+     "query": "How is the night divided into watches?",
+     "top5": [
+      "Ein Yaakov, Berakhot 1:6",
+      "Eikhah Rabbah 2:22",
+      "Rashi on Exodus 14:24:1",
+      "Chizkuni, Exodus 14:24:1",
+      "Ein Yaakov (Glick Edition), Berakhot 1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 3b:10"
+      },
+      {
+       "grade": 1,
+       "ref": "Berakhot 3a:6"
+      }
+     ]
+    },
+    {
+     "id": "derived_commentary-040",
+     "category": "derived_commentary",
+     "query": "מה אומר רש״י על הפסוק: וכל אשר אין לו סנפיר וקשקשת בימים",
+     "top5": [
+      "Torah, Leviticus 11:12",
+      "Torah, Leviticus 11:9",
+      "Toledot Yitzchak on Torah, Leviticus 11:12:1",
+      "Mishnah Chullin 3:7",
+      "Chullin 66b"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Leviticus 11:10:"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 11:10"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Leviticus 11:10:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-001",
+     "category": "topical_en",
+     "query": "Why did God accept Abel's offering but not Cain's?",
+     "top5": [
+      "Legends of the Jews 1:3:2",
+      "Tze'enah Ure'enah, Bereshit 80",
+      "Tze'enah Ure'enah, Bereshit 82",
+      "Genesis 4:3",
+      "Book of Jubilees 4:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 4:4"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 4:5"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 4:4:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-003",
+     "category": "topical_en",
+     "query": "What happened to the people who tried to build a city with a tall tower, and why couldn't they understand each other afterwards?",
+     "top5": [
+      "Siftei Chakhamim, Genesis 19:20:1",
+      "Bereshit Rabbah 38:8",
+      "Sefer HaYashar (midrash), Book of Genesis, Noach 14",
+      "Genesis 11:4",
+      "Rabbeinu Bahya, Bamidbar 16:29:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 11:7"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 11:8"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 11:9"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-005",
+     "category": "topical_en",
+     "query": "What was Abraham's argument when he bargained with God over saving the wicked cities?",
+     "top5": [
+      "Redeeming Relevance; Exodus, CHAPTER 2 Moshe's Stutter; The Pardonable Sin 6",
+      "Sefer Daniel; Opportunity in Exile, Perek 3, Chananiah, Mishael and Azariah Refuse to Bow to Nevuchadnetzar's Statue 2:36",
+      "Siftei Chakhamim, Genesis 18:29:1",
+      "Sha'arei Orah, Fifth Gate, Sixth Sefirah 173",
+      "Midrash Tanchuma, Toldot 4:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 18:25"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 18:24"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 18:32"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-007",
+     "category": "topical_en",
+     "query": "How did the younger twin trick his blind father into giving him the firstborn's blessing?",
+     "top5": [
+      "Tze'enah Ure'enah, Toldot 76",
+      "Genesis 27:33",
+      "Kli Yakar on Genesis 48:14:1",
+      "Tze'enah Ure'enah, Vayeitze 12",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Toldot, Torah Ohr 119"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 27:19"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 27:23"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 27:19:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-010",
+     "category": "topical_en",
+     "query": "How was the infant Moses saved from the king's decree to kill Hebrew baby boys?",
+     "top5": [
+      "Chizkuni, Exodus 2:6:1",
+      "Tur HaArokh, Exodus 1:10:1",
+      "Exodus 2:6",
+      "Exodus 1:16",
+      "Exodus 1:17"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 2:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 2:5"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 2:3:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-011",
+     "category": "topical_en",
+     "query": "What excuse did Moses give at the burning bush for not being the right person to confront Pharaoh?",
+     "top5": [
+      "Exodus 10:1",
+      "Rabbeinu Bahya, Shemot 3:11:2",
+      "Exodus 3:2",
+      "Rashbam on Exodus 10:1:1",
+      "Rabbeinu Bahya, Shemot 7:3:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 4:10"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 3:11"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 4:10:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-012",
+     "category": "topical_en",
+     "query": "Why did God make Pharaoh stubborn so that he would not let the Israelites go?",
+     "top5": [
+      "Exodus 9:7",
+      "Or HaChaim on Exodus 7:14:1",
+      "Exodus 7:14",
+      "Shemot Rabbah 11:4",
+      "Shemot Rabbah 9:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 7:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 10:1"
+      },
+      {
+       "grade": 2,
+       "prefix": "Rashi on Exodus 7:3:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-013",
+     "category": "topical_en",
+     "query": "What were the Israelites told to do with the blood of the sacrifice on the night of the last plague?",
+     "top5": [
+      "Tze'enah Ure'enah, Bo 4",
+      "Rabbeinu Bahya, Shemot 10:5:2",
+      "Pesach Haggadah, Magid, Rabban Gamliel's Three Things 2",
+      "Pesach Haggadah, Magid, The Ten Plagues 17",
+      "Pesach Haggadah, Magid, The Ten Plagues 7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 12:7"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 12:13"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 12:13:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-014",
+     "category": "topical_en",
+     "query": "What happened when the nation was trapped between the pursuing army and the water?",
+     "top5": [
+      "Pesach Haggadah, Magid, The Ten Plagues 18",
+      "Midrash BeChiddush on Pesach Haggadah, Magid, The Ten Plagues 18:27",
+      "Mishnah Shabbat 3:4",
+      "Midrash Tanchuma, Emor 9:1",
+      "Rabbeinu Bahya, Shemot 7:24:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 14:21"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 14:22"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 14:16"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-015",
+     "category": "topical_en",
+     "query": "Why did the people grumble at the first place they camped after crossing the sea?",
+     "top5": [
+      "Rabbeinu Bahya, Shemot 15:27:2",
+      "Joshua 1:10",
+      "Abarbanel on Joshua 1:10:2",
+      "Chizkuni, Exodus 19:2:3",
+      "Judges 11:20"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 15:23"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 15:24"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 15:25"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-018",
+     "category": "topical_en",
+     "query": "Why did Moses' father-in-law tell him to appoint other judges?",
+     "top5": [
+      "Chizkuni, Deuteronomy 1:9:1",
+      "Redeeming Relevance; Exodus, CHAPTER 5 Yitro; The First Other 22",
+      "Deuteronomy 16:18",
+      "Exodus 18:15",
+      "Kli Yakar on Exodus 18:15:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 18:17"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 18:18"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 18:21"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-020",
+     "category": "topical_en",
+     "query": "What did Aaron's two eldest sons do that caused them to die in the sanctuary?",
+     "top5": [
+      "Leviticus 16:1",
+      "Ibn Ezra on Leviticus 10:8:1",
+      "Leviticus 10:8",
+      "Or HaChaim on Leviticus 16:1:13",
+      "Shemot Rabbah 38:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 10:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 10:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 10:3"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-023",
+     "category": "topical_en",
+     "query": "Why was Moses' sister struck with a skin disease?",
+     "top5": [
+      "Da'at Zekenim on Deuteronomy 24:8:1",
+      "Deuteronomy 24:8",
+      "Ezra 9:12",
+      "Numbers 32:33",
+      "Joshua 13:21"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 12:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 12:10"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Numbers 12:1:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-025",
+     "category": "topical_en",
+     "query": "Why was Moses told he would not lead the people into the promised land?",
+     "top5": [
+      "Rabbeinu Bahya, Bamidbar 31:2:1",
+      "Chizkuni, Exodus 32:11:1",
+      "Or HaChaim on Exodus 33:2:1",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Vaetchanan, Torah Ohr 26",
+      "Tze'enah Ure'enah, Pinchas 23"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 20:12"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 20:11"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Numbers 20:12:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-026",
+     "category": "topical_en",
+     "query": "What was unusual about the animal that Balaam was riding on the road?",
+     "top5": [
+      "Tze'enah Ure'enah, Balak 9",
+      "Numbers 22:23",
+      "Rabbeinu Bahya, Bereshit 7:2:1",
+      "Rabbeinu Bahya, Bamidbar 23:4:1",
+      "Hadar Zekenim on Torah, Genesis 45:12:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 22:28"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 22:30"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Numbers 22:28:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-027",
+     "category": "topical_en",
+     "query": "What happened to the man who led a rebellion against Moses and Aaron's leadership?",
+     "top5": [
+      "Exodus 6:26",
+      "Zohar 2:26b",
+      "Numbers 17:25",
+      "Exodus 32:1",
+      "Torah, Exodus 6:26"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 16:31"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 16:32"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 16:33"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-029",
+     "category": "topical_en",
+     "query": "Why does the Torah require a safety barrier around a flat roof?",
+     "top5": [
+      "Sifra, Tzav, Chapter 16 1",
+      "Daf Shevui to Sukkah 10b:10",
+      "Rabbeinu Bahya, Bereshit 45:4:2",
+      "Chidushei Agadot on Pesachim 118b:4",
+      "Chizkuni, Exodus 14:30:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:8"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 22:8:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-031",
+     "category": "topical_en",
+     "query": "Which verse tells the people that God set before them a choice and urges them to pick the good path?",
+     "top5": [
+      "Rashbam on Exodus 19:23:1",
+      "Midrash Tanchuma Buber, Vayetzei 22:2",
+      "Exodus 19:23",
+      "Avot DeRabbi Natan 2:7",
+      "Tze'enah Ure'enah, Re'eh 2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 30:19"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 30:15"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 30:19:"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-032",
+     "category": "topical_en",
+     "query": "What did Samuel say to King Saul when he kept the best livestock after the war?",
+     "top5": [
+      "Or HaChaim on Genesis 14:12:2",
+      "Genesis 14:12",
+      "Rabbeinu Chananel on Exodus 25:23:1",
+      "I Samuel 15",
+      "Tze'enah Ure'enah, Haftarot, First Day of Rosh Hashanah 12"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Samuel 15:22"
+      },
+      {
+       "grade": 2,
+       "ref": "I Samuel 15:23"
+      },
+      {
+       "grade": 1,
+       "ref": "I Samuel 15:19"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-033",
+     "category": "topical_en",
+     "query": "How did Elijah show the people that the Lord is God on Mount Carmel?",
+     "top5": [
+      "Tze'enah Ure'enah, Haftarot, Beshalach 32",
+      "Legends of the Jews 4:7:8",
+      "Chizkuni, Exodus 24:4:1",
+      "Aggadat Bereshit 80:2",
+      "Rabbeinu Bahya, Devarim 12:13:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Kings 18:38"
+      },
+      {
+       "grade": 2,
+       "ref": "I Kings 18:39"
+      },
+      {
+       "grade": 1,
+       "ref": "I Kings 18:24"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-034",
+     "category": "topical_en",
+     "query": "How did God appear to Elijah in the cave after the earthquake and fire?",
+     "top5": [
+      "Zohar, Bereshit 4:11",
+      "From David to Destruction, Eliyahu HaNavi and the Drought of Faith, Why Not Also Kill Achav and Izevel? 13",
+      "Tze'enah Ure'enah, Haftarot, Pinchas 4",
+      "Midrash Tanchuma, Pekudei 3:14",
+      "Ein Yaakov (Glick Edition), Khagigah 2:29"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Kings 19:11"
+      },
+      {
+       "grade": 2,
+       "ref": "I Kings 19:12"
+      },
+      {
+       "grade": 1,
+       "ref": "I Kings 19:13"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-036",
+     "category": "topical_en",
+     "query": "What kind of fasting does Isaiah say God actually wants?",
+     "top5": [
+      "Tze'enah Ure'enah, Haftarot, Shacharit for Yom Kippur 9",
+      "Pesach Haggadah, Barech, Birkat Hamazon 22",
+      "Sha'arei Orah, Fifth Gate, Sixth Sefirah 5",
+      "Mishnah Rosh Hashanah 1:3",
+      "Esther 9:31"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 58:6"
+      },
+      {
+       "grade": 2,
+       "ref": "Isaiah 58:7"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 58:5"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-038",
+     "category": "topical_en",
+     "query": "Why did Boaz show such kindness to the foreign gleaner in his field?",
+     "top5": [
+      "Zohar, Vayakhel 38:3",
+      "Mishnah Pesachim 10:4",
+      "Ralbag Ruth, Benefits 11",
+      "Ralbag Ruth, Benefits 10",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Vayeshev, Miketz, Vayigash, Torah Ohr 118"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ruth 2:11"
+      },
+      {
+       "grade": 2,
+       "ref": "Ruth 2:12"
+      },
+      {
+       "grade": 1,
+       "ref": "Ruth 2:10"
+      }
+     ]
+    },
+    {
+     "id": "ta-en-039",
+     "category": "topical_en",
+     "query": "Why was the prophet upset when the wicked city repented and was spared?",
+     "top5": [
+      "Ein Yaakov (Glick Edition), Sanhedrin 11:40",
+      "Kohelet Rabbah 7:2:4",
+      "Midrash Tanchuma, Beshalach 15:2",
+      "Tze'enah Ure'enah, Haftarot, Minchah of Yom Kippur 6",
+      "Tze'enah Ure'enah, Haftarot, Minchah of Yom Kippur 2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Jonah 4:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Jonah 4:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Jonah 4:11"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-002",
+     "category": "gemara_en",
+     "query": "In the Talmud story about a disputed oven's purity, why did the rabbis refuse to follow a voice from heaven?",
+     "top5": [
+      "Tosafot Rid on Megillah Second Recension 8b:1",
+      "Mishnat Eretz Yisrael on Mishnah Chagigah 3:2:26",
+      "Mishnah Niddah 9:5",
+      "Mishnah Eduyot 3:7",
+      "Megillah Second Recension 8b"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Bava Metzia 59b:4"
+      },
+      {
+       "grade": 2,
+       "ref": "Bava Metzia 59b:5"
+      },
+      {
+       "grade": 1,
+       "ref": "Bava Metzia 59b:2"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-003",
+     "category": "gemara_en",
+     "query": "According to the Talmud, why was the Second Temple destroyed even though people studied Torah and did good deeds then?",
+     "top5": [
+      "English Explanation of Mishnah Eduyot 8:6:3",
+      "Sha'arei Teshuvah 3:39",
+      "Pirkei Avot 3:15",
+      "Tosafot Yom Tov on Pirkei Avot 3:15:4",
+      "Tze'enah Ure'enah, Vayakhel 27"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Yoma 9b:6"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-004",
+     "category": "gemara_en",
+     "query": "Which Talmudic figure fell asleep for seventy years after asking a man about a fruit tree?",
+     "top5": [
+      "Ein Yaakov (Glick Edition), Taanit 3:18",
+      "Depths of Yonah 2:2:16",
+      "The Jewish Spiritual Heroes, Volume I; The Creators of the Mishna, Choni the Circle Drawer 16",
+      "Depths of Yonah 2:2:15",
+      "Taanit 23a:16"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Taanit 23a:15"
+      },
+      {
+       "grade": 2,
+       "ref": "Taanit 23a:17"
+      },
+      {
+       "grade": 1,
+       "ref": "Taanit 23a:4"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-005",
+     "category": "gemara_en",
+     "query": "How did Rabban Yochanan ben Zakkai get permission to save the Torah academy at Yavneh when Rome besieged Jerusalem?",
+     "top5": [
+      "Mishnah Rosh Hashanah 4:1",
+      "English Explanation of Pirkei Avot 2:8:1",
+      "From David to Destruction, Eliyahu HaNavi and the Drought of Faith, Why Not Also Kill Achav and Izevel? 8",
+      "Pirkei Avot 2:8",
+      "The Jewish Spiritual Heroes, Volume I; The Creators of the Mishna, The Time of the Destruction of the Temple 51"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Gittin 56a:16"
+      },
+      {
+       "grade": 2,
+       "ref": "Gittin 56a:17"
+      },
+      {
+       "grade": 2,
+       "ref": "Gittin 56b:5"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-007",
+     "category": "gemara_en",
+     "query": "What are the seven laws that the Talmud says were commanded to all descendants of Noah?",
+     "top5": [
+      "Rashi on Exodus 24:3:3",
+      "Exodus 24:3",
+      "Mishneh Torah, Kings and Wars 9:1",
+      "Rashi on Genesis 39:9:1",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Introduction 19"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Sanhedrin 56a:24"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-008",
+     "category": "gemara_en",
+     "query": "Why does the Mishnah say that destroying one person is like destroying a whole world?",
+     "top5": [
+      "Tze'enah Ure'enah, Vayera 78",
+      "Tze'enah Ure'enah, Haftarot, Mishpatim 11",
+      "The Jewish Spiritual Heroes, Volume II; The Amoraim of Palestine and the Jerusalem Talmud, Introduction 22",
+      "Tze'enah Ure'enah, Vayera 48",
+      "Siftei Chakhamim, Genesis 50:21:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Sanhedrin 4:5"
+      },
+      {
+       "grade": 2,
+       "ref": "Sanhedrin 37a:13"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-011",
+     "category": "gemara_en",
+     "query": "How many heavenly records are opened on the New Year and who is written in each one?",
+     "top5": [
+      "Ramban on Numbers 16:30:1",
+      "Tur HaArokh, Exodus 34:27:1",
+      "Esther Rabbah 1:15",
+      "Chizkuni, Exodus 17:14:2",
+      "Numbers 16:30"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Rosh Hashanah 16b:12"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishnah Rosh Hashanah 1:2"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-013",
+     "category": "gemara_en",
+     "query": "How does the Talmud derive the practice of saying a hundred blessings every day?",
+     "top5": [
+      "Kitzur Shulchan Arukh 133:20",
+      "Shulchan Arukh, Orach Chayim 46:9",
+      "Mishneh Torah, Blessings 11:16",
+      "Kitzur Shulchan Arukh 20:6",
+      "Abudarham, Fasts, Tishah B'Av 4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Menachot 43b:15"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-014",
+     "category": "gemara_en",
+     "query": "How much wine is one obligated to drink on Purim according to Rava?",
+     "top5": [
+      "Tze'enah Ure'enah, Megillot, Megillat Esther 10:4",
+      "Mishnat Eretz Yisrael on Mishnah Nedarim 8:5:23",
+      "Abudarham, Purim 26",
+      "Ritva on Eruvin 4a:4",
+      "Mishnah Nedarim 8:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Megillah 7b:7"
+      },
+      {
+       "grade": 1,
+       "ref": "Megillah 7b:8"
+      }
+     ]
+    },
+    {
+     "id": "ga-en-015",
+     "category": "gemara_en",
+     "query": "Which five disasters does the Mishnah say befell the Jewish people on the ninth of Av?",
+     "top5": [
+      "Da'at Zekenim on Deuteronomy 32:29:1",
+      "Devarim Rabbah 2:22",
+      "Kli Yakar on Leviticus 14:2:2",
+      "Or HaChaim on Leviticus 26:40:2",
+      "Deuteronomy 32:29"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Ta'anit 4:6"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-001",
+     "category": "halacha_en",
+     "query": "What are the rules for lighting candles before Shabbat begins?",
+     "top5": [
+      "Mishnah Tamid 3:9",
+      "Kitzur Shulchan Arukh 75:4",
+      "Kitzur Shulchan Arukh 139:17",
+      "Siddur Sefard, Shabbat Candle Lighting 1",
+      "Shabbat Siddur Sefard Linear, Candle Lighting, Candle Lighting for Shabbos 1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 5:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 5:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 263:2"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-003",
+     "category": "halacha_en",
+     "query": "How do you make Kiddush over wine on Friday night, and when must it be said?",
+     "top5": [
+      "Mishneh Torah, Sabbath 29:14",
+      "Mishneh Torah, Sabbath 29:21",
+      "Siddur Sefard, Shabbat Evening Meal, Shabbat Eve Kiddush 1",
+      "Shabbat Siddur Sefard Linear, Order of Shabbos in the Home, Kiddush for Shabbos Eve 6",
+      "Shulchan Arukh, Orach Chayim 272:9"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 29:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 29:2"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 29:4"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-004",
+     "category": "halacha_en",
+     "query": "When is carrying things from my house into the street on Shabbat a problem, and what fixes it?",
+     "top5": [
+      "English Explanation of Mishnah Eruvin 9:3:3",
+      "English Explanation of Mishnah Shabbat 1:3:2",
+      "Mishnah Shabbat 7:3",
+      "Redeeming Relevance; Genesis 1:15",
+      "English Explanation of Mishnah Shabbat 10:2:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 18:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Eruvin 1:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishneh Torah, Eruvin 1:4"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-007",
+     "category": "halacha_en",
+     "query": "Which seafood is kosher to eat?",
+     "top5": [
+      "Shulchan Arukh, Yoreh De'ah 83:8",
+      "Chullin 23a",
+      "Sefer HaChinukh 155:3",
+      "Shoel uMeshiv Mahadura I 3:54:3",
+      "English Explanation of Mishnah Avodah Zarah 2:6:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 11:9"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 14:9"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 83:1"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-009",
+     "category": "halacha_en",
+     "query": "What blessings make up the Grace said after a meal?",
+     "top5": [
+      "Kitzur Shulchan Arukh 39:1",
+      "Shulchan Arukh, Orach Chayim 618:10",
+      "Mishneh Torah, Blessings 3:11",
+      "Shulchan Arukh, Orach Chayim 188:1",
+      "Sefer HaChinukh 430:13"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Blessings 2:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 8:10"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishneh Torah, Blessings 1:1"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-010",
+     "category": "halacha_en",
+     "query": "How many people do you need to hold a public prayer service with Kaddish?",
+     "top5": [
+      "Shulchan Arukh, Yoreh De'ah 376:4",
+      "Shulchan Arukh, Yoreh De'ah 384:3",
+      "Kitzur Shulchan Arukh 26:3",
+      "Mishnah Yoma 7:1",
+      "Collected Responsa in Wartime, Communal Recitation of Kaddish 10"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 55:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Prayer and the Priestly Blessing 8:4"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-012",
+     "category": "halacha_en",
+     "query": "How should I check my home for bread products before Passover?",
+     "top5": [
+      "Shulchan Arukh, Orach Chayim 436:1",
+      "English Explanation of Mishnah Pesachim 1:1:1",
+      "Midrash Sekhel Tov, Shemot 12:20:79",
+      "Pesach Haggadah, Magid, Ha Lachma Anya 3",
+      "Sefer HaChinukh 11:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Leavened and Unleavened Bread 2:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Leavened and Unleavened Bread 2:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 431:1"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-015",
+     "category": "halacha_en",
+     "query": "How tall and how wide must a sukkah be to be kosher?",
+     "top5": [
+      "Peri Megadim on Orach Chayim, Eshel Avraham 632:1:2",
+      "Sefer HaMenucha on Mishneh Torah, Shofar, Sukkah and Lulav 4:4:1",
+      "Orach Chayim, Eshel Avraham 632:1",
+      "Sukkah 17a",
+      "Mishneh Torah, Shofar, Sukkah and Lulav 4:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Shofar, Sukkah and Lulav 4:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Sukkah 1:1"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-018",
+     "category": "halacha_en",
+     "query": "What are the rules for properly hearing the Megillah on Purim?",
+     "top5": [
+      "Kitzur Shulchan Arukh 141:21",
+      "English Explanation of Mishnah Megillah 2:2:3",
+      "Kitzur Shulchan Arukh 141:18",
+      "English Explanation of Mishnah Rosh Hashanah 3:7:3",
+      "Megillah 2a:18"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 1:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Megillah 4:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishneh Torah, Scroll of Esther and Hanukkah 1:1"
+      }
+     ]
+    },
+    {
+     "id": "ha-en-025",
+     "category": "halacha_en",
+     "query": "How many days must a woman wait after her period before immersing in the mikveh?",
+     "top5": [
+      "Leviticus 15:25",
+      "Leviticus 12:4",
+      "Ramban on Leviticus 12:4:1",
+      "Shulchan Arukh, Orach Chayim 613:12",
+      "Hilkhot Niddah of the Ramban 1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 15:19"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 15:28"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 183:1"
+      }
+     ]
+    },
+    {
+     "id": "au-en-005",
+     "category": "authority_en",
+     "query": "What does Sforno say it means that humans were made in God's image?",
+     "top5": [
+      "Avodah Zarah 43b",
+      "Radak on Genesis 9:6:2",
+      "Genesis 9:6",
+      "Midrash Tanchuma Buber, Shemot 19:5",
+      "Rabbeinu Bahya, Shemot 20:20:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Genesis 1:26:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 1:26"
+      }
+     ]
+    },
+    {
+     "id": "au-en-007",
+     "category": "authority_en",
+     "query": "How does Rashi read the verse declaring that the Lord is our God, the Lord is one?",
+     "top5": [
+      "Genesis 1:1",
+      "Rashi on Genesis 1:1:2",
+      "Da'at Zekenim on Deuteronomy 26:17:1",
+      "Chizkuni, Exodus 9:28:1",
+      "English Explanation of Mishnah Megillah 3:6:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Deuteronomy 6:4:"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 6:4"
+      }
+     ]
+    },
+    {
+     "id": "au-en-010",
+     "category": "authority_en",
+     "query": "How does Maimonides advise a person with a bad temper to cure it?",
+     "top5": [
+      "Rashi on I Samuel 16:7:2",
+      "Pirkei Avot 4:11",
+      "I Samuel 16:7",
+      "Ein Yaakov (Glick Edition), Yoma 3:18",
+      "Rabbeinu Yonah on Pirkei Avot 4:11:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Human Dispositions 2:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishneh Torah, Human Dispositions 2:3"
+      }
+     ]
+    },
+    {
+     "id": "ms-en-010",
+     "category": "multi_source",
+     "query": "What are the sources that preserving life overrides the Sabbath?",
+     "top5": [
+      "Exodus 31:13",
+      "Exodus 31:16",
+      "Tur HaArokh, Exodus 31:13:1",
+      "Or HaChaim on Exodus 31:16:11",
+      "Mekhilta DeRabbi Yishmael, Tractate Shabbata 1:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 18:5"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Yoma 8:6"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 2:1"
+      }
+     ]
+    },
+    {
+     "id": "ms-en-014",
+     "category": "multi_source",
+     "query": "What are the sources for the duty to visit the sick, connected to what God did for Abraham?",
+     "top5": [
+      "Bereshit Rabbah 59:5",
+      "B'Mareh HaBazak Volume VI 25:8",
+      "Rabbeinu Bahya, Bereshit 31:46:4",
+      "Siftei Chakhamim, Genesis 18:1:1",
+      "Ein Yaakov (Glick Edition), Sotah 1:54"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 18:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Sotah 14a:4"
+      },
+      {
+       "grade": 2,
+       "ref": "Nedarim 40a:2"
+      }
+     ]
+    },
+    {
+     "id": "ms-en-015",
+     "category": "multi_source",
+     "query": "Where do we learn that we must say a blessing before studying Torah?",
+     "top5": [
+      "Shulchan Arukh, Orach Chayim 47:13",
+      "Maaseh Rav 8:1",
+      "Kitzur Shulchan Arukh 7:7",
+      "Sefer HaChinukh 430:7",
+      "Kesher Gudal 4:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 32:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Berakhot 21a:4"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 32:3:"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-002",
+     "category": "minhag_prayer",
+     "query": "Which paragraphs are included when reciting the Shema?",
+     "top5": [
+      "Shulchan Arukh, Orach Chayim 63:7",
+      "Weekday Siddur Sefard Linear, Prayer Before Retiring at Night 60",
+      "Siddur Sefard, Bedtime Shema 3",
+      "Weekday Siddur Sefard Linear, Prayer Before Retiring at Night 89",
+      "Shabbat Siddur Sefard Linear, Prayer Before Retiring at Night 61"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Reading the Shema 1:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 6:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 15:37"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-004",
+     "category": "minhag_prayer",
+     "query": "What does the child ask at the Passover Seder?",
+     "top5": [
+      "Pesach Haggadah, Magid, The Four Sons 2",
+      "Pesach Haggadah, Magid, Four Questions 2",
+      "Pesach Haggadah, Magid, The Four Sons 3",
+      "Peirush Hafla'ah on Pesach Haggadah, Magid, The Four Sons 2:1",
+      "Pesach Haggadah, Magid, The Four Sons 5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Pesachim 10:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 13:8"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 6:20"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-006",
+     "category": "minhag_prayer",
+     "query": "What are the exact words the priests use when they bless the congregation?",
+     "top5": [
+      "Ben Ish Hai, Halachot 1st Year, Tetzaveh 5:1",
+      "Rabbeinu Bahya, Bamidbar 6:23:4",
+      "English Explanation of Mishnah Sotah 7:6:1",
+      "Rabbeinu Bahya, Bamidbar 6:23:2",
+      "Numbers 6:23"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 6:24"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 6:25"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 6:26"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-007",
+     "category": "minhag_prayer",
+     "query": "What is the basis for going to a river on Rosh Hashanah afternoon and casting away one's sins?",
+     "top5": [
+      "Malbim on Genesis 21:15:1",
+      "Torah, Numbers 14:34",
+      "Genesis 21:15",
+      "Shulchan Arukh, Orach Chayim 583:2",
+      "Mishnah Rosh Hashanah 1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Kitzur Shulchan Arukh 129:21"
+      },
+      {
+       "grade": 2,
+       "ref": "Micah 7:19"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-009",
+     "category": "minhag_prayer",
+     "query": "What is read from the Torah scroll on Hanukkah, Purim and the new moon according to the Mishnah?",
+     "top5": [
+      "Sheiltot d'Rav Achai Gaon 26:9",
+      "Mishnah Taanit 2:10",
+      "Mishneh Torah, Scroll of Esther and Hanukkah 3:6",
+      "Toratan shel Rishonim, Summary of Festival Readings 2",
+      "Shulchan Arukh, Orach Chayim 684:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Megillah 3:6"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 7:1"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-010",
+     "category": "minhag_prayer",
+     "query": "Why do we mention leaving Egypt in the evening prayers as well as in the morning?",
+     "top5": [
+      "Berakhot 2a",
+      "Leviticus 6:2",
+      "Shulchan Arukh, Orach Chayim 268:5",
+      "English Explanation of Mishnah Berakhot 1:5:2",
+      "Marbeh Lesaper on Pesach Haggadah, Magid, Story of the Five Rabbis 2:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 1:5"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 15:41"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 16:3"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-014",
+     "category": "minhag_prayer",
+     "query": "What blessing do you say when you move into a new home or put on new clothes for the first time?",
+     "top5": [
+      "Kitzur Shulchan Arukh 59:8",
+      "Kitzur Shulchan Arukh 4:6",
+      "Kitzur Shulchan Arukh 211:2",
+      "Shulchan Arukh, Orach Chayim 25:12",
+      "Daf Shevui to Sukkah 46a:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 9:3"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 223:1"
+      }
+     ]
+    },
+    {
+     "id": "mp-en-015",
+     "category": "minhag_prayer",
+     "query": "What is the blessing said over the new moon and when may it be recited?",
+     "top5": [
+      "Mishneh Torah, Blessings 11:16",
+      "Mishneh Torah, Prayer and the Priestly Blessing 2:10",
+      "Abudarham, Third Gate; Blessings on Commandments 4",
+      "Chayyei Adam, Shabbat and Festivals 79:3",
+      "Mishneh Torah, Shofar, Sukkah and Lulav 6:12"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 426:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 426:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 426:2"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-001",
+     "category": "conv_followup",
+     "query": "And what does Rashi add?",
+     "top5": [
+      "Genesis 18:33",
+      "Bereshit Rabbah 49:12",
+      "Or HaChaim on Genesis 18:33:1",
+      "Rashi on Bereshit Rabbah 49:12:1",
+      "Rashi on Bereshit Rabbah 49:12:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Genesis 18:25:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 18:25"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-002",
+     "category": "conv_followup",
+     "query": "And how does the Ramban explain it?",
+     "top5": [
+      "Tze'enah Ure'enah, Vayishlach 36",
+      "Bereshit Rabbah 77:2",
+      "Sefer HaYashar (midrash), Book of Genesis, Vayishlach 3",
+      "Shir HaShirim Rabbah 3:6:3",
+      "Pirkei DeRabbi Eliezer 37:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ramban on Genesis 32:25:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 32:25"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 32:29"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-004",
+     "category": "conv_followup",
+     "query": "What does the Mishnah say about it?",
+     "top5": [
+      "English Explanation of Mishnah Pesachim 1:2:2",
+      "Shulchan Arukh, Orach Chayim 439:2",
+      "English Explanation of Mishnah Pesachim 1:1:1",
+      "Mei HaShiloach, Volume I, Talmud, Pesachim 2a:5",
+      "Shulchan Arukh, Orach Chayim 433:11"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Pesachim 1:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 431:1"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-006",
+     "category": "conv_followup",
+     "query": "Why did Aaron go along with them?",
+     "top5": [
+      "Leviticus 9:2",
+      "Rabbeinu Bahya, Vayikra 9:3:2",
+      "Rashi on Leviticus 9:2:1",
+      "Tze'enah Ure'enah, Shmini 5",
+      "Rashbam on Deuteronomy 10:6:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 32:2"
+      },
+      {
+       "grade": 2,
+       "ref": "Exodus 32:5"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 32:5:"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-007",
+     "category": "conv_followup",
+     "query": "Whose idea was it to sell him rather than kill him?",
+     "top5": [
+      "Sforno on Genesis 42:28:1",
+      "Siftei Chakhamim, Exodus 2:11:3",
+      "Genesis 42:28",
+      "I Samuel 19",
+      "Numbers 35:30"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 37:26"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 37:27"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 37:26:"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-010",
+     "category": "conv_followup",
+     "query": "Does it have to be wine?",
+     "top5": [
+      "Shulchan Arukh, Orach Chayim 272:9",
+      "Shabbat Siddur Sefard Linear, Order of Shabbos in the Home, Kiddush for Shabbos Eve 6",
+      "Siddur Sefard, Shabbat Evening Meal, Shabbat Eve Kiddush 1",
+      "Shabbat Siddur Sefard Linear, Order of Shabbos in the Home, Kiddush for Shabbos Eve 2",
+      "Shabbat Siddur Sefard Linear, Order of Shabbos in the Home, Kiddush for Shabbos Eve 3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 29:6"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishneh Torah, Sabbath 29:9"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-012",
+     "category": "conv_followup",
+     "query": "What did Mordechai say to persuade her?",
+     "top5": [
+      "Malbim on Esther 2:22:1",
+      "Esther 2:22",
+      "Tze'enah Ure'enah, Megillot, Megillat Esther 6:2",
+      "Tze'enah Ure'enah, Megillot, Megillat Esther 4:8",
+      "Rashi on Esther 4:13:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Esther 4:14"
+      },
+      {
+       "grade": 1,
+       "ref": "Esther 4:13"
+      },
+      {
+       "grade": 1,
+       "ref": "Esther 4:16"
+      }
+     ]
+    },
+    {
+     "id": "cf-en-014",
+     "category": "conv_followup",
+     "query": "What did she pray for?",
+     "top5": [
+      "Legends of the Jews 4:3:8",
+      "Mishnah Yoma 7:1",
+      "Rashi on Judges 19:18:1",
+      "Legends of the Jews 4:3:7",
+      "English Explanation of Mishnah Nazir 9:5:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Samuel 1:11"
+      },
+      {
+       "grade": 1,
+       "ref": "I Samuel 1:10"
+      },
+      {
+       "grade": 1,
+       "ref": "I Samuel 1:13"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-001",
+     "category": "topical_he",
+     "query": "מדוע לא נכנס משה לארץ ישראל?",
+     "top5": [
+      "Chatam Sofer on Torah, Shemot 29",
+      "Perush Maharzu on Bamidbar Rabbah 19:17:5",
+      "Nachal Kedumim on Torah, Numbers 12:1:1",
+      "Rabbeinu Bahya, Devarim 3:27:3",
+      "Siftei Chakhamim, Deuteronomy 2:1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 20:12"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 32:51"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 20:8"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-002",
+     "category": "topical_he",
+     "query": "מה הסיבה שקין הרג את אחיו?",
+     "top5": [
+      "Perush Maharzu on Bereshit Rabbah 23:5:4",
+      "Aderet Eliyahu (Rabbi Yosef Chaim), Korach 24",
+      "Aggadat Bereshit 26:2",
+      "Kli Yakar on Genesis 37:15:2",
+      "Ba'alei Brit Avram, Bereshit 7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 4:5"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 4:8"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 4:8:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-004",
+     "category": "topical_he",
+     "query": "כמה ימים ירד גשם בימי המבול?",
+     "top5": [
+      "Genesis 6:17",
+      "Radak on Genesis 6:17:1",
+      "Torah, Genesis 7:1",
+      "Ramban on Genesis 7:23:1",
+      "Abarbanel on Torah, Genesis 7:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 7:12"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 7:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 7:17"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-005",
+     "category": "topical_he",
+     "query": "מי קרא לאברהם מן השמים ברגע האחרון של העקדה ומה אמר לו?",
+     "top5": [
+      "Abarbanel on Torah, Genesis 22:11:1",
+      "Torah, Genesis 22:11",
+      "Perush Maharzu on Bereshit Rabbah 87:5:3",
+      "Shenei Luchot HaBerit, Torah Shebikhtav, Sefer Vayikra, Torah Ohr, Vayikra 16",
+      "Rabbeinu Bahya, Bereshit 22:1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 22:11"
+      },
+      {
+       "grade": 2,
+       "ref": "Genesis 22:12"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 22:12:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-006",
+     "category": "topical_he",
+     "query": "איך נבקע הים לפני בני ישראל בצאתם ממצרים?",
+     "top5": [
+      "Metzudat David on Jeremiah 31:35:2",
+      "Jeremiah 31:35",
+      "Midrash Sekhel Tov, Shemot 14:31:3",
+      "Alshekh on Torah, Exodus 14:27:4",
+      "Alshekh on Torah, Exodus 7:1:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 14:21"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 14:22"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Exodus 14:21:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-009",
+     "category": "topical_he",
+     "query": "האם הכוונה בפסוק של עין תחת עין היא לנקמה גופנית או לתשלום ממון?",
+     "top5": [
+      "Torah, Exodus 21:24",
+      "Guide for the Perplexed, Part 3 41",
+      "Birkat Asher on Torah, Exodus 21:24:3",
+      "Notes and Corrections on Midrash Aggadah, Exodus 21:29",
+      "HaKtav VeHaKabalah, Exodus 21:24:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 21:24"
+      },
+      {
+       "grade": 2,
+       "prefix": "Rashi on Exodus 21:24:"
+      },
+      {
+       "grade": 2,
+       "prefix": "Ramban on Exodus 21:24:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-010",
+     "category": "topical_he",
+     "query": "אילו סימנים צריכה בהמה כדי להיחשב טהורה למאכל?",
+     "top5": [
+      "Genesis 7:2",
+      "HaKtav VeHaKabalah, Deuteronomy 14:4:1",
+      "Radak on Genesis 7:2:1",
+      "Mishnah Chullin 3:6",
+      "Torah, Deuteronomy 14:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 11:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 14:6"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-012",
+     "category": "topical_he",
+     "query": "מה אסור לעשות בשדה בשנה השביעית?",
+     "top5": [
+      "Arukh HaShulchan HeAtid, Laws of Zeraim 22:1",
+      "Mishnat Eretz Yisrael on Mishnah Moed Katan 1:2:1",
+      "Minchat Chinukh 329:1:2",
+      "Arukh HaShulchan HeAtid, Laws of Zeraim 28:10",
+      "Mishnah Nedarim 4:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 25:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 25:2"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-013",
+     "category": "topical_he",
+     "query": "מתי מכריזים על שנת היובל ובאיזה אופן?",
+     "top5": [
+      "Bava Batra 102b",
+      "Torah, Leviticus 27:17",
+      "Jerusalem Talmud Sanhedrin 5:1:2",
+      "Jerusalem Talmud Kiddushin 1:2:6",
+      "Mishneh Torah, Appraisals and Devoted Property 4:10"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 25:9"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 25:10"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Leviticus 25:10:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-015",
+     "category": "topical_he",
+     "query": "מה עלה בגורלם של קרח ועדתו?",
+     "top5": [
+      "Pirkei Avot 5:17",
+      "A New Israeli Commentary on Pirkei Avot 5:17:13",
+      "Torah, Numbers 16:32",
+      "Chatam Sofer on Torah, Korach 5",
+      "Mizrachi, Numbers 27:3:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 16:32"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 16:31"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 16:33"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-016",
+     "category": "topical_he",
+     "query": "מה סיפרו המרגלים כששבו מהארץ ומי מהם חלק עליהם?",
+     "top5": [
+      "Mizrachi, Numbers 26:54:1",
+      "Ein Yaakov, Bava Batra 8:11",
+      "Bava Batra 117b",
+      "Mizrachi, Genesis 48:5:3",
+      "Bava Batra 117a"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 13:27"
+      },
+      {
+       "grade": 2,
+       "ref": "Numbers 13:32"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 13:30"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-018",
+     "category": "topical_he",
+     "query": "מה צריך לעשות מי שמצא בהמה תועה של חברו?",
+     "top5": [
+      "Nehemiah 4:2",
+      "Jerusalem Talmud Peah 1:1:11",
+      "Metzudat David on Job 38:41:1",
+      "Toledot Yitzchak on Torah, Leviticus 11:3:1",
+      "Ralbag on Proverbs 21:16:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishnah Bava Metzia 2:1"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-019",
+     "category": "topical_he",
+     "query": "איזה עונש מקבלים עדים שהעידו עדות שקר?",
+     "top5": [
+      "Ketubot 20a",
+      "Torah, Deuteronomy 19:17",
+      "Torah, Deuteronomy 19:14",
+      "Abarbanel on Torah, Deuteronomy 19:14:2",
+      "Ketubot 18b"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 19:19"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 19:18"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 19:19:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-020",
+     "category": "topical_he",
+     "query": "מהי הדרישה כשאדם מוצא קן ציפור בדרך?",
+     "top5": [
+      "Chatam Sofer on Torah, Vayera 21",
+      "Korban Netanel on Yevamot 143:1",
+      "Romemot El on Psalms 119:5:1",
+      "Sefer HaKanah 104:2",
+      "Ohr Chadash, Introduction 33"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:6"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 22:7"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 22:6:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-021",
+     "category": "topical_he",
+     "query": "כיצד התמוטטו חומות יריחו?",
+     "top5": [
+      "Mishnah Tamid 3:8",
+      "Jerusalem Talmud Nedarim 7:6:2",
+      "Ahavat Yehonatan, Haftarah of Sh'lach 22",
+      "Bamidbar Rabbah 15:15",
+      "Mishneh Torah, The Chosen Temple 5:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Joshua 6:20"
+      },
+      {
+       "grade": 1,
+       "ref": "Joshua 6:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Joshua 6:4"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-022",
+     "category": "topical_he",
+     "query": "במה טמון כוחו של שמשון ומה קורה אם יסיר את שערו?",
+     "top5": [
+      "Sha'arei Avodah, First Gate 1:1",
+      "Bava Kamma 26a",
+      "Mishnah Middot 1:5",
+      "Mishnah Middot 2:3",
+      "Chelkat Mechokek on Job 38:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Judges 16:17"
+      },
+      {
+       "grade": 1,
+       "ref": "Judges 16:19"
+      },
+      {
+       "grade": 1,
+       "ref": "Judges 13:5"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-023",
+     "category": "topical_he",
+     "query": "באיזו דרך הרג דוד את הענק הפלשתי?",
+     "top5": [
+      "Malbim on II Samuel 21:20:1",
+      "Sanhedrin 102a",
+      "Malbim on I Samuel 19:1:1",
+      "II Samuel 21:20",
+      "Sefer Chasidim 1017:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Samuel 17:49"
+      },
+      {
+       "grade": 1,
+       "ref": "I Samuel 17:50"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on I Samuel 17:49:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-024",
+     "category": "topical_he",
+     "query": "על מה התפלל שלמה כשנתגלה אליו ה' בחלום בגבעון?",
+     "top5": [
+      "Meshekh Chokhmah, Vayigash 13",
+      "Berakhot 55b",
+      "Genesis 41:7",
+      "Torah, Genesis 41:1",
+      "Yefeh To'ar on Bereshit Rabbah 52:5:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Kings 3:9"
+      },
+      {
+       "grade": 2,
+       "ref": "I Kings 3:5"
+      },
+      {
+       "grade": 1,
+       "ref": "I Kings 3:11"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-025",
+     "category": "topical_he",
+     "query": "מה ראה ישעיהו במראה הנבואה בשנה שמת בה המלך עוזיהו?",
+     "top5": [
+      "II Kings 15:1",
+      "Metzudat David on Isaiah 1:1:1",
+      "Malbim on II Kings 15:1:1",
+      "Rashi on Isaiah 7:8:3",
+      "Isaiah 1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 6:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Isaiah 6:3"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Isaiah 6:3:"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-028",
+     "category": "topical_he",
+     "query": "איך הגיב איוב כשאיבד את כל רכושו ואת ילדיו?",
+     "top5": [
+      "Mishnah Nedarim 5:4",
+      "Mishnah Nedarim 5:5",
+      "Pirkei DeRabbi Eliezer 27",
+      "Bava Batra 15b",
+      "Tur HaArokh, Genesis 32:23:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Job 1:21"
+      },
+      {
+       "grade": 1,
+       "ref": "Job 1:20"
+      },
+      {
+       "grade": 1,
+       "ref": "Job 1:22"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-030",
+     "category": "topical_he",
+     "query": "מהן מלאכות השבת שמנתה המשנה?",
+     "top5": [
+      "HaKtav VeHaKabalah, Exodus 35:1:1",
+      "Mishneh Torah, Offerings for Unintentional Transgressions 7:8",
+      "Kiryat Sefer on Mishneh Torah, Sabbath 7:1:1",
+      "Shabbat 67b",
+      "Penei Yehoshua on Shabbat 67b:9"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Shabbat 7:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishnah Shabbat 7:1"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-031",
+     "category": "topical_he",
+     "query": "כמה כוסות יין חייב אפילו העני לשתות בלילה של פסח?",
+     "top5": [
+      "Mishnah Nedarim 8:5",
+      "Pesach Haggadah, Tzafun 2",
+      "Sefer HaMenucha on Mishneh Torah, Leavened and Unleavened Bread 7:7:1",
+      "Mishnat Eretz Yisrael on Mishnah Nedarim 8:5:23",
+      "Seder Mishnah on Mishneh Torah, Leavened and Unleavened Bread 6:12:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Pesachim 10:1"
+      }
+     ]
+    },
+    {
+     "id": "tb-he-034",
+     "category": "topical_he",
+     "query": "עד איזה גובה כשרה סוכה לפי המשנה?",
+     "top5": [
+      "Mishnah Sukkah 2:2",
+      "Mishnat Eretz Yisrael on Mishnah Sukkah 2:2:6",
+      "Mishneh Torah, Shofar, Sukkah and Lulav 4:14",
+      "Sefer HaMenucha on Mishneh Torah, Shofar, Sukkah and Lulav 4:14:1",
+      "Mishnah Sukkah 1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Sukkah 1:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-001",
+     "category": "translit",
+     "query": "bereshit bara elokim et hashamayim",
+     "top5": [
+      "Torah, Genesis 1:1",
+      "Abarbanel on Torah, Genesis 1:1:13",
+      "Abarbanel on Torah, Genesis 1:1:11",
+      "Tzror HaMor on Torah, Genesis 28:20:2",
+      "Ramban on Exodus 20:3:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 1:1"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Genesis 1:1:"
+      },
+      {
+       "grade": 1,
+       "prefix": "Ramban on Genesis 1:1:"
+      }
+     ]
+    },
+    {
+     "id": "tr-002",
+     "category": "translit",
+     "query": "shema yisrael adonai elokeinu adonai echad",
+     "top5": [
+      "Kitzur Shulchan Arukh 76:13",
+      "Torah, Genesis 1:1",
+      "Shibbolei HaLeket 8:9",
+      "Noda BiYehudah II, Even HaEzer 57:25",
+      "Chayyei Adam 32:35"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 6:5"
+      },
+      {
+       "grade": 1,
+       "prefix": "Rashi on Deuteronomy 6:4:"
+      }
+     ]
+    },
+    {
+     "id": "tr-005",
+     "category": "translit",
+     "query": "kidush on wine friday night, how does it work",
+     "top5": [
+      "Rabbeinu Bahya, Bereshit 49:12:3",
+      "Or HaChaim on Leviticus 19:3:13",
+      "Leviticus 19:3",
+      "Siddur Sefard, Shabbat Evening Meal, Shabbat Eve Kiddush 1",
+      "Shulchan Arukh, Orach Chayim 272:9"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Exodus 20:8"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Sabbath 29:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 271:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-006",
+     "category": "translit",
+     "query": "birkat hamazon chiyuv min haTorah",
+     "top5": [
+      "Torah, Deuteronomy 8:10",
+      "HaElef Lekha Shlomo, Orach Chayim 95:1",
+      "Mishnah Berakhot 6:8",
+      "Berakhot 46a",
+      "Tevat Gome, Ha'Azinu 1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 8:10"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Blessings 1:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 184:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-008",
+     "category": "translit",
+     "query": "Humash Rashi on vayera elav Hashem b'elonei mamre",
+     "top5": [
+      "Torah, Genesis 1:1",
+      "Mechokekei Yehudah; Karnei Ohr, Genesis 6:22:1",
+      "Genesis 6:4",
+      "Ramban on Genesis 6:4:2",
+      "Ramban on Genesis 1:21:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 18:1"
+      },
+      {
+       "grade": 2,
+       "prefix": "Rashi on Genesis 18:1:"
+      }
+     ]
+    },
+    {
+     "id": "tr-009",
+     "category": "translit",
+     "query": "Pirkei Avos eizehu ashir hasameach b'chelko",
+     "top5": [
+      "Migdal Oz on Mishneh Torah, Mourning 2:14:2",
+      "Mishnat Eretz Yisrael on Mishnah Berakhot 4:3:5",
+      "Mishnat Eretz Yisrael on Mishnah Moed Katan, Preface 5:2",
+      "Mishneh Torah, Mourning 2:14",
+      "Mishnah Berakhot 4:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Pirkei Avot 4:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-012",
+     "category": "translit",
+     "query": "yom kippur inuy nefesh five things we do not do",
+     "top5": [
+      "Tze'enah Ure'enah, Bereshit 29",
+      "Mishnah Megillah 4:2",
+      "Al Kapot HaMan'ul; Homilies for the Days of Awe, \"that we sinned before You by a begrudging eye\" 36",
+      "Exodus 30:10",
+      "Mishneh Torah, Prayer and the Priestly Blessing 2:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Yoma 8:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 16:29"
+      },
+      {
+       "grade": 1,
+       "ref": "Leviticus 23:27"
+      }
+     ]
+    },
+    {
+     "id": "tr-013",
+     "category": "translit",
+     "query": "mishloach manot on Purim megillah",
+     "top5": [
+      "Terumat HaDeshen, Part I 111:1",
+      "Arukh HaShulchan, Orach Chaim 695:15",
+      "Mishnah Megillah, Preface 2",
+      "Ben Yehoyada on Sanhedrin 90b:1",
+      "Sanhedrin 90b"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Esther 9:22"
+      }
+     ]
+    },
+    {
+     "id": "tr-014",
+     "category": "translit",
+     "query": "pidyon haben five selaim to the kohen",
+     "top5": [
+      "Kiryat Sefer on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 11:7:1",
+      "Sefer Hamitzvot of Rasag, Positive Commandments 86",
+      "Rosh on Bekhorot 7:10:2",
+      "Meshekh Chokhmah, Bamidbar 25",
+      "Chokhmat Adam 150:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 18:16"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 305:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-015",
+     "category": "translit",
+     "query": "bris milah on the eighth day shemini",
+     "top5": [
+      "Kli Yakar on Leviticus 9:1:1",
+      "Tze'enah Ure'enah, Haftarot, Mishpatim 10",
+      "Tze'enah Ure'enah, Megillot, Ruth 4:13",
+      "Chizkuni, Leviticus 12:3:1",
+      "Tze'enah Ure'enah, Haftarot, Vayikra 11"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 17:12"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 12:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Yoreh De'ah 260:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-018",
+     "category": "translit",
+     "query": "Guemara Berachos mai'eimatai korin es shema",
+     "top5": [
+      "Mishnah Megillah 4:1",
+      "Mishnah Tamid 5:1",
+      "Chiddushei Ramban on Pesachim 117b:1",
+      "Abudarham, Weekday Prayers, Torah Reading 16",
+      "Rosh on Chullin 6:5:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Berakhot 2a:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 1:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Ein Yaakov (Glick Edition), Berakhot 1:1"
+      }
+     ]
+    },
+    {
+     "id": "tr-024",
+     "category": "translit",
+     "query": "tzedaka how much must I give, a chomesh?",
+     "top5": [
+      "Mishneh Torah, Gifts to the Poor 7:5",
+      "Kiddushin 11b",
+      "Ben Ish Hai, Drashot, Re'eh 11",
+      "Midrash Shmuel on Avot 6:9:7",
+      "Aderet Eliyahu (Rabbi Yosef Chaim), Matot 18"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 249:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 15:8"
+      }
+     ]
+    },
+    {
+     "id": "tr-026",
+     "category": "translit",
+     "query": "birkas halevana kiddush levana zman",
+     "top5": [
+      "B'Mareh HaBazak Volume VII 1:4",
+      "Noda BiYehudah I, Orach Chaim 41:12",
+      "Shibbolei HaLeket 168:3",
+      "Sha'arei Ephraim 6:57",
+      "HaElef Lekha Shlomo, Orach Chayim 193:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 426:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-002",
+     "category": "hebrew_terms",
+     "query": "ברכת המזון חיוב",
+     "top5": [
+      "Torah, Deuteronomy 8:10",
+      "Mishnah Berakhot 8:8",
+      "Tevat Gome, Ha'Azinu 1",
+      "Torah, Numbers 6:23",
+      "Berakhot 35a"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 8:10"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 184:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishnah Berakhot 7:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-004",
+     "category": "hebrew_terms",
+     "query": "זמן הדלקת נרות שבת",
+     "top5": [
+      "B'Mareh HaBazak Volume V 32:8",
+      "A New Israeli Commentary on Pirkei Avot 3:13:8",
+      "B'Mareh HaBazak Volume VII 25:6",
+      "Mizrachi, Exodus 27:20:6",
+      "Numbers 8:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 261:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 263:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-005",
+     "category": "hebrew_terms",
+     "query": "בשר וחלב שהייה בין אכילה לאכילה",
+     "top5": [
+      "Shulchan Arukh, Yoreh De'ah 87",
+      "Issur VeHeter HaArokh 30:14",
+      "Chullin 103b",
+      "Ra'avad on Sifra, Shemini, Chapter 4 11:1",
+      "Mishnah Pesachim 7:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 89:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Yoreh De'ah 87:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-006",
+     "category": "hebrew_terms",
+     "query": "דיני מזוזה",
+     "top5": [
+      "Torah, Deuteronomy 6:9",
+      "Levush HaOrah, Exodus 21:6:1",
+      "Torah, Exodus 21:6",
+      "Yeriot Shlomo on Torah, Deuteronomy 6:9:1",
+      "Torah Temimah on Torah, Leviticus 14:34:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 285:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 6:9"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-007",
+     "category": "hebrew_terms",
+     "query": "הלכות תפילין הנחה",
+     "top5": [
+      "Responsa Rav Pealim, Volume I, Orach Chayim 4:12",
+      "Mishnah Megillah 4:8",
+      "Mishnah Berakhot 3:1",
+      "Responsa Rav Pealim, Volume II, Orach Chayim 5:2",
+      "B'Mareh HaBazak Volume VIII 2:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 25:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 6:8"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-008",
+     "category": "hebrew_terms",
+     "query": "ספירת העומר מצוה",
+     "top5": [
+      "HaKtav VeHaKabalah, Leviticus 23:11:1",
+      "Tur HaArokh, Leviticus 23:15:1",
+      "Sefer Hamitzvot of Rasag, Positive Commandments 51",
+      "Torah, Exodus 15:22",
+      "Minchat Chinukh 330:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Leviticus 23:15"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 23:16"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 489:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-009",
+     "category": "hebrew_terms",
+     "query": "פדיון בכור חמש סלעים",
+     "top5": [
+      "Rabbeinu Bahya, Bereshit 37:28:2",
+      "Siftei Chakhamim, Exodus 34:20:3",
+      "HaKtav VeHaKabalah, Numbers 18:15:1",
+      "Yitzchak Yeranen on Mishneh Torah, First Fruits and other Gifts to Priests Outside the Sanctuary 1:10:2",
+      "Mishnat Rabbi Eliezer 19:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Numbers 18:16"
+      },
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 305:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-010",
+     "category": "hebrew_terms",
+     "query": "ברית מילה זמנה",
+     "top5": [
+      "Mishnah Nedarim 3:11",
+      "Yeriot Shlomo on Torah, Leviticus 26:25:1",
+      "Malbim on Jeremiah 33:20:1",
+      "Kli Yakar on Genesis 41:2:1",
+      "Chizkuni, Exodus 2:24:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 17:12"
+      },
+      {
+       "grade": 2,
+       "ref": "Leviticus 12:3"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Yoreh De'ah 260:1"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-013",
+     "category": "hebrew_terms",
+     "query": "צדקה שיעור נתינה",
+     "top5": [
+      "Nachalat Ya'akov, Deuteronomy 14:22:1",
+      "Kli Yakar on Deuteronomy 14:22:2",
+      "HaKtav VeHaKabalah, Deuteronomy 23:24:2",
+      "Deuteronomy 14:22",
+      "Chiddushei Ramban on Yevamot 73a:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Yoreh De'ah 249:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 15:8"
+      }
+     ]
+    },
+    {
+     "id": "ht-he-015",
+     "category": "hebrew_terms",
+     "query": "שחרית סדר ההשכמה והתפילה",
+     "top5": [
+      "Machzor Vitry, Order of Shabbat 162:1",
+      "Responsa Rav Pealim, Volume IV, Sod Yesharim 3:3",
+      "B'Mareh HaBazak Volume IX 3:3",
+      "Responsa Rav Pealim, Volume I, Sod Yesharim 16:1",
+      "Mishnah Rosh Hashanah 4:5"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Shulchan Arukh, Orach Chayim 1:1"
+      },
+      {
+       "grade": 1,
+       "ref": "Shulchan Arukh, Orach Chayim 89:1"
+      }
+     ]
+    },
+    {
+     "id": "ag-004",
+     "category": "aramaic_gemara",
+     "query": "מפני מה לא נאמר אות נו״ן באשרי",
+     "top5": [
+      "Berakhot 4b",
+      "Chatam Sofer on Torah, Eighth Day of Pesach 16",
+      "Avi Ezer, Exodus 1:9:2",
+      "Chanukat HaTorah 10:1",
+      "Ben Yehoyada on Berakhot 4b:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ein Yaakov (Glick Edition), Berakhot 1:12"
+      },
+      {
+       "grade": 1,
+       "prefix": "Berakhot 4b:"
+      }
+     ]
+    },
+    {
+     "id": "ag-005",
+     "category": "aramaic_gemara",
+     "query": "מנא לן דהקדוש ברוך הוא מניח תפילין",
+     "top5": [
+      "Gur Aryeh on Bamidbar 27:16:1",
+      "Bamidbar 27:16",
+      "Sha'arei Avodah, Fourth Gate 27:4",
+      "Midrash Sekhel Tov, Shemot 13:16:17",
+      "Shita Mekubetzet on Berakhot 6a:17:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ein Yaakov (Glick Edition), Berakhot 1:21"
+      },
+      {
+       "grade": 1,
+       "prefix": "Berakhot 6a:"
+      }
+     ]
+    },
+    {
+     "id": "ag-010",
+     "category": "aramaic_gemara",
+     "query": "היינו תנא קמא של רבי שמעון במועד קטן",
+     "top5": [
+      "Mishnah Terumot 11:1",
+      "Pesachim 57a:1",
+      "Rashi on Pesachim 57a:1:1",
+      "Mishnat Eretz Yisrael on Mishnah Terumot 11:1:11",
+      "Rashi on Shabbat 29b:9:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Rashi on Moed Katan 20b:11:1"
+      },
+      {
+       "grade": 1,
+       "prefix": "Moed Katan 20b:"
+      }
+     ]
+    },
+    {
+     "id": "cs-003",
+     "category": "contradictory_sources",
+     "query": "What does 'bein ha'arbayim' mean for the Passover offering - from midday or from sunset?",
+     "top5": [
+      "Midrash Sekhel Tov, Shemot 12:6:6",
+      "Tosefta Kifshutah on Pesachim 4:2:6",
+      "Torah, Exodus 12:6",
+      "Torah Temimah on Torah, Exodus 12:6:7",
+      "Ramban on Exodus 12:6:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Rashi on Exodus 12:6:4"
+      },
+      {
+       "grade": 2,
+       "ref": "Ibn Ezra on Exodus 12:6:2"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 12:6"
+      }
+     ]
+    },
+    {
+     "id": "cs-006",
+     "category": "contradictory_sources",
+     "query": "How do Beit Shammai and Beit Hillel differ about the procedure at a festive meal - the order of blessings, handwashing, the cup and the napkin?",
+     "top5": [
+      "Mishnah Berakhot 8:5",
+      "Mishnah Berakhot 8:8",
+      "Bartenura on Mishnah Berakhot 8:5:1",
+      "Bartenura on Mishnah Berakhot 8:8:1",
+      "Pesach Haggadah, Magid, First Half of Hallel 2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 8:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 8:2"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Berakhot 8:3"
+      }
+     ]
+    },
+    {
+     "id": "cs-008",
+     "category": "contradictory_sources",
+     "query": "What is the minimum value for betrothing a woman according to Beit Shammai versus Beit Hillel?",
+     "top5": [
+      "English Explanation of Mishnah Eduyot 4:7:2",
+      "Rashbam on Numbers 30:11:1",
+      "Mishnat Eretz Yisrael on Mishnah Demai, Preface 1:33",
+      "Tosefta Yevamot 1:3",
+      "Numbers 30:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Kiddushin 1:1"
+      },
+      {
+       "grade": 2,
+       "ref": "Mishnah Eduyot 4:7"
+      }
+     ]
+    },
+    {
+     "id": "cs-011",
+     "category": "contradictory_sources",
+     "query": "What is the latest time for eating chametz on Erev Pesach according to Rabbi Meir and Rabbi Yehuda?",
+     "top5": [
+      "Pesach Haggadah, Magid, Rabban Gamliel's Three Things 4",
+      "Bartenura on Mishnah Pesachim 1:3:3",
+      "Sefer HaChinukh 485:4",
+      "Tosafot on Pesachim 2a:1:1",
+      "Mishnah Pesachim 1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Pesachim 1:4"
+      },
+      {
+       "grade": 1,
+       "ref": "Mishnah Pesachim 1:5"
+      }
+     ]
+    },
+    {
+     "id": "cs-014",
+     "category": "contradictory_sources",
+     "query": "How far back does a woman's menstrual impurity reach according to Shammai, Hillel and the Sages?",
+     "top5": [
+      "Mishnah Zavim 3:3",
+      "English Explanation of Mishnah Eduyot 5:1:4",
+      "English Explanation of Mishnah Eduyot 5:4:2",
+      "Sefer Hamitzvot of Rasag, Negative Commandments 76",
+      "Mishnah Eduyot 3:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Eduyot 1:1"
+      }
+     ]
+    },
+    {
+     "id": "cs-015",
+     "category": "contradictory_sources",
+     "query": "האם יש להרוג עבריינים בסנהדרין תכופות? מה אמרו רבי טרפון ורבי עקיבא ורבי אלעזר בן עזריה?",
+     "top5": [
+      "Ein Yaakov, Makkot 1:4",
+      "Rambam Introduction to the Mishnah 23:9",
+      "Pesach Haggadah, Magid, Story of the Five Rabbis 1",
+      "Kad HaKemach, Rain 1:4",
+      "Avot DeRabbi Natan 18:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Makkot 1:10"
+      }
+     ]
+    },
+    {
+     "id": "qe-013",
+     "category": "quote_en",
+     "query": "saw plainly that the LORD was with",
+     "top5": [
+      "Genesis 13:10",
+      "Mishneh Torah, Foundations of the Torah 1:8",
+      "Rashi on Genesis 2:5:3",
+      "Genesis 2:5",
+      "Genesis 33:20"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 26:28"
+      }
+     ]
+    },
+    {
+     "id": "qe-020",
+     "category": "quote_en",
+     "query": "In that day shall there be a",
+     "top5": [
+      "Siftei Chakhamim, Leviticus 15:25:5",
+      "Numbers 11:19",
+      "Sifra, Metzora Parashat Zavim, Chapter 8 5",
+      "Siftei Chakhamim, Deuteronomy 1:2:1",
+      "Mekhilta DeRabbi Yishmael, Tractate Nezikin 7:14"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 19:23"
+      },
+      {
+       "grade": 2,
+       "ref": "Zechariah 12:11"
+      }
+     ]
+    },
+    {
+     "id": "qe-059",
+     "category": "quote_en",
+     "query": "that day shall there be an",
+     "top5": [
+      "Siftei Chakhamim, Leviticus 15:25:5",
+      "Numbers 11:19",
+      "Sifra, Metzora Parashat Zavim, Chapter 8 5",
+      "Siftei Chakhamim, Deuteronomy 1:2:1",
+      "Mekhilta DeRabbi Yishmael, Tractate Nezikin 7:14"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Isaiah 19:19"
+      }
+     ]
+    },
+    {
+     "id": "qe-062",
+     "category": "quote_en",
+     "query": "my voice unto God that He",
+     "top5": [
+      "Judges 6:10",
+      "Psalms 140:7",
+      "Joshua 24:24",
+      "Psalms 3:5",
+      "Pirkei DeRabbi Eliezer 43:9"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Psalms 77:2"
+      }
+     ]
+    },
+    {
+     "id": "qe-064",
+     "category": "quote_en",
+     "query": "He said unto me Son of man this",
+     "top5": [
+      "Ezekiel 3:4",
+      "Ezekiel 3:1",
+      "Ezekiel 3:10",
+      "Ezekiel 2:1",
+      "Ezekiel 37:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Ezekiel 43:7"
+      }
+     ]
+    },
+    {
+     "id": "qe-065",
+     "category": "quote_en",
+     "query": "not and at night and there is",
+     "top5": [
+      "Tze'enah Ure'enah, Chayei Sarah 48",
+      "Tze'enah Ure'enah, Chayei Sarah 49",
+      "Shir HaShirim Rabbah 3:1:1",
+      "Rashi on Isaiah 38:12:5",
+      "Chizkuni, Leviticus 23:42:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Psalms 22:3"
+      }
+     ]
+    },
+    {
+     "id": "qe-083",
+     "category": "quote_en",
+     "query": "to the LORD which He hateth have they",
+     "top5": [
+      "Guide for the Perplexed, Part 1 36:2",
+      "Torah, Genesis 1:1",
+      "Mechokekei Yehudah; Yahel Ohr, Exodus 21:6:1",
+      "Toledot Yitzchak on Torah, Genesis 24:7:1",
+      "Abarbanel on Torah, Genesis 1:1:15"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Deuteronomy 12:31"
+      }
+     ]
+    },
+    {
+     "id": "qh-009",
+     "category": "quote_he",
+     "query": "וראו כי רעה",
+     "top5": [
+      "Mizrachi, Exodus 5:19:2",
+      "Torah, Exodus 10:10",
+      "Haamek Davar on Exodus 33:10:1",
+      "Rabbeinu Bahya, Shemot 10:10:2",
+      "Tur HaArokh, Exodus 10:10:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Kings 20:7"
+      }
+     ]
+    },
+    {
+     "id": "qh-023",
+     "category": "quote_he",
+     "query": "כי הוא כאש",
+     "top5": [
+      "Bereshit Rabbah 21:8",
+      "Etz Yosef on Shemot Rabbah 1:32:8",
+      "Metzudat David on Isaiah 13:8:2",
+      "Shemot Rabbah 1:32",
+      "Bereishit Rabbah 21:8"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Malachi 3:2"
+      }
+     ]
+    },
+    {
+     "id": "qh-025",
+     "category": "quote_he",
+     "query": "לאמר שכם בני",
+     "top5": [
+      "Notes and Corrections on Midrash Aggadah, Genesis 48:19",
+      "Midrash Aggadah, Genesis 48",
+      "Midrash Lekach Tov, Genesis 48:22:2",
+      "Reggio on Torah, Genesis 49:10:5",
+      "Perush Maharzu on Bereshit Rabbah 94:7:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Genesis 34:8"
+      }
+     ]
+    },
+    {
+     "id": "qh-040",
+     "category": "quote_he",
+     "query": "מי יתן טהור מטמא",
+     "top5": [
+      "Rabbeinu Bahya, Bamidbar 19:2:16",
+      "Rabbeinu Bahya, Bamidbar 19:2:17",
+      "HaKtav VeHaKabalah, Leviticus 11:40:1",
+      "Alshekh on Torah, Leviticus 12:1:32",
+      "Ya'arot Devash II 8:13"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Job 14:4"
+      }
+     ]
+    },
+    {
+     "id": "qh-049",
+     "category": "quote_he",
+     "query": "עיר דוד אביו",
+     "top5": [
+      "Siftei Chakhamim, Genesis 47:30:4",
+      "I Kings 11:43",
+      "II Kings 15:38",
+      "I Kings 15:24",
+      "I Kings 22:51"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "I Kings 11:27"
+      }
+     ]
+    },
+    {
+     "id": "qm-021",
+     "category": "quote_mishnah_en",
+     "query": "here  they say for the sin of",
+     "top5": [
+      "Derekh Chayyim 4:2:10",
+      "B'Mareh HaBazak Volume V 52:31",
+      "Chokhmat Adam 152:18",
+      "Mishneh Torah, Foreign Worship and Customs of the Nations 6:4",
+      "Kiryat Sefer on Mishneh Torah, Foreign Worship and Customs of the Nations 6:3:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Tosefta Shevuot 1:3"
+      }
+     ]
+    },
+    {
+     "id": "qm-022",
+     "category": "quote_mishnah_en",
+     "query": "monies to the wine oil and meal merchants to",
+     "top5": [
+      "Numbers 15:4",
+      "Leviticus 23:13",
+      "Ezra 7:22",
+      "Or HaChaim on Numbers 15:4:1",
+      "Sifra, Emor, Section 10 7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Shekalim 4:4"
+      }
+     ]
+    },
+    {
+     "id": "qm-025",
+     "category": "quote_mishnah_en",
+     "query": "halitzah but may not contract yibbum In this",
+     "top5": [
+      "Mishnah Yevamot 4:11",
+      "Mishnah Yevamot 11:6",
+      "Torah, Deuteronomy 25:5",
+      "Mishnah Yevamot 8:5",
+      "Torah, Deuteronomy 25:7"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "English Explanation of Mishnah Yevamot 11:6:2"
+      },
+      {
+       "grade": 2,
+       "ref": "English Explanation of Mishnah Yevamot 15:8:3"
+      }
+     ]
+    },
+    {
+     "id": "qm-029",
+     "category": "quote_mishnah_en",
+     "query": "second For if the first is",
+     "top5": [
+      "Rashi on I Samuel 20:34:2",
+      "Rashi on Deuteronomy 19:17:1",
+      "Mekhilta DeRabbi Yishmael, Tractate Kaspa 5:7",
+      "Siftei Chakhamim, Exodus 9:24:1",
+      "Redeeming Relevance; Genesis, Preface 1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishnah Eruvin 3:8"
+      }
+     ]
+    },
+    {
+     "id": "qm-037",
+     "category": "quote_mishnah_en",
+     "query": "of Rabbi Meir Rabbi Yehuda says there were",
+     "top5": [
+      "Yalkut Shimoni on Torah 788:9",
+      "Torah 788",
+      "Tosafot on Eruvin 44a:2:1",
+      "Tosefta Maaser Sheni 2:2",
+      "Epistle of Rav Sherira Gaon 1:10"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Tosefta Yoma 3:8"
+      }
+     ]
+    },
+    {
+     "id": "qa-011",
+     "category": "quote_halacha_en",
+     "query": "will remove the damaging article 8 he who sells",
+     "top5": [
+      "Shulchan Arukh, Choshen Mishpat 386:3",
+      "Exodus 21:34",
+      "Ramban on Exodus 21:34:1",
+      "Mishnah Bava Kamma 4:1",
+      "Mishnah Bava Kamma 1:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Torah Study 6:14"
+      }
+     ]
+    },
+    {
+     "id": "qa-013",
+     "category": "quote_halacha_en",
+     "query": "as it is said The wife",
+     "top5": [
+      "Exodus 21:3",
+      "Judges 11:2",
+      "Siftei Chakhamim, Genesis 12:8:3",
+      "Tur HaArokh, Leviticus 18:18:1",
+      "Exodus 18:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Negative Mitzvot 357"
+      }
+     ]
+    },
+    {
+     "id": "qa-021",
+     "category": "quote_halacha_en",
+     "query": "sacrifices at the time when they bring sacrifices",
+     "top5": [
+      "Leviticus 23:37",
+      "Sifra, Acharei Mot, Chapter 9 4",
+      "Tze'enah Ure'enah, Haftarot, Emor 13",
+      "Sefer HaChinukh 186:4",
+      "Rabbeinu Bahya, Vayikra 5:6:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "ref": "Mishneh Torah, Repentance 1:1"
+      }
+     ]
+    },
+    {
+     "id": "ad-002",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: will be a wise man or a fool?",
+     "top5": [
+      "Ecclesiastes 2:14",
+      "Ecclesiastes 2:16",
+      "Ecclesiastes 10:2",
+      "Rashi on Ecclesiastes 2:14:1",
+      "Ecclesiastes 10:12"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Ecclesiastes 2:19:"
+      },
+      {
+       "grade": 1,
+       "ref": "Ecclesiastes 2:19"
+      }
+     ]
+    },
+    {
+     "id": "ad-005",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: and fall from me And?",
+     "top5": [
+      "Rashi on Bava Kamma 53a:9:1",
+      "Siftei Chakhamim, Exodus 21:13:2",
+      "Yevamot 20a:3",
+      "Deuteronomy 22:8",
+      "Esther 6:13"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Job 30:17:"
+      },
+      {
+       "grade": 1,
+       "ref": "Job 30:17"
+      }
+     ]
+    },
+    {
+     "id": "ad-006",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: it is written in the?",
+     "top5": [
+      "Rashi on Megillah 15b:22:1",
+      "Siftei Chakhamim, Leviticus 18:10:4",
+      "Rashi on Psalms 139:16:6",
+      "Shemot Rabbah 38:9",
+      "Siftei Chakhamim, Genesis 18:21:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Daniel 9:13:"
+      },
+      {
+       "grade": 1,
+       "ref": "Daniel 9:13"
+      }
+     ]
+    },
+    {
+     "id": "ad-007",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: For how great is their goodness and how?",
+     "top5": [
+      "Nehemiah 9:25",
+      "Ibn Ezra on Isaiah 63:7:3",
+      "Redeeming Relevance; Genesis, Introduction 12",
+      "Radak on Psalms 145:7:1",
+      "Kli Yakar on Genesis 33:9:3"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Zechariah 9:17:"
+      },
+      {
+       "grade": 1,
+       "ref": "Zechariah 9:17"
+      }
+     ]
+    },
+    {
+     "id": "ad-011",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: you my son Esau And?",
+     "top5": [
+      "Genesis 36:10",
+      "Genesis 36:12",
+      "Or HaChaim on Genesis 27:42:1",
+      "Genesis 36:14",
+      "Rashi on Genesis 36:12:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Genesis 27:24:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 27:24"
+      }
+     ]
+    },
+    {
+     "id": "ad-017",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: and of beast it is Mine?",
+     "top5": [
+      "Exodus 22:4",
+      "Numbers 3:13",
+      "Ecclesiastes 3:19",
+      "Rashi on Exodus 22:4:1",
+      "Rashi on Exodus 22:4:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Exodus 13:2:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 13:2"
+      }
+     ]
+    },
+    {
+     "id": "ad-025",
+     "category": "authority_derived",
+     "query": "What does Rashi say about: shall be well with him For?",
+     "top5": [
+      "Genesis 26:15",
+      "Proverbs 23:1",
+      "Siftei Chakhamim, Genesis 26:15:1",
+      "Rabbeinu Bahya, Bereshit 26:15:1",
+      "Ramban on Genesis 26:17:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashi on Isaiah 3:10:"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 3:10"
+      }
+     ]
+    },
+    {
+     "id": "ad-026",
+     "category": "authority_derived",
+     "query": "What does Ramban say about: the lives of my fathers in the?",
+     "top5": [
+      "Genesis 38:11",
+      "Rabbeinu Bahya, Bereshit 5:30:1",
+      "Ramban on Genesis 38:11:1",
+      "Ramban on Genesis 38:11:2",
+      "Teshuvot Maharshal 16:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ramban on Genesis 47:9:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 47:9"
+      }
+     ]
+    },
+    {
+     "id": "ad-028",
+     "category": "authority_derived",
+     "query": "What does Ramban say about: shall the sacrifice of the?",
+     "top5": [
+      "Rashi on Exodus 30:9:3",
+      "Mishnah Nedarim 1:4",
+      "Sifra, Emor, Section 12 9",
+      "Tosafot on Beitzah 20a:5:2",
+      "Rashi on Exodus 28:38:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ramban on Exodus 34:25:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 34:25"
+      }
+     ]
+    },
+    {
+     "id": "ad-029",
+     "category": "authority_derived",
+     "query": "What does Ramban say about: in peace then shall the?",
+     "top5": [
+      "Siftei Chakhamim, Leviticus 26:6:2",
+      "Jeremiah 6:14",
+      "Sifrei Devarim 199:5",
+      "Rashi on Leviticus 3:1:1",
+      "I Samuel 25:6"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ramban on Genesis 28:21:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 28:21"
+      }
+     ]
+    },
+    {
+     "id": "ad-031",
+     "category": "authority_derived",
+     "query": "What does Ramban say about: LORD hath spoken we will?",
+     "top5": [
+      "Deuteronomy 18:22",
+      "II Chronicles 18:22",
+      "I Kings 22:23",
+      "Jeremiah 13:15",
+      "Deuteronomy 6:19"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ramban on Exodus 19:8:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 19:8"
+      }
+     ]
+    },
+    {
+     "id": "ad-051",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: have roasted flesh and eaten it And shall I?",
+     "top5": [
+      "Shulchan Arukh, Yoreh De'ah 90:3",
+      "Berakhot 57b:16",
+      "English Explanation of Mishnah Pesachim 7:3:2",
+      "English Explanation of Mishnah Zevachim 10:7:2",
+      "Mekhilta DeRabbi Yishmael, Tractate Pischa 6:19"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Isaiah 44:19:"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 44:19"
+      }
+     ]
+    },
+    {
+     "id": "ad-055",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: a man According to the beauty?",
+     "top5": [
+      "Chizkuni, Genesis 6:3:1",
+      "Tur HaArokh, Genesis 6:13:2",
+      "Rabbeinu Bahya, Bereshit 24:63:1",
+      "Mishneh Torah, Foreign Worship and Customs of the Nations 6:6",
+      "Avodat HaMelekh on Mishneh Torah, Foreign Worship and Customs of the Nations 6:6:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Isaiah 44:13:"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 44:13"
+      }
+     ]
+    },
+    {
+     "id": "ad-058",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: be exalted and lifted up and shall be?",
+     "top5": [
+      "Ramban on Exodus 6:8:1",
+      "Exodus 6:8",
+      "Midrash Tanchuma, Toldot 14:1",
+      "Tur HaArokh, Genesis 39:10:1",
+      "Ibn Ezra on Isaiah 10:15:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Isaiah 52:13:"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 52:13"
+      }
+     ]
+    },
+    {
+     "id": "ad-060",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: of the children of Israel by their?",
+     "top5": [
+      "Rabbeinu Bahya, Bamidbar 1:53:1",
+      "Chizkuni, Numbers 8:6:2",
+      "Ramban on Exodus 14:15:1",
+      "Tze'enah Ure'enah, Haftarot, Achrei Mot 2",
+      "Rabbeinu Bahya, Bamidbar 1:45:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Numbers 1:2:"
+      },
+      {
+       "grade": 1,
+       "ref": "Numbers 1:2"
+      }
+     ]
+    },
+    {
+     "id": "ad-062",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: Behold I and the children whom?",
+     "top5": [
+      "Genesis 22:20",
+      "On Mating with the Preliminary Studies 1:1",
+      "Rabbeinu Bahya, Bamidbar 1:53:1",
+      "Ibn Ezra on Daniel 1:11:1",
+      "Chizkuni, Numbers 8:6:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Isaiah 8:18:"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 8:18"
+      }
+     ]
+    },
+    {
+     "id": "ad-066",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: it for their wickedness has risen?",
+     "top5": [
+      "Tur HaArokh, Genesis 39:10:1",
+      "Exodus 28:10",
+      "Rashi on Ezekiel 7:11:1",
+      "Ezekiel 7:11",
+      "Maaseh Nissim on Pesach Haggadah, Magid, The Four Sons 1:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Jonah 1:2:"
+      },
+      {
+       "grade": 1,
+       "ref": "Jonah 1:2"
+      }
+     ]
+    },
+    {
+     "id": "ad-075",
+     "category": "authority_derived",
+     "query": "What does Ibn Ezra say about: And they that have gathered it shall?",
+     "top5": [
+      "Rashi on Lamentations 2:22:2",
+      "Ibn Ezra on Daniel 3:24:1",
+      "Lamentations 2:22",
+      "Daniel 3:24",
+      "Bekhor Shor, Exodus 25:7:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Ibn Ezra on Isaiah 62:9:"
+      },
+      {
+       "grade": 1,
+       "ref": "Isaiah 62:9"
+      }
+     ]
+    },
+    {
+     "id": "ad-077",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: And he went in also in to?",
+     "top5": [
+      "Ezekiel 1:17",
+      "II Samuel 15:30",
+      "Ezekiel 10:11",
+      "Ezekiel 1:12",
+      "Tze'enah Ure'enah, Haftarot, Parashat Zachor 16"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Genesis 29:30:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 29:30"
+      }
+     ]
+    },
+    {
+     "id": "ad-079",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: I do not bring him to you?",
+     "top5": [
+      "Sforno on Genesis 44:23:1",
+      "Leviticus 1:2",
+      "Genesis 44:23",
+      "Sforno on Deuteronomy 26:3:1",
+      "Ein Yaakov (Glick Edition), Nedarim 6:4"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Genesis 42:37:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 42:37"
+      }
+     ]
+    },
+    {
+     "id": "ad-080",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: so his days shall be?",
+     "top5": [
+      "Siftei Chakhamim, Leviticus 15:25:5",
+      "Numbers 11:19",
+      "Sifra, Metzora Parashat Zavim, Chapter 8 5",
+      "Siftei Chakhamim, Deuteronomy 1:2:1",
+      "Mekhilta DeRabbi Yishmael, Tractate Nezikin 7:14"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Genesis 6:3:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 6:3"
+      }
+     ]
+    },
+    {
+     "id": "ad-085",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: will the LORD thy God?",
+     "top5": [
+      "Deuteronomy 23:15",
+      "Deuteronomy 17:1",
+      "Deuteronomy 7:6",
+      "Isaiah 48:17",
+      "Deuteronomy 14:21"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Deuteronomy 18:15:"
+      },
+      {
+       "grade": 1,
+       "ref": "Deuteronomy 18:15"
+      }
+     ]
+    },
+    {
+     "id": "ad-086",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: And he commanded them saying?",
+     "top5": [
+      "HaKtav VeHaKabalah, Deuteronomy 4:13:4",
+      "Tze'enah Ure'enah, Haftarot, Shemot 34",
+      "Berakhot 2a",
+      "Deuteronomy 27:1",
+      "Sforno on Deuteronomy 27:1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Genesis 32:5:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 32:5"
+      }
+     ]
+    },
+    {
+     "id": "ad-092",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: as God Almighty but by My name יהוה I?",
+     "top5": [
+      "Avot DeRabbi Natan 34:2",
+      "Genesis 35:15",
+      "Abarbanel on Torah, Exodus 34:1:13",
+      "Aggadat Bereshit 78:1",
+      "Mishneh Torah, Foundations of the Torah 6:2"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Exodus 6:3:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 6:3"
+      }
+     ]
+    },
+    {
+     "id": "ad-098",
+     "category": "authority_derived",
+     "query": "What does Sforno say about: that it was good and God?",
+     "top5": [
+      "Psalms 136:1",
+      "Tze'enah Ure'enah, Haftarot, Balak 14",
+      "Tze'enah Ure'enah, V'Zot HaBerachah 7",
+      "Sforno on Numbers 13:19:1",
+      "Genesis 1:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Sforno on Genesis 1:4:"
+      },
+      {
+       "grade": 1,
+       "ref": "Genesis 1:4"
+      }
+     ]
+    },
+    {
+     "id": "ad-106",
+     "category": "authority_derived",
+     "query": "What does Rashbam say about: thirty shekels of silver and the?",
+     "top5": [
+      "Numbers 7:85",
+      "Numbers 7:25",
+      "Numbers 7:31",
+      "Numbers 7:37",
+      "Numbers 7:43"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashbam on Exodus 21:32:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 21:32"
+      }
+     ]
+    },
+    {
+     "id": "ad-107",
+     "category": "authority_derived",
+     "query": "What does Rashbam say about: and when he let down?",
+     "top5": [
+      "Pirkei Avot 5:15",
+      "Tze'enah Ure'enah, Haftarot, Pinchas 7",
+      "Amos 7:6",
+      "Rashi on Daniel 2:28:1",
+      "Depths of Yonah 3:4:1"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashbam on Exodus 17:11:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 17:11"
+      }
+     ]
+    },
+    {
+     "id": "ad-110",
+     "category": "authority_derived",
+     "query": "What does Rashbam say about: that there be no plague among them?",
+     "top5": [
+      "Siftei Chakhamim, Numbers 8:19:2",
+      "Siftei Chakhamim, Exodus 30:12:3",
+      "Numbers 8:19",
+      "II Samuel 24:21",
+      "Pesach Haggadah, Magid, First Fruits Declaration 20"
+     ],
+     "gold": [
+      {
+       "grade": 2,
+       "prefix": "Rashbam on Exodus 30:12:"
+      },
+      {
+       "grade": 1,
+       "ref": "Exodus 30:12"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
