@@ -99,7 +99,9 @@ for scope_auth, have in itertools.product(
         profile={"traditions": ["synthetic-ashkenaz"], "authorities": have},
     )
 for have_topic in ([AUTH[0]], [AUTH[1]], []):
-    expect = "abstain" if not have_topic else ("released" if have_topic == [AUTH[0]] else "escalate")
+    expect = (
+        "abstain" if not have_topic else ("released" if have_topic == [AUTH[0]] else "escalate")
+    )
     rel(
         "SA",
         F,
